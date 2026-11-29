@@ -6,15 +6,15 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { saveAudioFile, audioFilePath } from "./storage.ts";
+import { parseDialogue, type DialogueTurn } from "./dialogue.ts";
+export type { DialogueTurn };
 
 const VOICEVOX_URL = process.env.VOICEVOX_URL ?? "http://voicevox:50021";
 const DEFAULT_SPEAKER = Number(process.env.VOICEVOX_SPEAKER ?? 1);
+const MALE_SPEAKER = Number(process.env.VOICEVOX_MALE ?? 13); // 青山龍星
+const FEMALE_SPEAKER = Number(process.env.VOICEVOX_FEMALE ?? 3); // ずんだもん
+const NARRATOR_SPEAKER = Number(process.env.VOICEVOX_NARRATOR ?? 8); // 春日部つむぎ
 const DEFAULT_SPEED = 0.97;
-
-export interface DialogueTurn {
-  speaker: string;
-  text: string;
-}
 
 export interface AudioDeps {
   synthTurn?: (text: string, speakerId: number, speed: number) => Promise<Buffer>;
@@ -131,11 +131,16 @@ export async function synthesizeDialogue(
 ): Promise<string> {
   const clean = (turns ?? [])
     .filter((t) => t && typeof t.text === "string" && t.text.trim())
-    .map((t) => ({ speaker: String(t.speaker ?? "A"), text: t.text.trim() }));
+    .map((t) => ({ speaker: String(t.speaker ?? ""), text: t.text.trim() }));
   if (clean.length === 0) throw new Error("hội thoại rỗng, không tạo được audio");
   const speed = deps?.speed ?? DEFAULT_SPEED;
   const timeout = deps?.timeoutMs ?? DEFAULT_TIMEOUT_MS;
-  const map = deps?.speakerMap ?? parseSpeakerMap();
+  const map = deps?.speakerMap ?? {
+    ...parseSpeakerMap(),
+    "男": MALE_SPEAKER,
+    "女": FEMALE_SPEAKER,
+    "": NARRATOR_SPEAKER,
+  };
   const fallback = map[clean[0].speaker] ?? DEFAULT_SPEAKER;
   const synth = deps?.synthTurn ?? ((t, id, sp) => voicevoxSynth(t, id, sp, timeout));
   const concat = deps?.concatMp3 ?? ffmpegConcat;
@@ -144,4 +149,16 @@ export async function synthesizeDialogue(
     for (const t of clean) wavs.push(await synth(t.text, map[t.speaker] ?? fallback, speed));
     return concat(wavs);
   });
+}
+
+// Tự chọn: transcript có ≥2 người nói (marker 男/女) → hội thoại đa giọng,
+// còn lại → đơn giọng. Server và UI chỉ cần gọi hàm này.
+export async function synthesizeAuto(
+  text: string,
+  deps?: AudioDeps & { speed?: number; speakerMap?: Record<string, number> },
+): Promise<string> {
+  const turns = parseDialogue(text);
+  const speakers = new Set(turns.map((t) => t.speaker).filter(Boolean));
+  if (speakers.size >= 2) return synthesizeDialogue(turns, deps);
+  return synthesizeListening(text, deps);
 }

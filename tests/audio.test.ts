@@ -2,7 +2,7 @@ import { it, expect, vi, afterEach } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
 import { saveAudioFile } from "../lib/storage";
-import { synthesizeListening, synthesizeDialogue, audioCacheKey } from "../lib/audio";
+import { synthesizeListening, synthesizeDialogue, synthesizeAuto, audioCacheKey } from "../lib/audio";
 
 afterEach(() => {
   for (const f of fs.readdirSync(path.join("data", "audio"))) {
@@ -70,6 +70,26 @@ it("synthesizeDialogue speaker lạ dùng giọng mặc định, vẫn 2 segment
     },
   );
   expect(seenSpeakers).toEqual([1, 1]);
+});
+
+it("synthesizeAuto: transcript hội thoại tách 2 giọng nam/nữ", async () => {
+  const seen: number[] = [];
+  const url = await synthesizeAuto("男「行く？」女「うん。」", {
+    synthTurn: async (_t: string, id: number) => { seen.push(id); return Buffer.from("WAV"); },
+    concatMp3: async () => fakeMp3(),
+    speakerMap: { "男": 13, "女": 3, "": 8 },
+  });
+  expect(seen).toEqual([13, 3]);
+  expect(url.startsWith("/audio/aud-")).toBe(true);
+});
+
+it("synthesizeAuto: câu đơn giữ 1 giọng", async () => {
+  const seen: number[] = [];
+  await synthesizeAuto("駅までの行き方を教えてください。", {
+    synthTurn: async (_t: string, id: number) => { seen.push(id); return Buffer.from("WAV"); },
+    concatMp3: async () => fakeMp3(),
+  });
+  expect(seen).toHaveLength(1);
 });
 
 it("VOICEVOX treo thì timeout và báo audio unavailable", async () => {

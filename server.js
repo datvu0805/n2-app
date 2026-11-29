@@ -316,7 +316,7 @@ const server = http.createServer(async (req, res) => {
     if (url.pathname === "/api/audio" && req.method === "POST") {
       const body = await readBody(req);
       try {
-        const { synthesizeListening, synthesizeDialogue } = await import("./lib/audio.ts");
+        const { synthesizeDialogue, synthesizeAuto } = await import("./lib/audio.ts");
         if (Array.isArray(body.turns)) {
           const turns = body.turns.filter((t) => t && typeof t.text === "string" && t.text.trim())
             .map((t) => ({ speaker: String(t.speaker ?? "A"), text: t.text.trim() }));
@@ -325,7 +325,8 @@ const server = http.createServer(async (req, res) => {
           return;
         }
         if (typeof body.transcript === "string" && body.transcript.trim()) {
-          send(res, 200, { audio_url: await synthesizeListening(body.transcript.trim()) });
+          // Tự tách giọng男/女 nếu transcript có marker hội thoại
+          send(res, 200, { audio_url: await synthesizeAuto(body.transcript.trim()) });
           return;
         }
         send(res, 400, { error_vi: "Thiếu transcript hoặc turns." });
