@@ -1,0 +1,4 @@
+node_modules/
+.git/
+.superpowers/
+npm-debug.log
