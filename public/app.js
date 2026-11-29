@@ -236,29 +236,8 @@ async function startMock() {
       `<div class="q-actions"><button class="btn-next" id="magain">Thi lại</button></div>`;
     qEl.querySelector("#magain").onclick = startMock;
     const slot = qEl.querySelector("#lbslot");
-    const tok = myToken();
-    if (!tok) {
-      slot.innerHTML = `<p class="hint">📝 Đăng ký tên để lên bảng xếp hạng chung.</p>`;
-    } else {
-      const attempt = (typeof crypto !== "undefined" && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now());
-      const payload = { token: tok, score, total: qs.length, duration_sec, client_attempt_id: attempt };
-      try {
-        const j = await postScore(payload);
-        slot.innerHTML = `<h3 style="margin:12px 0 4px">🏆 Top 10</h3>` + boardHtml(j.top || [], j.myRank || null);
-      } catch (e) {
-        store.set("n2_pending", payload);
-        const msg = (e && e.status === 401) ? "Phiên hết hạn, đăng nhập lại." : ((e && e.msg) || "Mất mạng.");
-        slot.innerHTML = `<p class="hint">⚠️ Chưa nộp được (${esc(msg)}). Bài đã lưu trong máy.</p>
-          <div class="q-actions"><button class="btn-next" id="lbslotRetry">Nộp lại</button></div>`;
-        slot.querySelector("#lbslotRetry").onclick = async () => {
-          try {
-            const j = await postScore({ token: myToken(), ...store.get("n2_pending", payload) });
-            store.set("n2_pending", null);
-            slot.innerHTML = `<h3 style="margin:12px 0 4px">🏆 Top 10</h3>` + boardHtml(j.top || [], j.myRank || null);
-          } catch (e2) { slot.querySelector(".hint").textContent = `⚠️ ${(e2 && e2.msg) || "Mất mạng."} Bài vẫn lưu trong máy.`; }
-        };
-      }
-    }
+    // Thi thử chỉ luyện local (vẫn +XP/streak) — BXH chỉ tôn vinh bài thi thật ở Phòng thi.
+    slot.innerHTML = `<p class="hint">📝 Thi thử chỉ để luyện — muốn lên bảng xếp hạng thì vào <b>⛩️ Phòng thi</b> nhé!</p>`;
     box.scrollIntoView({ behavior: "smooth", block: "start" });
   }
   show();
@@ -502,6 +481,29 @@ function renderProgress() {
   if ((v.best || 0) >= 5) badges.push(`🔥 Streak ${v.best}`);
   if (v.vocab + v.grammar >= 200) badges.push("⭐ 200 XP");
   $("#badges").innerHTML = badges.length ? badges.map((b) => `<span class="badge">${b}</span>`).join("") : `<p class="hint">Chơi 10 câu để mở huy hiệu đầu tiên 🌱</p>`;
+  renderHistory();
+}
+const MODE_LABEL = { exam: "⛩️ Phòng thi", mock: "✏️ Thi thử" };
+async function renderHistory() {
+  const box = $("#history");
+  if (!box) return;
+  const tok = myToken();
+  if (!tok) { box.innerHTML = `<p class="hint">Đăng nhập để xem lịch sử thi của bạn.</p>`; return; }
+  box.innerHTML = `<p class="hint">⏳ Đang tải lịch sử…</p>`;
+  try {
+    const r = await fetch(`/api/history?token=${encodeURIComponent(tok)}`);
+    if (r.status === 401) { box.innerHTML = `<p class="hint">Phiên hết hạn, đăng nhập lại.</p>`; return; }
+    if (r.status === 503) { box.innerHTML = `<p class="hint">Database chưa bật — báo admin nhé.</p>`; return; }
+    const rows = await r.json();
+    if (!rows.length) { box.innerHTML = `<p class="hint">Chưa có bài thi nào — vào ⛩️ Phòng thi làm bài đầu tiên đi!</p>`; return; }
+    box.innerHTML = rows.map((h) => {
+      const d = new Date(h.created_at);
+      const when = `${String(d.getDate()).padStart(2, "0")}/${String(d.getMonth() + 1).padStart(2, "0")} ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+      const mins = Math.floor(h.duration_sec / 60), secs = String(h.duration_sec % 60).padStart(2, "0");
+      const pct = h.total ? Math.round(h.score / h.total * 100) : 0;
+      return `<div class="board-row"><span class="rank">${MODE_LABEL[h.mode] || esc(h.mode)}</span><span class="who-name"><b>${h.score}/${h.total}</b> (${pct}%) · ${mins}:${secs}</span><span class="pts">${when}</span></div>`;
+    }).join("");
+  } catch { box.innerHTML = `<p class="hint">📡 Mất mạng rồi — mở lại tab để thử lại.</p>`; }
 }
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -567,7 +569,7 @@ async function renderBoard() {
   box.innerHTML = `<p class="board-empty">⏳ Đang tải bảng…</p>`;
   try {
     const tok = myToken();
-    const r = await fetch(`/api/leaderboard?limit=10${tok ? `&token=${encodeURIComponent(tok)}` : ""}`);
+    const r = await fetch(`/api/leaderboard?limit=10&mode=exam${tok ? `&token=${encodeURIComponent(tok)}` : ""}`);
     if (r.status === 503) { box.innerHTML = `<p class="board-empty">Database chưa bật.<br>Báo admin nhé.</p>`; return; }
     const j = await r.json();
     box.innerHTML = boardHtml(j.top || [], j.myRank || null);

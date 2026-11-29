@@ -258,8 +258,22 @@ const server = http.createServer(async (req, res) => {
     if (url.pathname === "/api/leaderboard" && req.method === "GET") {
       const pool = await needDb(res); if (!pool) return;
       const limit = Math.min(Number(url.searchParams.get("limit")) || 10, 50);
-      const mode = url.searchParams.get("mode") === "exam" ? "exam" : "mock";
+      // BXH chỉ tôn vinh bài thi thật (phòng thi); thi thử luyện tập local, không lên bảng.
+      const mode = url.searchParams.get("mode") === "mock" ? "mock" : "exam";
       send(res, 200, await boardData(pool, mode, limit, url.searchParams.get("token") || null));
+      return;
+    }
+    if (url.pathname === "/api/history" && req.method === "GET") {
+      const pool = await needDb(res); if (!pool) return;
+      const userId = await tokenUser(pool, url.searchParams.get("token") || null);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      const r = await pool.query(
+        "select mode, score, total, duration_sec, created_at from scores where user_id = $1 order by created_at desc limit 50",
+        [userId]);
+      send(res, 200, r.rows.map((x) => ({
+        mode: x.mode, score: x.score, total: x.total, duration_sec: x.duration_sec,
+        created_at: new Date(x.created_at).toISOString(),
+      })));
       return;
     }
     if ((url.pathname === "/api/admin/reset-pin" || url.pathname === "/api/admin/reset-password") && req.method === "POST") {
