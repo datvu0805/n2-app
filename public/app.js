@@ -64,6 +64,55 @@ const netErr = (box, retry) => {
 };
 const KEYS = ["A", "B", "C", "D"];
 
+// Nghe: ưu tiên audio server (VOICEVOX, có cache + đa giọng hội thoại),
+// rớt xuống TTS 0 đồng của trình duyệt. Đúng 1 lần/câu như luật thi thật.
+async function playListening(btn, q) {
+  const say = (t) => { btn.textContent = t; };
+  const playUrl = (url) => new Promise((resolve) => {
+    try {
+      const a = new Audio(url);
+      a.onended = () => resolve(true);
+      a.onerror = () => resolve(false);
+      a.play().then(() => say("🔊 Đang phát… (1/1)")).catch(() => resolve(false));
+    } catch { resolve(false); }
+  });
+  const tts = () => {
+    const synth = window.speechSynthesis;
+    if (!synth || typeof SpeechSynthesisUtterance === "undefined") {
+      say("⚠️ Máy này không đọc được — đọc transcript phía trên nhé");
+      return;
+    }
+    try {
+      synth.cancel();
+      const u = new SpeechSynthesisUtterance(q.transcript);
+      u.lang = "ja-JP"; u.rate = 0.95;
+      const ja = synth.getVoices().filter((v) => (v.lang || "").toLowerCase().startsWith("ja"));
+      if (ja.length) u.voice = ja[0];
+      btn.disabled = true; say("🔊 Đang phát… (1/1)");
+      u.onend = () => { say("🔊 Đã phát 1/1"); };
+      u.onerror = () => { btn.disabled = false; say("🔊 Nghe lại (lỗi giọng đọc)"); };
+      synth.speak(u);
+    } catch { say("⚠️ Không phát được âm thanh"); }
+  };
+  btn.disabled = true;
+  if (q.audio_url) {
+    if (await playUrl(q.audio_url)) { say("🔊 Đã phát 1/1"); return; }
+    btn.disabled = false;
+  }
+  say("🔊 Đang lấy giọng đọc…");
+  try {
+    const body = Array.isArray(q.turns) && q.turns.length ? { turns: q.turns } : { transcript: q.transcript };
+    const r = await fetch("/api/audio", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+    if (r.ok) {
+      const { audio_url } = await r.json();
+      q.audio_url = audio_url;
+      if (await playUrl(audio_url)) { say("🔊 Đã phát 1/1"); return; }
+      btn.disabled = false;
+    } else { btn.disabled = false; }
+  } catch { btn.disabled = false; }
+  tts();
+}
+
 // ---- LUYỆN: 1 câu / màn, feedback ngay, auto-next ----
 async function startQuiz() {
   stopTimer();
@@ -107,6 +156,8 @@ async function startQuiz() {
        <div class="q-actions"><button class="btn-skip" id="skip">⏭ Bỏ qua</button></div>`;
     qEl.querySelectorAll(".choice").forEach((b) => b.onclick = () => answer(Number(b.dataset.i)));
     qEl.querySelector("#skip").onclick = () => answer(null, true);
+    const lb0 = qEl.querySelector("#listenBtn");
+    if (lb0) lb0.onclick = () => playListening(lb0, q);
   }
 
   function answer(pick, skipped = false) {
@@ -209,6 +260,8 @@ async function startMock() {
       if (idx === qs.length - 1) finish();
       else { idx++; show(); }
     };
+    const lb1 = qEl.querySelector("#listenBtn");
+    if (lb1) lb1.onclick = () => playListening(lb1, q);
   }
 
   async function finish() {
@@ -388,26 +441,9 @@ async function startExam() {
     });
     const back = qEl.querySelector("#eback");
     if (back) back.onclick = () => { idx--; show(); };
-    // Nghe TTS 0 đồng: giọng máy đọc transcript, đúng 1 lần/câu như luật thi thật.
+    // Nghe: giọng server trước (VOICEVOX), rớt xuống TTS trình duyệt.
     const lb = qEl.querySelector("#listenBtn");
-    if (lb) lb.onclick = () => {
-      const synth = window.speechSynthesis;
-      if (!synth || typeof SpeechSynthesisUtterance === "undefined") {
-        lb.textContent = "⚠️ Máy này không đọc được — đọc transcript phía trên nhé";
-        return;
-      }
-      try {
-        synth.cancel();
-        const u = new SpeechSynthesisUtterance(q.transcript);
-        u.lang = "ja-JP"; u.rate = 0.95;
-        const ja = synth.getVoices().filter((v) => (v.lang || "").toLowerCase().startsWith("ja"));
-        if (ja.length) u.voice = ja[0];
-        lb.disabled = true; lb.textContent = "🔊 Đang phát… (1/1)";
-        u.onend = () => { lb.textContent = "🔊 Đã phát 1/1"; };
-        u.onerror = () => { lb.disabled = false; lb.textContent = "🔊 Nghe lại (lỗi giọng đọc)"; };
-        synth.speak(u);
-      } catch { lb.textContent = "⚠️ Không phát được âm thanh"; }
-    };
+    if (lb) lb.onclick = () => playListening(lb, q);
     const next = qEl.querySelector("#enext");
     if (next) next.onclick = () => {
       if (isSecEnd) {

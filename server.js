@@ -175,8 +175,8 @@ const server = http.createServer(async (req, res) => {
       const section = url.searchParams.get("section") || "all";
       const n = Math.min(Number(url.searchParams.get("n")) || 10, 50);
       const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
-      // Quiz luyện cũng dùng chung pool mở rộng (gốc + sinh tự động).
-      const quizBase = [...seed, ...genSeed];
+      // Quiz luyện dùng chung toàn bộ bank với thi (gốc + sinh + đọc + nghe).
+      const quizBase = [...seed, ...genSeed, ...genGrammarSeed, ...readingSeed, ...listeningSeed];
       let pool = section === "all" ? quizBase : quizBase.filter((q) => q.section === section);
       const fresh = pool.filter((q) => !skip.has(q.id));
       if (fresh.length >= n) pool = fresh; // hết câu mới thì dùng lại câu cũ
