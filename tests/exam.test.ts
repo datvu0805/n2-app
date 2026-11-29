@@ -118,3 +118,32 @@ it("gradeExam không nổ khi paper rỗng (guard chia 0)", async () => {
   expect(r.scaledTotal).toBe(0);
   expect(r.pass).toBe(false);
 });
+
+it("buildFullPaper đủ quota N2_FULL: S1 75 câu, S2 32 câu", () => {
+  const mk = (p: string, section: "vocab" | "grammar" | "reading" | "listening", n: number): Question[] =>
+    Array.from({ length: n }, (_, i) => ({
+      ...q(`${p}${i}`, "vocab"), id: `${p}${i}`, section,
+      ...(section === "reading" ? { passage: "本文", mondai: "短文" } : {}),
+      ...(section === "listening" ? { transcript: "本文", mondai: "課題理解" } : {}),
+    }));
+  const paper = buildFullPaper([
+    ...mk("v", "vocab", 30), ...mk("g", "grammar", 21),
+    ...mk("r", "reading", 24), ...mk("l", "listening", 32),
+  ]);
+  expect(paper.sections.find((s) => s.key === "s1")!.questions.length).toBe(75);
+  expect(paper.sections.find((s) => s.key === "s2")!.questions.length).toBe(32);
+  expect(paper.coverage).toMatchObject({
+    vocab: { need: 30, have: 30 },
+    grammar: { need: 21, have: 21 },
+    reading: { need: 24, have: 24 },
+    listening: { need: 32, have: 32 },
+  });
+});
+
+it("thiếu listening: part nghe trống, chấm báo chưa đủ bộ (complete false)", () => {
+  const paper = buildExamPaper([q("v1", "vocab"), q("g1", "grammar")], 30);
+  expect(paper.parts.find((p) => p.part === "listening")?.questionIds).toEqual([]);
+  const r = gradeExam([0, 0], paper);
+  expect(r.parts.listening.scaled).toBeNull();
+  expect(r.complete).toBe(false);
+});

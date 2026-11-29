@@ -22,8 +22,32 @@ services:
       - PORT=3000
       - DATABASE_URL=postgres://${POSTGRES_USER:-n2}:${POSTGRES_PASSWORD:-n2change}@db:5432/${POSTGRES_DB:-n2app}
       - ADMIN_CODE=${ADMIN_CODE:-}
+      - OLLAMA_URL=${OLLAMA_URL:-http://ollama:11434}
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-qwen3:4b-instruct-q4_K_M}
+      - EMBED_MODEL=${EMBED_MODEL:-nomic-embed-text}
+      - VOICEVOX_URL=${VOICEVOX_URL:-http://voicevox:50021}
+      - VOICEVOX_SPEAKER=${VOICEVOX_SPEAKER:-1}
+      - VOICEVOX_SPEAKERS=${VOICEVOX_SPEAKERS:-A=1,B=3}
     depends_on:
       - db
+      - ollama
+      - voicevox
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: n2-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+    restart: unless-stopped
+
+  voicevox:
+    image: voicevox/voicevox_engine:cpu-ubuntu22.04-latest
+    container_name: n2-voicevox
+    ports:
+      - "50021:50021"
     restart: unless-stopped
 
   tunnel:
@@ -36,3 +60,4 @@ services:
 
 volumes:
   pgdata:
+  ollama:
