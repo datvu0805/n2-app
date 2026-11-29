@@ -1,6 +1,7 @@
 // Nhập seed hàng loạt: validate + dedup + báo coverage theo cấu trúc N2.
 // Dùng: node scripts/import-seed.mjs <file-nguon> [--apply --into <file-dich> --prefix <tien-to>]
 import fs from "node:fs";
+import { stemHash } from "../lib/dedup.ts";
 
 const SECTIONS = ["vocab", "grammar", "reading", "listening"];
 const NEED = { vocab: 30, grammar: 21, reading: 24, listening: 32 };
@@ -38,9 +39,11 @@ let target = [];
 if (into) { try { target = JSON.parse(fs.readFileSync(into, "utf8")); } catch { target = []; } }
 const haveIds = new Set(target.map((q) => q.id));
 const haveStems = new Set(target.map((q) => q.stem));
+// Dedup kép: trùng tuyệt đối (cũ) + trùng sau chuẩn hoá (paraphrase khoảng trắng/hoa-thường)
+const haveHashes = new Set(target.map((q) => (typeof q.stem === "string" ? stemHash(q.stem) : null)));
 
 const ok = [], bad = [];
-const srcIds = new Set(), srcStems = new Set();
+const srcIds = new Set(), srcStems = new Set(), srcHashes = new Set();
 arr.forEach((q, i) => {
   const p = problems(q, i);
   if (q && typeof q.id === "string") {
@@ -48,13 +51,18 @@ arr.forEach((q, i) => {
     else srcIds.add(q.id);
   }
   if (q && typeof q.stem === "string") {
+    const h = stemHash(q.stem);
     if (srcStems.has(q.stem)) p.push("trùng stem trong chính file nguồn");
     else srcStems.add(q.stem);
+    if (srcHashes.has(h)) p.push("trùng stem sau chuẩn hoá trong chính file nguồn");
+    else srcHashes.add(h);
   }
   if (haveIds.has(q.id)) p.push("trùng id với đích (đổi id mới)");
   if (haveStems.has(q.stem)) p.push("trùng stem với đích");
+  if (typeof q.stem === "string" && haveHashes.has(stemHash(q.stem)) && !haveStems.has(q.stem))
+    p.push("trùng stem sau chuẩn hoá với đích");
   if (p.length) bad.push({ i, id: q && q.id, p });
-  else { ok.push(q); haveIds.add(q.id); haveStems.add(q.stem); }
+  else { ok.push(q); haveIds.add(q.id); haveStems.add(q.stem); if (typeof q.stem === "string") haveHashes.add(stemHash(q.stem)); }
 });
 
 console.log(`Nguồn: ${src} (${arr.length} câu) → hợp lệ: ${ok.length}, lỗi: ${bad.length}`);
