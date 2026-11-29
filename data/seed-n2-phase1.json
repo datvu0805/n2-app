@@ -6,12 +6,12 @@
   "qtype": "choice",
   "stem": "「改善」の読み方は？ (cải thiện)",
   "choices": [
-   "かいぜん",
-   "かいせん",
+   "かんぜん",
    "がいぜん",
-   "かんぜん"
+   "かいぜん",
+   "かいせん"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation_vi": "改善 = かいぜん (cải thiện)",
   "tags": [
    "kanji-reading"
@@ -24,12 +24,12 @@
   "qtype": "choice",
   "stem": "「努力」の読み方は？ (nỗ lực)",
   "choices": [
-   "どりょく",
    "かいせん",
    "がいぜん",
-   "かんぜん"
+   "かんぜん",
+   "どりょく"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation_vi": "努力 = どりょく (nỗ lực)",
   "tags": [
    "kanji-reading"
@@ -42,12 +42,12 @@
   "qtype": "choice",
   "stem": "「会議」の読み方は？ (cuộc họp)",
   "choices": [
-   "かいぎ",
    "かいせん",
-   "がいぜん",
-   "かんぜん"
+   "かんぜん",
+   "かいぎ",
+   "がいぜん"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation_vi": "会議 = かいぎ (cuộc họp)",
   "tags": [
    "kanji-reading"
@@ -60,12 +60,12 @@
   "qtype": "choice",
   "stem": "「約束」の読み方は？ (lời hứa)",
   "choices": [
-   "やくそく",
-   "かいせん",
    "がいぜん",
-   "かんぜん"
+   "やくそく",
+   "かんぜん",
+   "かいせん"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation_vi": "約束 = やくそく (lời hứa)",
   "tags": [
    "kanji-reading"
@@ -78,12 +78,12 @@
   "qtype": "choice",
   "stem": "「経験」の読み方は？ (kinh nghiệm)",
   "choices": [
-   "けいけん",
    "かいせん",
+   "けいけん",
    "がいぜん",
    "かんぜん"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation_vi": "経験 = けいけん (kinh nghiệm)",
   "tags": [
    "kanji-reading"
@@ -96,12 +96,12 @@
   "qtype": "choice",
   "stem": "「注意」の読み方は？ (chú ý)",
   "choices": [
-   "ちゅうい",
-   "かいせん",
+   "かんぜん",
    "がいぜん",
-   "かんぜん"
+   "かいせん",
+   "ちゅうい"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation_vi": "注意 = ちゅうい (chú ý)",
   "tags": [
    "kanji-reading"
@@ -114,12 +114,12 @@
   "qtype": "choice",
   "stem": "「準備」の読み方は？ (chuẩn bị)",
   "choices": [
-   "じゅんび",
    "かいせん",
    "がいぜん",
-   "かんぜん"
+   "かんぜん",
+   "じゅんび"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation_vi": "準備 = じゅんび (chuẩn bị)",
   "tags": [
    "kanji-reading"
@@ -132,12 +132,12 @@
   "qtype": "choice",
   "stem": "「発表」の読み方は？ (phát biểu)",
   "choices": [
-   "はっぴょう",
-   "かいせん",
    "がいぜん",
-   "かんぜん"
+   "かいせん",
+   "かんぜん",
+   "はっぴょう"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation_vi": "発表 = はっぴょう (phát biểu)",
   "tags": [
    "kanji-reading"
@@ -151,9 +151,9 @@
   "stem": "「連絡」の読み方は？ (liên lạc)",
   "choices": [
    "れんらく",
-   "かいせん",
+   "かんぜん",
    "がいぜん",
-   "かんぜん"
+   "かいせん"
   ],
   "answer": 0,
   "explanation_vi": "連絡 = れんらく (liên lạc)",
@@ -168,12 +168,12 @@
   "qtype": "choice",
   "stem": "「相談」の読み方は？ (bàn bạc)",
   "choices": [
-   "そうだん",
+   "かんぜん",
    "かいせん",
-   "がいぜん",
-   "かんぜん"
+   "そうだん",
+   "がいぜん"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation_vi": "相談 = そうだん (bàn bạc)",
   "tags": [
    "kanji-reading"
@@ -186,12 +186,12 @@
   "qtype": "choice",
   "stem": "「節約」の読み方は？ (tiết kiệm)",
   "choices": [
-   "せつやく",
-   "かいせん",
+   "かんぜん",
    "がいぜん",
-   "かんぜん"
+   "かいせん",
+   "せつやく"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation_vi": "節約 = せつやく (tiết kiệm)",
   "tags": [
    "kanji-reading"
@@ -204,12 +204,12 @@
   "qtype": "choice",
   "stem": "「残業」の読み方は？ (tăng ca)",
   "choices": [
-   "ざんぎょう",
    "かいせん",
-   "がいぜん",
-   "かんぜん"
+   "ざんぎょう",
+   "かんぜん",
+   "がいぜん"
   ],
-  "answer": 0,
+  "answer": 1,
   "explanation_vi": "残業 = ざんぎょう (tăng ca)",
   "tags": [
    "kanji-reading"
@@ -222,12 +222,12 @@
   "qtype": "choice",
   "stem": "「歓迎」の読み方は？ (hoan nghênh)",
   "choices": [
-   "かんげい",
    "かいせん",
    "がいぜん",
-   "かんぜん"
+   "かんぜん",
+   "かんげい"
   ],
-  "answer": 0,
+  "answer": 3,
   "explanation_vi": "歓迎 = かんげい (hoan nghênh)",
   "tags": [
    "kanji-reading"
@@ -241,8 +241,8 @@
   "stem": "「禁止」の読み方は？ (cấm)",
   "choices": [
    "きんし",
-   "かいせん",
    "がいぜん",
+   "かいせん",
    "かんぜん"
   ],
   "answer": 0,
@@ -258,1632 +258,12 @@
   "qtype": "choice",
   "stem": "「許可」の読み方は？ (cho phép)",
   "choices": [
-   "きょか",
    "かいせん",
    "がいぜん",
-   "かんぜん"
+   "かんぜん",
+   "きょか"
   ],
-  "answer": 0,
-  "explanation_vi": "許可 = きょか (cho phép)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v16",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「改善」の読み方は？ (cải thiện)",
-  "choices": [
-   "かいぜん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "改善 = かいぜん (cải thiện)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v17",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「努力」の読み方は？ (nỗ lực)",
-  "choices": [
-   "どりょく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "努力 = どりょく (nỗ lực)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v18",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「会議」の読み方は？ (cuộc họp)",
-  "choices": [
-   "かいぎ",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "会議 = かいぎ (cuộc họp)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v19",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「約束」の読み方は？ (lời hứa)",
-  "choices": [
-   "やくそく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "約束 = やくそく (lời hứa)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v20",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「経験」の読み方は？ (kinh nghiệm)",
-  "choices": [
-   "けいけん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "経験 = けいけん (kinh nghiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v21",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「注意」の読み方は？ (chú ý)",
-  "choices": [
-   "ちゅうい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "注意 = ちゅうい (chú ý)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v22",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「準備」の読み方は？ (chuẩn bị)",
-  "choices": [
-   "じゅんび",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "準備 = じゅんび (chuẩn bị)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v23",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「発表」の読み方は？ (phát biểu)",
-  "choices": [
-   "はっぴょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "発表 = はっぴょう (phát biểu)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v24",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「連絡」の読み方は？ (liên lạc)",
-  "choices": [
-   "れんらく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "連絡 = れんらく (liên lạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v25",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「相談」の読み方は？ (bàn bạc)",
-  "choices": [
-   "そうだん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "相談 = そうだん (bàn bạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v26",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「節約」の読み方は？ (tiết kiệm)",
-  "choices": [
-   "せつやく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "節約 = せつやく (tiết kiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v27",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「残業」の読み方は？ (tăng ca)",
-  "choices": [
-   "ざんぎょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "残業 = ざんぎょう (tăng ca)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v28",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「歓迎」の読み方は？ (hoan nghênh)",
-  "choices": [
-   "かんげい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "歓迎 = かんげい (hoan nghênh)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v29",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「禁止」の読み方は？ (cấm)",
-  "choices": [
-   "きんし",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "禁止 = きんし (cấm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v30",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「許可」の読み方は？ (cho phép)",
-  "choices": [
-   "きょか",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "許可 = きょか (cho phép)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v31",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「改善」の読み方は？ (cải thiện)",
-  "choices": [
-   "かいぜん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "改善 = かいぜん (cải thiện)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v32",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「努力」の読み方は？ (nỗ lực)",
-  "choices": [
-   "どりょく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "努力 = どりょく (nỗ lực)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v33",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「会議」の読み方は？ (cuộc họp)",
-  "choices": [
-   "かいぎ",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "会議 = かいぎ (cuộc họp)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v34",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「約束」の読み方は？ (lời hứa)",
-  "choices": [
-   "やくそく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "約束 = やくそく (lời hứa)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v35",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「経験」の読み方は？ (kinh nghiệm)",
-  "choices": [
-   "けいけん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "経験 = けいけん (kinh nghiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v36",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「注意」の読み方は？ (chú ý)",
-  "choices": [
-   "ちゅうい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "注意 = ちゅうい (chú ý)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v37",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「準備」の読み方は？ (chuẩn bị)",
-  "choices": [
-   "じゅんび",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "準備 = じゅんび (chuẩn bị)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v38",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「発表」の読み方は？ (phát biểu)",
-  "choices": [
-   "はっぴょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "発表 = はっぴょう (phát biểu)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v39",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「連絡」の読み方は？ (liên lạc)",
-  "choices": [
-   "れんらく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "連絡 = れんらく (liên lạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v40",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「相談」の読み方は？ (bàn bạc)",
-  "choices": [
-   "そうだん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "相談 = そうだん (bàn bạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v41",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「節約」の読み方は？ (tiết kiệm)",
-  "choices": [
-   "せつやく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "節約 = せつやく (tiết kiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v42",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「残業」の読み方は？ (tăng ca)",
-  "choices": [
-   "ざんぎょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "残業 = ざんぎょう (tăng ca)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v43",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「歓迎」の読み方は？ (hoan nghênh)",
-  "choices": [
-   "かんげい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "歓迎 = かんげい (hoan nghênh)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v44",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「禁止」の読み方は？ (cấm)",
-  "choices": [
-   "きんし",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "禁止 = きんし (cấm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v45",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「許可」の読み方は？ (cho phép)",
-  "choices": [
-   "きょか",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "許可 = きょか (cho phép)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v46",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「改善」の読み方は？ (cải thiện)",
-  "choices": [
-   "かいぜん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "改善 = かいぜん (cải thiện)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v47",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「努力」の読み方は？ (nỗ lực)",
-  "choices": [
-   "どりょく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "努力 = どりょく (nỗ lực)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v48",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「会議」の読み方は？ (cuộc họp)",
-  "choices": [
-   "かいぎ",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "会議 = かいぎ (cuộc họp)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v49",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「約束」の読み方は？ (lời hứa)",
-  "choices": [
-   "やくそく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "約束 = やくそく (lời hứa)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v50",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「経験」の読み方は？ (kinh nghiệm)",
-  "choices": [
-   "けいけん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "経験 = けいけん (kinh nghiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v51",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「注意」の読み方は？ (chú ý)",
-  "choices": [
-   "ちゅうい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "注意 = ちゅうい (chú ý)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v52",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「準備」の読み方は？ (chuẩn bị)",
-  "choices": [
-   "じゅんび",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "準備 = じゅんび (chuẩn bị)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v53",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「発表」の読み方は？ (phát biểu)",
-  "choices": [
-   "はっぴょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "発表 = はっぴょう (phát biểu)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v54",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「連絡」の読み方は？ (liên lạc)",
-  "choices": [
-   "れんらく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "連絡 = れんらく (liên lạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v55",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「相談」の読み方は？ (bàn bạc)",
-  "choices": [
-   "そうだん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "相談 = そうだん (bàn bạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v56",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「節約」の読み方は？ (tiết kiệm)",
-  "choices": [
-   "せつやく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "節約 = せつやく (tiết kiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v57",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「残業」の読み方は？ (tăng ca)",
-  "choices": [
-   "ざんぎょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "残業 = ざんぎょう (tăng ca)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v58",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「歓迎」の読み方は？ (hoan nghênh)",
-  "choices": [
-   "かんげい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "歓迎 = かんげい (hoan nghênh)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v59",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「禁止」の読み方は？ (cấm)",
-  "choices": [
-   "きんし",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "禁止 = きんし (cấm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v60",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「許可」の読み方は？ (cho phép)",
-  "choices": [
-   "きょか",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "許可 = きょか (cho phép)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v61",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「改善」の読み方は？ (cải thiện)",
-  "choices": [
-   "かいぜん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "改善 = かいぜん (cải thiện)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v62",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「努力」の読み方は？ (nỗ lực)",
-  "choices": [
-   "どりょく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "努力 = どりょく (nỗ lực)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v63",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「会議」の読み方は？ (cuộc họp)",
-  "choices": [
-   "かいぎ",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "会議 = かいぎ (cuộc họp)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v64",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「約束」の読み方は？ (lời hứa)",
-  "choices": [
-   "やくそく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "約束 = やくそく (lời hứa)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v65",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「経験」の読み方は？ (kinh nghiệm)",
-  "choices": [
-   "けいけん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "経験 = けいけん (kinh nghiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v66",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「注意」の読み方は？ (chú ý)",
-  "choices": [
-   "ちゅうい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "注意 = ちゅうい (chú ý)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v67",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「準備」の読み方は？ (chuẩn bị)",
-  "choices": [
-   "じゅんび",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "準備 = じゅんび (chuẩn bị)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v68",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「発表」の読み方は？ (phát biểu)",
-  "choices": [
-   "はっぴょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "発表 = はっぴょう (phát biểu)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v69",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「連絡」の読み方は？ (liên lạc)",
-  "choices": [
-   "れんらく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "連絡 = れんらく (liên lạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v70",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「相談」の読み方は？ (bàn bạc)",
-  "choices": [
-   "そうだん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "相談 = そうだん (bàn bạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v71",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「節約」の読み方は？ (tiết kiệm)",
-  "choices": [
-   "せつやく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "節約 = せつやく (tiết kiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v72",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「残業」の読み方は？ (tăng ca)",
-  "choices": [
-   "ざんぎょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "残業 = ざんぎょう (tăng ca)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v73",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「歓迎」の読み方は？ (hoan nghênh)",
-  "choices": [
-   "かんげい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "歓迎 = かんげい (hoan nghênh)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v74",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「禁止」の読み方は？ (cấm)",
-  "choices": [
-   "きんし",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "禁止 = きんし (cấm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v75",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「許可」の読み方は？ (cho phép)",
-  "choices": [
-   "きょか",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "許可 = きょか (cho phép)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v76",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「改善」の読み方は？ (cải thiện)",
-  "choices": [
-   "かいぜん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "改善 = かいぜん (cải thiện)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v77",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「努力」の読み方は？ (nỗ lực)",
-  "choices": [
-   "どりょく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "努力 = どりょく (nỗ lực)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v78",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「会議」の読み方は？ (cuộc họp)",
-  "choices": [
-   "かいぎ",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "会議 = かいぎ (cuộc họp)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v79",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「約束」の読み方は？ (lời hứa)",
-  "choices": [
-   "やくそく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "約束 = やくそく (lời hứa)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v80",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「経験」の読み方は？ (kinh nghiệm)",
-  "choices": [
-   "けいけん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "経験 = けいけん (kinh nghiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v81",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「注意」の読み方は？ (chú ý)",
-  "choices": [
-   "ちゅうい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "注意 = ちゅうい (chú ý)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v82",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「準備」の読み方は？ (chuẩn bị)",
-  "choices": [
-   "じゅんび",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "準備 = じゅんび (chuẩn bị)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v83",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「発表」の読み方は？ (phát biểu)",
-  "choices": [
-   "はっぴょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "発表 = はっぴょう (phát biểu)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v84",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「連絡」の読み方は？ (liên lạc)",
-  "choices": [
-   "れんらく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "連絡 = れんらく (liên lạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v85",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「相談」の読み方は？ (bàn bạc)",
-  "choices": [
-   "そうだん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "相談 = そうだん (bàn bạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v86",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「節約」の読み方は？ (tiết kiệm)",
-  "choices": [
-   "せつやく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "節約 = せつやく (tiết kiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v87",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「残業」の読み方は？ (tăng ca)",
-  "choices": [
-   "ざんぎょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "残業 = ざんぎょう (tăng ca)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v88",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「歓迎」の読み方は？ (hoan nghênh)",
-  "choices": [
-   "かんげい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "歓迎 = かんげい (hoan nghênh)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v89",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「禁止」の読み方は？ (cấm)",
-  "choices": [
-   "きんし",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "禁止 = きんし (cấm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v90",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「許可」の読み方は？ (cho phép)",
-  "choices": [
-   "きょか",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "許可 = きょか (cho phép)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v91",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「改善」の読み方は？ (cải thiện)",
-  "choices": [
-   "かいぜん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "改善 = かいぜん (cải thiện)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v92",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「努力」の読み方は？ (nỗ lực)",
-  "choices": [
-   "どりょく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "努力 = どりょく (nỗ lực)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v93",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「会議」の読み方は？ (cuộc họp)",
-  "choices": [
-   "かいぎ",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "会議 = かいぎ (cuộc họp)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v94",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「約束」の読み方は？ (lời hứa)",
-  "choices": [
-   "やくそく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "約束 = やくそく (lời hứa)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v95",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「経験」の読み方は？ (kinh nghiệm)",
-  "choices": [
-   "けいけん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "経験 = けいけん (kinh nghiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v96",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「注意」の読み方は？ (chú ý)",
-  "choices": [
-   "ちゅうい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "注意 = ちゅうい (chú ý)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v97",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「準備」の読み方は？ (chuẩn bị)",
-  "choices": [
-   "じゅんび",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "準備 = じゅんび (chuẩn bị)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v98",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「発表」の読み方は？ (phát biểu)",
-  "choices": [
-   "はっぴょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "発表 = はっぴょう (phát biểu)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v99",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「連絡」の読み方は？ (liên lạc)",
-  "choices": [
-   "れんらく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "連絡 = れんらく (liên lạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v100",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「相談」の読み方は？ (bàn bạc)",
-  "choices": [
-   "そうだん",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "相談 = そうだん (bàn bạc)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v101",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「節約」の読み方は？ (tiết kiệm)",
-  "choices": [
-   "せつやく",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "節約 = せつやく (tiết kiệm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v102",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「残業」の読み方は？ (tăng ca)",
-  "choices": [
-   "ざんぎょう",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "残業 = ざんぎょう (tăng ca)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v103",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「歓迎」の読み方は？ (hoan nghênh)",
-  "choices": [
-   "かんげい",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "歓迎 = かんげい (hoan nghênh)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v104",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「禁止」の読み方は？ (cấm)",
-  "choices": [
-   "きんし",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
-  "explanation_vi": "禁止 = きんし (cấm)",
-  "tags": [
-   "kanji-reading"
-  ]
- },
- {
-  "id": "v105",
-  "level": "N2",
-  "section": "vocab",
-  "qtype": "choice",
-  "stem": "「許可」の読み方は？ (cho phép)",
-  "choices": [
-   "きょか",
-   "かいせん",
-   "がいぜん",
-   "かんぜん"
-  ],
-  "answer": 0,
+  "answer": 3,
   "explanation_vi": "許可 = きょか (cho phép)",
   "tags": [
    "kanji-reading"
@@ -1897,8 +277,8 @@
   "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
   "choices": [
    "〜ざるを得ない",
-   "〜つもりだ",
    "〜はずだ",
+   "〜つもりだ",
    "〜みたいだ"
   ],
   "answer": 0,
@@ -1914,12 +294,12 @@
   "qtype": "choice",
   "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
   "choices": [
-   "〜わけではない",
-   "〜つもりだ",
    "〜はずだ",
-   "〜みたいだ"
+   "〜みたいだ",
+   "〜わけではない",
+   "〜つもりだ"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation_vi": "〜わけではない nghĩa không hẳn là …",
   "tags": [
    "grammar:〜わけではない"
@@ -1950,12 +330,12 @@
   "qtype": "choice",
   "stem": "（　）に合うのは？ 改善し（　）ある。",
   "choices": [
-   "〜つつある",
-   "〜つもりだ",
    "〜はずだ",
-   "〜みたいだ"
+   "〜みたいだ",
+   "〜つつある",
+   "〜つもりだ"
   ],
-  "answer": 0,
+  "answer": 2,
   "explanation_vi": "〜つつある nghĩa đang dần …",
   "tags": [
    "grammar:〜つつある"
@@ -1968,1272 +348,12 @@
   "qtype": "choice",
   "stem": "（　）に合うのは？ 増える（　）だ。",
   "choices": [
+   "〜はずだ",
+   "〜つもりだ",
    "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
    "〜みたいだ"
   ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g6",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g7",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g8",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g9",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g10",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g11",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g12",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g13",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g14",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g15",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g16",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g17",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g18",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g19",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g20",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g21",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g22",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g23",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g24",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g25",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g26",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g27",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g28",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g29",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g30",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g31",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g32",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g33",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g34",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g35",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g36",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g37",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g38",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g39",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g40",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g41",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g42",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g43",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g44",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g45",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g46",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g47",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g48",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g49",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g50",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g51",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g52",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g53",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g54",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g55",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g56",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g57",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g58",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g59",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g60",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g61",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g62",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g63",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g64",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g65",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g66",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g67",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g68",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g69",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g70",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g71",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 病気で、休ま（　）を得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g72",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 嫌いな（　）ではない。",
-  "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g73",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 早い（　）したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g74",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 改善し（　）ある。",
-  "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g75",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "choice",
-  "stem": "（　）に合うのは？ 増える（　）だ。",
-  "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
-  ],
-  "answer": 0,
+  "answer": 2,
   "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
   "tags": [
    "grammar:〜一方だ"
@@ -3243,16 +363,16 @@
   "id": "g76",
   "level": "N2",
   "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 病気で、休まざるを得ない。",
+  "qtype": "choice",
+  "stem": "（　）に合うのは？ 嫌々ながら、引き受け（　）得なかった。",
   "choices": [
-   "〜ざるを得ない",
-   "文法",
-   "正しい",
-   "使い方"
+   "ないまま",
+   "なかったり",
+   "ざるを",
+   "ないはず"
   ],
-  "answer": 3,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
+  "answer": 2,
+  "explanation_vi": "引き受けざるを得なかった ＝ đành phải nhận (dù không muốn).",
   "tags": [
    "grammar:〜ざるを得ない"
   ]
@@ -3261,16 +381,16 @@
   "id": "g77",
   "level": "N2",
   "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 嫌いなわけではない。",
+  "qtype": "choice",
+  "stem": "（　）に合うのは？ 日本語が話せる（　）ではないが、日常会話はできる。",
   "choices": [
-   "〜わけではない",
-   "文法",
-   "正しい",
-   "使い方"
+   "わけ",
+   "ため",
+   "せい",
+   "おかげ"
   ],
   "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
+  "explanation_vi": "〜わけではない ＝ không hẳn là … .",
   "tags": [
    "grammar:〜わけではない"
   ]
@@ -3279,16 +399,16 @@
   "id": "g78",
   "level": "N2",
   "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 早いに越したことはない。",
+  "qtype": "choice",
+  "stem": "（　）に合うのは？ 荷物は軽い（　）越したことはない。",
   "choices": [
-   "〜に越したことはない",
-   "文法",
-   "正しい",
-   "使い方"
+   "を",
+   "に",
+   "と",
+   "へ"
   ],
   "answer": 1,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
+  "explanation_vi": "〜に越したことはない ＝ … là tốt nhất.",
   "tags": [
    "grammar:〜に越したことはない"
   ]
@@ -3297,16 +417,16 @@
   "id": "g79",
   "level": "N2",
   "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 改善しつつある。",
+  "qtype": "choice",
+  "stem": "（　）に合うのは？ 技術は日々進歩し（　）ある。",
   "choices": [
-   "〜つつある",
-   "文法",
-   "正しい",
-   "使い方"
+   "ながら",
+   "ついでに",
+   "つつ",
+   "がてら"
   ],
   "answer": 2,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
+  "explanation_vi": "〜つつある ＝ đang dần … .",
   "tags": [
    "grammar:〜つつある"
   ]
@@ -3315,286 +435,16 @@
   "id": "g80",
   "level": "N2",
   "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 増える一方だ。",
+  "qtype": "choice",
+  "stem": "（　）に合うのは？ 景気は回復する（　）だ。",
   "choices": [
-   "〜一方だ",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 3,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g81",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 病気で、休まざるを得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "文法",
-   "正しい",
-   "使い方"
+   "一方",
+   "ばかり",
+   "ところ",
+   "わけ"
   ],
   "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g82",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 嫌いなわけではない。",
-  "choices": [
-   "〜わけではない",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 1,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g83",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 早いに越したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 2,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g84",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 改善しつつある。",
-  "choices": [
-   "〜つつある",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 3,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g85",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 増える一方だ。",
-  "choices": [
-   "〜一方だ",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g86",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 病気で、休まざるを得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 1,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g87",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 嫌いなわけではない。",
-  "choices": [
-   "〜わけではない",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 2,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g88",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 早いに越したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 3,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g89",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 改善しつつある。",
-  "choices": [
-   "〜つつある",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g90",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 増える一方だ。",
-  "choices": [
-   "〜一方だ",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 1,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
-  "tags": [
-   "grammar:〜一方だ"
-  ]
- },
- {
-  "id": "g91",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 病気で、休まざるを得ない。",
-  "choices": [
-   "〜ざるを得ない",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 2,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành …",
-  "tags": [
-   "grammar:〜ざるを得ない"
-  ]
- },
- {
-  "id": "g92",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 嫌いなわけではない。",
-  "choices": [
-   "〜わけではない",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 3,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là …",
-  "tags": [
-   "grammar:〜わけではない"
-  ]
- },
- {
-  "id": "g93",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 早いに越したことはない。",
-  "choices": [
-   "〜に越したことはない",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa … là tốt nhất",
-  "tags": [
-   "grammar:〜に越したことはない"
-  ]
- },
- {
-  "id": "g94",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 改善しつつある。",
-  "choices": [
-   "〜つつある",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 1,
-  "explanation_vi": "〜つつある nghĩa đang dần …",
-  "tags": [
-   "grammar:〜つつある"
-  ]
- },
- {
-  "id": "g95",
-  "level": "N2",
-  "section": "grammar",
-  "qtype": "order",
-  "stem": "Sắp xếp đúng: 増える一方だ。",
-  "choices": [
-   "〜一方だ",
-   "文法",
-   "正しい",
-   "使い方"
-  ],
-  "answer": 2,
-  "explanation_vi": "〜一方だ nghĩa cứ ngày càng …",
+  "explanation_vi": "〜一方だ ＝ cứ ngày càng … .",
   "tags": [
    "grammar:〜一方だ"
   ]
@@ -3604,15 +454,15 @@
   "level": "N2",
   "section": "grammar",
   "qtype": "choice",
-  "stem": "（　）に合うのは？ mẫu 〜ざるを得ない",
+  "stem": "（　）に合うのは？ 台風が来ているので、出発を延ばさ（　）得ない。",
   "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
+   "ないで",
+   "ざるを",
+   "なかったり",
+   "ないと"
   ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành",
+  "answer": 1,
+  "explanation_vi": "延ばさざるを得ない ＝ đành phải hoãn xuất phát.",
   "tags": [
    "grammar:〜ざるを得ない"
   ]
@@ -3622,15 +472,15 @@
   "level": "N2",
   "section": "grammar",
   "qtype": "choice",
-  "stem": "（　）に合うのは？ mẫu 〜わけではない",
+  "stem": "（　）に合うのは？ 安い（　）ではないが、便利なホテルだ。",
   "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
+   "ため",
+   "せい",
+   "わけ",
+   "おかげ"
   ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là",
+  "answer": 2,
+  "explanation_vi": "安いわけではない ＝ không hẳn là rẻ.",
   "tags": [
    "grammar:〜わけではない"
   ]
@@ -3640,15 +490,15 @@
   "level": "N2",
   "section": "grammar",
   "qtype": "choice",
-  "stem": "（　）に合うのは？ mẫu 〜に越したことはない",
+  "stem": "（　）に合うのは？ 確認は慎重である（　）越したことはない。",
   "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
+   "を",
+   "が",
+   "で",
+   "に"
   ],
-  "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa là tốt nhất",
+  "answer": 3,
+  "explanation_vi": "慎重であるに越したことはない ＝ cẩn thận là tốt nhất.",
   "tags": [
    "grammar:〜に越したことはない"
   ]
@@ -3658,15 +508,15 @@
   "level": "N2",
   "section": "grammar",
   "qtype": "choice",
-  "stem": "（　）に合うのは？ mẫu 〜つつある",
+  "stem": "（　）に合うのは？ 病気は少しずつ良くなり（　）ある。",
   "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
+   "ながらも",
+   "つつ",
+   "ついで",
+   "かたわら"
   ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần",
+  "answer": 1,
+  "explanation_vi": "良くなりつつある ＝ đang dần khỏi bệnh.",
   "tags": [
    "grammar:〜つつある"
   ]
@@ -3676,107 +526,1313 @@
   "level": "N2",
   "section": "grammar",
   "qtype": "choice",
-  "stem": "（　）に合うのは？ mẫu 〜一方だ",
+  "stem": "（　）に合うのは？ 物価は上がる（　）だ。",
   "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
+   "ばかりに",
+   "とたん",
+   "一方",
+   "が早いか"
   ],
-  "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa càng ngày càng",
+  "answer": 2,
+  "explanation_vi": "上がる一方だ ＝ cứ ngày càng tăng.",
   "tags": [
    "grammar:〜一方だ"
   ]
  },
  {
-  "id": "gx6",
+  "id": "v101",
   "level": "N2",
-  "section": "grammar",
+  "section": "vocab",
   "qtype": "choice",
-  "stem": "（　）に合うのは？ mẫu 〜ざるを得ない",
+  "stem": "「危険」の読み方は？ (nguy hiểm)",
   "choices": [
-   "〜ざるを得ない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
+   "ぎけん",
+   "きけい",
+   "きけん",
+   "きげん"
   ],
-  "answer": 0,
-  "explanation_vi": "〜ざるを得ない nghĩa phải đành",
+  "answer": 2,
+  "explanation_vi": "危険 = きけん (nguy hiểm)",
   "tags": [
-   "grammar:〜ざるを得ない"
+   "kanji-reading"
   ]
  },
  {
-  "id": "gx7",
+  "id": "v102",
   "level": "N2",
-  "section": "grammar",
+  "section": "vocab",
   "qtype": "choice",
-  "stem": "（　）に合うのは？ mẫu 〜わけではない",
+  "stem": "「安全」の読み方は？ (an toàn)",
   "choices": [
-   "〜わけではない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
+   "あんぜい",
+   "やすぜん",
+   "あんけん",
+   "あんぜん"
   ],
-  "answer": 0,
-  "explanation_vi": "〜わけではない nghĩa không hẳn là",
+  "answer": 3,
+  "explanation_vi": "安全 = あんぜん (an toàn)",
   "tags": [
-   "grammar:〜わけではない"
+   "kanji-reading"
   ]
  },
  {
-  "id": "gx8",
+  "id": "v103",
   "level": "N2",
-  "section": "grammar",
+  "section": "vocab",
   "qtype": "choice",
-  "stem": "（　）に合うのは？ mẫu 〜に越したことはない",
+  "stem": "「自由」の読み方は？ (tự do)",
   "choices": [
-   "〜に越したことはない",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
+   "じゆう",
+   "じいゆう",
+   "じゅう",
+   "しゆう"
   ],
   "answer": 0,
-  "explanation_vi": "〜に越したことはない nghĩa là tốt nhất",
+  "explanation_vi": "自由 = じゆう (tự do)",
   "tags": [
-   "grammar:〜に越したことはない"
+   "kanji-reading"
   ]
  },
  {
-  "id": "gx9",
+  "id": "v104",
   "level": "N2",
-  "section": "grammar",
+  "section": "vocab",
   "qtype": "choice",
-  "stem": "（　）に合うのは？ mẫu 〜つつある",
+  "stem": "「混雑」の読み方は？ (đông đúc)",
   "choices": [
-   "〜つつある",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
+   "ごんざつ",
+   "こんぞう",
+   "こんざつ",
+   "こんさつ"
   ],
-  "answer": 0,
-  "explanation_vi": "〜つつある nghĩa đang dần",
+  "answer": 2,
+  "explanation_vi": "混雑 = こんざつ (đông đúc)",
   "tags": [
-   "grammar:〜つつある"
+   "kanji-reading"
   ]
  },
  {
-  "id": "gx10",
+  "id": "v105",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「渋滞」の読み方は？ (kẹt xe)",
+  "choices": [
+   "じゅうたい",
+   "しぶたい",
+   "こうたい",
+   "じゅうだい"
+  ],
+  "answer": 0,
+  "explanation_vi": "渋滞 = じゅうたい (kẹt xe)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v106",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「遅刻」の読み方は？ (đến muộn)",
+  "choices": [
+   "ちこく",
+   "ちこつ",
+   "ちごく",
+   "おくこく"
+  ],
+  "answer": 0,
+  "explanation_vi": "遅刻 = ちこく (đến muộn)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v107",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「欠席」の読み方は？ (vắng mặt)",
+  "choices": [
+   "けっせき",
+   "けんせき",
+   "けっせい",
+   "かくせき"
+  ],
+  "answer": 0,
+  "explanation_vi": "欠席 = けっせき (vắng mặt)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v108",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「募集」の読み方は？ (tuyển dụng)",
+  "choices": [
+   "もうしゅう",
+   "ぼじゅう",
+   "ぼしゅう",
+   "ぼうしゅう"
+  ],
+  "answer": 2,
+  "explanation_vi": "募集 = ぼしゅう (tuyển dụng)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v109",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「応募」の読み方は？ (ứng tuyển)",
+  "choices": [
+   "おうほ",
+   "おうも",
+   "おぼ",
+   "おうぼ"
+  ],
+  "answer": 3,
+  "explanation_vi": "応募 = おうぼ (ứng tuyển)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v110",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「採用」の読み方は？ (tuyển chọn)",
+  "choices": [
+   "そくよう",
+   "さいおう",
+   "さいゆう",
+   "さいよう"
+  ],
+  "answer": 3,
+  "explanation_vi": "採用 = さいよう (tuyển chọn)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v111",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「給料」の読み方は？ (lương)",
+  "choices": [
+   "くうりょう",
+   "きゅうりょ",
+   "きゅりょう",
+   "きゅうりょう"
+  ],
+  "answer": 3,
+  "explanation_vi": "給料 = きゅうりょう (lương)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v112",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「残業」の読み方は？ (làm thêm giờ)",
+  "choices": [
+   "ざんごう",
+   "ざんぎょう",
+   "さんぎょう",
+   "のこぎょう"
+  ],
+  "answer": 1,
+  "explanation_vi": "残業 = ざんぎょう (làm thêm giờ)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v114",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「承知」の読み方は？ (biết rõ)",
+  "choices": [
+   "じょうち",
+   "しょうち",
+   "しょうし",
+   "しょうぢ"
+  ],
+  "answer": 1,
+  "explanation_vi": "承知 = しょうち (biết rõ, nhận lời)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v115",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「確認」の読み方は？ (xác nhận)",
+  "choices": [
+   "かくじん",
+   "かくねん",
+   "きゃくにん",
+   "かくにん"
+  ],
+  "answer": 3,
+  "explanation_vi": "確認 = かくにん (xác nhận)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v117",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「謝罪」の読み方は？ (xin lỗi)",
+  "choices": [
+   "しゃさい",
+   "しゃざい",
+   "あやざい",
+   "しゃざえ"
+  ],
+  "answer": 1,
+  "explanation_vi": "謝罪 = しゃざい (xin lỗi, tạ lỗi)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v118",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「感謝」の読み方は？ (cảm ơn)",
+  "choices": [
+   "かんさ",
+   "かんじゃ",
+   "かんしゃ",
+   "がんしゃ"
+  ],
+  "answer": 2,
+  "explanation_vi": "感謝 = かんしゃ (cảm ơn, biết ơn)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v119",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「期待」の読み方は？ (kỳ vọng)",
+  "choices": [
+   "きたえ",
+   "きだい",
+   "きたいい",
+   "きたい"
+  ],
+  "answer": 3,
+  "explanation_vi": "期待 = きたい (kỳ vọng)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v120",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「失望」の読み方は？ (thất vọng)",
+  "choices": [
+   "しつぼ",
+   "しつもう",
+   "しちぼう",
+   "しつぼう"
+  ],
+  "answer": 3,
+  "explanation_vi": "失望 = しつぼう (thất vọng)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v121",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「忍耐」の読み方は？ (kiên nhẫn)",
+  "choices": [
+   "にんたい",
+   "じんたい",
+   "にんたえ",
+   "にんだい"
+  ],
+  "answer": 0,
+  "explanation_vi": "忍耐 = にんたい (kiên nhẫn, chịu đựng)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v122",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「勇気」の読み方は？ (dũng khí)",
+  "choices": [
+   "ゆうき",
+   "ゆき",
+   "ゆうぎ",
+   "ようき"
+  ],
+  "answer": 0,
+  "explanation_vi": "勇気 = ゆうき (dũng khí)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v123",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「決心」の読み方は？ (quyết tâm)",
+  "choices": [
+   "けつしん",
+   "けっじん",
+   "けっせん",
+   "けっしん"
+  ],
+  "answer": 3,
+  "explanation_vi": "決心 = けっしん (quyết tâm)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v124",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「後悔」の読み方は？ (hối hận)",
+  "choices": [
+   "こうえ",
+   "こうかい",
+   "こうがい",
+   "ごうかい"
+  ],
+  "answer": 1,
+  "explanation_vi": "後悔 = こうかい (hối hận)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v125",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「反省」の読み方は？ (kiểm điểm)",
+  "choices": [
+   "ほんせい",
+   "はんぜい",
+   "はんしょう",
+   "はんせい"
+  ],
+  "answer": 3,
+  "explanation_vi": "反省 = はんせい (kiểm điểm, tự phê)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v126",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「成長」の読み方は？ (trưởng thành)",
+  "choices": [
+   "せいちょう",
+   "せいちよ",
+   "そだちょう",
+   "せいじょう"
+  ],
+  "answer": 0,
+  "explanation_vi": "成長 = せいちょう (trưởng thành, lớn lên)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v127",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「維持」の読み方は？ (duy trì)",
+  "choices": [
+   "いち",
+   "いし",
+   "いじ",
+   "いじり"
+  ],
+  "answer": 2,
+  "explanation_vi": "維持 = いじ (duy trì)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v128",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「拡大」の読み方は？ (mở rộng)",
+  "choices": [
+   "がくだい",
+   "かくたい",
+   "かくだえ",
+   "かくだい"
+  ],
+  "answer": 3,
+  "explanation_vi": "拡大 = かくだい (mở rộng)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v129",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「増加」の読み方は？ (gia tăng)",
+  "choices": [
+   "そうか",
+   "ぞうか",
+   "ぞか",
+   "ぞうが"
+  ],
+  "answer": 1,
+  "explanation_vi": "増加 = ぞうか (gia tăng)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v130",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「故障」の読み方は？ (hỏng hóc)",
+  "choices": [
+   "こじょう",
+   "こしょう",
+   "こしょ",
+   "ごしょう"
+  ],
+  "answer": 1,
+  "explanation_vi": "故障 = こしょう (hỏng hóc, trục trặc)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v131",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「修理」の読み方は？ (sửa chữa)",
+  "choices": [
+   "すうり",
+   "しゅうり",
+   "しょうり",
+   "しゅり"
+  ],
+  "answer": 1,
+  "explanation_vi": "修理 = しゅうり (sửa chữa)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v132",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「損害」の読み方は？ (thiệt hại)",
+  "choices": [
+   "ぞんがい",
+   "そんがえ",
+   "そんがい",
+   "そんかい"
+  ],
+  "answer": 2,
+  "explanation_vi": "損害 = そんがい (thiệt hại)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v134",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「豊富」の読み方は？ (phong phú)",
+  "choices": [
+   "ほほう",
+   "ほふ",
+   "ほうぶ",
+   "ほうふ"
+  ],
+  "answer": 3,
+  "explanation_vi": "豊富 = ほうふ (phong phú, dồi dào)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v135",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「緊張」の読み方は？ (căng thẳng)",
+  "choices": [
+   "きんちよ",
+   "きんちょ",
+   "きんじょう",
+   "きんちょう"
+  ],
+  "answer": 3,
+  "explanation_vi": "緊張 = きんちょう (căng thẳng, hồi hộp)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "g101",
   "level": "N2",
   "section": "grammar",
   "qtype": "choice",
-  "stem": "（　）に合うのは？ mẫu 〜一方だ",
+  "stem": "（ ）に合うのは？ 雨が降りそうだから、傘を持って行く（ ）。",
   "choices": [
-   "〜一方だ",
-   "〜つもりだ",
-   "〜はずだ",
-   "〜みたいだ"
+   "わけではない",
+   "はずがない",
+   "に越したことはない",
+   "ことにしている"
+  ],
+  "answer": 2,
+  "explanation_vi": "〜に越したことはない = làm gì thì tốt hơn, chắc ăn hơn",
+  "tags": [
+   "grammar:nikoshita"
+  ]
+ },
+ {
+  "id": "g102",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 子供は親の言うことを聞く（ ）。",
+  "choices": [
+   "ことだ",
+   "わけだ",
+   "はずだ",
+   "ものだ"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜ものだ = lẽ đương nhiên (đạo lý, chân lý)",
+  "tags": [
+   "grammar:monoda"
+  ]
+ },
+ {
+  "id": "g103",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 母が病気なので、旅行をやめる（ ）。",
+  "choices": [
+   "ざるを得ない",
+   "つもりだ",
+   "はずだ",
+   "みたいだ"
   ],
   "answer": 0,
-  "explanation_vi": "〜一方だ nghĩa càng ngày càng",
+  "explanation_vi": "〜ざるを得ない = đành phải, buộc phải",
   "tags": [
-   "grammar:〜一方だ"
+   "grammar:zaruwoenai"
+  ]
+ },
+ {
+  "id": "g104",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 彼はすべてを知っている（ ）話す。",
+  "choices": [
+   "かのせいで",
+   "かのように",
+   "かのおかげで",
+   "かのために"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜かのように = như thể là",
+  "tags": [
+   "grammar:kanoyouni"
+  ]
+ },
+ {
+  "id": "g105",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 熱が39度もある。今日は会社を休む（ ）。",
+  "choices": [
+   "わけがない",
+   "ほかない",
+   "ものがない",
+   "はずがない"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜ほかない = chỉ còn cách, không còn cách nào khác",
+  "tags": [
+   "grammar:hokanai"
+  ]
+ },
+ {
+  "id": "g106",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ そんなに慌てる（ ）。まだ時間はある。",
+  "choices": [
+   "わけがある",
+   "はずがある",
+   "ことはない",
+   "ことがある"
+  ],
+  "answer": 2,
+  "explanation_vi": "〜ことはない = không cần phải",
+  "tags": [
+   "grammar:kotohanai"
+  ]
+ },
+ {
+  "id": "g107",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ この問題は難しすぎて、子供に解け（ ）。",
+  "choices": [
+   "はずだ",
+   "っこない",
+   "わけだ",
+   "ものだ"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜っこない = tuyệt đối không thể (nhấn mạnh)",
+  "tags": [
+   "grammar:kkonai"
+  ]
+ },
+ {
+  "id": "g108",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 彼女は泣かん（ ）頼んだ。",
+  "choices": [
+   "かけだ",
+   "一方だ",
+   "つつある",
+   "ばかりに"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜んばかりに = như thể sắp (làm gì)",
+  "tags": [
+   "grammar:nbakarini"
+  ]
+ },
+ {
+  "id": "g109",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 最近、日本のアニメが世界で人気を集め（ ）。",
+  "choices": [
+   "がちだ",
+   "つつある",
+   "かけだ",
+   "一方だ"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜つつある = đang dần (diễn biến từ từ)",
+  "tags": [
+   "grammar:tsutsuaru"
+  ]
+ },
+ {
+  "id": "g110",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 町の人口は減る（ ）。",
+  "choices": [
+   "かけだ",
+   "ものだ",
+   "つもりだ",
+   "一方だ"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜一方だ = ngày càng (một chiều hướng)",
+  "tags": [
+   "grammar:ippouda"
+  ]
+ },
+ {
+  "id": "g111",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 空が暗くなり、雨が降り（ ）。",
+  "choices": [
+   "つつある",
+   "かけている",
+   "ものだ",
+   "がちだ"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜かける = sắp, bắt đầu (dở dang)",
+  "tags": [
+   "grammar:kakeru"
+  ]
+ },
+ {
+  "id": "g112",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 彼は疲れていたのか、返事も（ ）寝てしまった。",
+  "choices": [
+   "せずに",
+   "しないように",
+   "するたびに",
+   "したところで"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜ずに = mà không (làm gì)",
+  "tags": [
+   "grammar:zuni"
+  ]
+ },
+ {
+  "id": "g113",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 合格した（ ）、油断してはいけない。",
+  "choices": [
+   "からには",
+   "せいで",
+   "おかげで",
+   "からといって"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜からといって = dù là… cũng không hẳn",
+  "tags": [
+   "grammar:karatoitte"
+  ]
+ },
+ {
+  "id": "g114",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 電車が遅れたのは雪の（ ）。",
+  "choices": [
+   "せいだ",
+   "結果だ",
+   "おかげだ",
+   "ためだ"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜せいだ = tại, do (nguyên nhân xấu)",
+  "tags": [
+   "grammar:seida"
+  ]
+ },
+ {
+  "id": "g115",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 彼の成功は毎日の努力の（ ）。",
+  "choices": [
+   "結果だ",
+   "ためだ",
+   "おかげだ",
+   "せいだ"
+  ],
+  "answer": 2,
+  "explanation_vi": "〜おかげだ = nhờ (nguyên nhân tốt)",
+  "tags": [
+   "grammar:okageda"
+  ]
+ },
+ {
+  "id": "g116",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 年を取る（ ）、物覚えが悪くなる。",
+  "choices": [
+   "につれて",
+   "に関して",
+   "に対して",
+   "によって"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜につれて = càng… càng (thay đổi song song)",
+  "tags": [
+   "grammar:nitsurete"
+  ]
+ },
+ {
+  "id": "g117",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 国（ ）習慣が違う。",
+  "choices": [
+   "によって",
+   "に関して",
+   "につれて",
+   "に対して"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜によって = tùy theo, tùy vào",
+  "tags": [
+   "grammar:niyotte"
+  ]
+ },
+ {
+  "id": "g118",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 環境問題（ ）話し合った。",
+  "choices": [
+   "について",
+   "によって",
+   "に対して",
+   "につれて"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜について = về (chủ đề)",
+  "tags": [
+   "grammar:nitsuite"
+  ]
+ },
+ {
+  "id": "g119",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 社員の意見（ ）、社長は何も言わなかった。",
+  "choices": [
+   "に対して",
+   "について",
+   "によって",
+   "につれて"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜に対して = đối với, trước (ý kiến, hành động)",
+  "tags": [
+   "grammar:nitaishite"
+  ]
+ },
+ {
+  "id": "g120",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 部長が（ ）とおりに進めよう。",
+  "choices": [
+   "お帰りくださった",
+   "お帰りになった",
+   "帰ってさしあげた",
+   "お帰りした"
+  ],
+  "answer": 1,
+  "explanation_vi": "お帰りになる = kính ngữ của 帰る (người trên về)",
+  "tags": [
+   "grammar:keigo"
+  ]
+ },
+ {
+  "id": "g121",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 子供のころ、母にピアノを（ ）。",
+  "choices": [
+   "習わせてあげた",
+   "習われた",
+   "習わせられた",
+   "習わせた"
+  ],
+  "answer": 2,
+  "explanation_vi": "〜させられる = bị bắt (làm gì) — thể sai khiến bị động",
+  "tags": [
+   "grammar:shiekiukemi"
+  ]
+ },
+ {
+  "id": "g122",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 雨が降っ（ ）、試合は行う。",
+  "choices": [
+   "と",
+   "ても",
+   "たら",
+   "ば"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜ても = dù… cũng",
+  "tags": [
+   "grammar:temo"
+  ]
+ },
+ {
+  "id": "g123",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ このボタンを押す（ ）、電気がつく。",
+  "choices": [
+   "のに",
+   "ても",
+   "ので",
+   "と"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜と = cứ… thì (điều kiện tất yếu)",
+  "tags": [
+   "grammar:tojoken"
+  ]
+ },
+ {
+  "id": "g124",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 彼はテレビを見る（ ）で、勉強しない。",
+  "choices": [
+   "ばかり",
+   "もの",
+   "わけ",
+   "ところ"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜ばかりで = chỉ toàn (làm gì mà không làm khác)",
+  "tags": [
+   "grammar:bakari"
+  ]
+ },
+ {
+  "id": "g125",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ もう少しで事故になる（ ）だった。",
+  "choices": [
+   "もの",
+   "ばかり",
+   "わけ",
+   "ところ"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜ところだった = suýt thì (đã)",
+  "tags": [
+   "grammar:tokorodatta"
+  ]
+ },
+ {
+  "id": "g126",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 彼は英語（ ）、日本語も話せない。",
+  "choices": [
+   "どころか",
+   "どころまで",
+   "どころへ",
+   "どころに"
+  ],
+  "answer": 0,
+  "explanation_vi": "AどころかB = A còn chưa xong, nói gì B",
+  "tags": [
+   "grammar:doroka"
+  ]
+ },
+ {
+  "id": "g127",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 彼は先生（ ）、友達だ。",
+  "choices": [
+   "というわけで",
+   "というのに",
+   "というと",
+   "というより"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜というより = thay vì nói là… thì đúng hơn là",
+  "tags": [
+   "grammar:toiuyori"
+  ]
+ },
+ {
+  "id": "g128",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 二度と遅刻する（ ）と決めた。",
+  "choices": [
+   "き",
+   "ぬ",
+   "ず",
+   "まい"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜まい = quyết không (ý chí phủ định)",
+  "tags": [
+   "grammar:mai"
+  ]
+ },
+ {
+  "id": "g129",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 辞書がないので、意味を調べ（ ）。",
+  "choices": [
+   "わけがない",
+   "ようがない",
+   "ことがない",
+   "ものがない"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜ようがない = không có cách để (làm gì)",
+  "tags": [
+   "grammar:youganai"
+  ]
+ },
+ {
+  "id": "g130",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ テレビをつけ（ ）で出かけた。",
+  "choices": [
+   "がち",
+   "きり",
+   "っぱなし",
+   "ずくめ"
+  ],
+  "answer": 2,
+  "explanation_vi": "〜っぱなし = cứ để nguyên (mà không tắt/dọn)",
+  "tags": [
+   "grammar:ppanashi"
+  ]
+ },
+ {
+  "id": "g131",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 今日の会議はいい話（ ）だった。",
+  "choices": [
+   "っぱなし",
+   "がち",
+   "きり",
+   "ずくめ"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜ずくめ = toàn là (điều tốt/xấu)",
+  "tags": [
+   "grammar:zukume"
+  ]
+ },
+ {
+  "id": "g132",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 3時間待った（ ）、彼は現れなかった。",
+  "choices": [
+   "がち",
+   "きり",
+   "ずくめ",
+   "っぱなし"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜きり = rồi thì (không có tiếp diễn)",
+  "tags": [
+   "grammar:kiri"
+  ]
+ },
+ {
+  "id": "g133",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 梅雨のころは雨が降り（ ）だ。",
+  "choices": [
+   "きり",
+   "かけ",
+   "っぽい",
+   "がち"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜がちだ = hay có xu hướng (xấu)",
+  "tags": [
+   "grammar:gachi"
+  ]
+ },
+ {
+  "id": "g134",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 彼は子供（ ）ところがある。",
+  "choices": [
+   "かけ",
+   "がち",
+   "気味",
+   "っぽい"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜っぽい = vẻ, giống như",
+  "tags": [
+   "grammar:ppoi"
+  ]
+ },
+ {
+  "id": "g135",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 少し風邪（ ）だ。",
+  "choices": [
+   "っぽい",
+   "がち",
+   "かけ",
+   "気味"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜気味 = hơi có cảm giác (bệnh, mệt)",
+  "tags": [
+   "grammar:gimi"
+  ]
+ },
+ {
+  "id": "v136",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「玄関」の読み方は？ (cửa ra vào)",
+  "choices": [
+   "げんか",
+   "げんがん",
+   "げんかん",
+   "ごんかん"
+  ],
+  "answer": 2,
+  "explanation_vi": "玄関 = げんかん (cửa ra vào, sảnh)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v137",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「洗濯」の読み方は？ (giặt giũ)",
+  "choices": [
+   "せんたぐ",
+   "せんたく",
+   "せんさく",
+   "せんだく"
+  ],
+  "answer": 1,
+  "explanation_vi": "洗濯 = せんたく (giặt giũ)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "g136",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "stem": "（ ）に合うのは？ 花子の優しさに触れて、泣か（ ）。",
+  "choices": [
+   "ずにはいられなかった",
+   "はずがない",
+   "わけがない",
+   "つもりはない"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜ずにはいられない = không thể không (cảm xúc tự nhiên trào ra)",
+  "tags": [
+   "grammar:zunihairarenai"
+  ]
+ },
+ {
+  "id": "v138",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「布団」の読み方は？ (chăn nệm)",
+  "choices": [
+   "ふだん",
+   "ふとん",
+   "ほとん",
+   "ふとんう"
+  ],
+  "answer": 1,
+  "explanation_vi": "布団 = ふとん (chăn nệm)",
+  "tags": [
+   "kanji-reading"
+  ]
+ },
+ {
+  "id": "v139",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「玄人」の読み方は？ (dân chuyên)",
+  "choices": [
+   "げんにん",
+   "くろと",
+   "くろうと",
+   "げんじん"
+  ],
+  "answer": 2,
+  "explanation_vi": "玄人 = くろうと (dân chuyên, người sành sỏi)",
+  "tags": [
+   "kanji-reading"
   ]
  }
 ]
