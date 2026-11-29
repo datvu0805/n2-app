@@ -1,4 +1,18 @@
 services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: n2-db
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=${POSTGRES_USER:-n2}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-n2change}
+      - POSTGRES_DB=${POSTGRES_DB:-n2app}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    restart: unless-stopped
+
   n2-app:
     build: .
     container_name: n2-app
@@ -6,10 +20,10 @@ services:
       - "3000:3000"
     environment:
       - PORT=3000
-      - SUPABASE_URL=${SUPABASE_URL:-}
-      - SUPABASE_KEY=${SUPABASE_KEY:-}
-      - PIN_SALT=${PIN_SALT:-dev}
+      - DATABASE_URL=postgres://${POSTGRES_USER:-n2}:${POSTGRES_PASSWORD:-n2change}@db:5432/${POSTGRES_DB:-n2app}
       - ADMIN_CODE=${ADMIN_CODE:-}
+    depends_on:
+      - db
     restart: unless-stopped
 
   tunnel:
@@ -19,3 +33,6 @@ services:
       - n2-app
     command: tunnel --url http://n2-app:3000
     restart: unless-stopped
+
+volumes:
+  pgdata:
