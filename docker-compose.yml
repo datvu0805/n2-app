@@ -6,4 +6,16 @@ services:
       - "3000:3000"
     environment:
       - PORT=3000
+      - SUPABASE_URL=${SUPABASE_URL:-}
+      - SUPABASE_KEY=${SUPABASE_KEY:-}
+      - PIN_SALT=${PIN_SALT:-dev}
+      - ADMIN_CODE=${ADMIN_CODE:-}
+    restart: unless-stopped
+
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    container_name: n2-tunnel
+    depends_on:
+      - n2-app
+    command: tunnel --url http://n2-app:3000
     restart: unless-stopped
