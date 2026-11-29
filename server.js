@@ -4,6 +4,17 @@ import path from "node:path";
 import pg from "pg";
 import { normalizeNickname, validateNickname, validatePassword, hashPassword, verifyPassword, rankEntries } from "./lib/leaderboard.js";
 
+// Lọc seed lúc boot: câu thiếu passage/transcript hoặc sai shape bị loại + log,
+// không để lọt vào phòng thi (phòng thủ cho seed sửa tay ngoài pipeline import).
+const { cleanPool } = await import("./lib/seed-pool.ts");
+function clean(arr, name) {
+  const r = cleanPool(arr);
+  if (r.dropped) console.error(`seed ${name}: loai ${r.dropped} cau khong chuan`);
+  arr.length = 0;
+  arr.push(...r.valid);
+  return arr;
+}
+
 const seed = JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"));
 let readingSeed = [];
 try { readingSeed = JSON.parse(fs.readFileSync("data/seed-n2-reading.json", "utf8")); } catch { readingSeed = []; }
@@ -16,6 +27,7 @@ try {
     .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
       && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && (q.section === "vocab" || q.section === "grammar"));
 } catch { genSeed = []; }
+clean(seed, "phase1"); clean(readingSeed, "reading"); clean(listeningSeed, "listening"); clean(genSeed, "gen");
 const vocabPool = [...seed.filter((q) => q.section === "vocab"), ...genSeed.filter((q) => q.section === "vocab")];
 let genGrammarSeed = [];
 try {
@@ -23,6 +35,7 @@ try {
     .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
       && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && q.section === "grammar");
 } catch { genGrammarSeed = []; }
+clean(genGrammarSeed, "gen-grammar");
 const grammarPool = [...seed.filter((q) => q.section === "grammar"), ...genGrammarSeed];
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json" };
 
@@ -323,7 +336,7 @@ const server = http.createServer(async (req, res) => {
     }
     if (url.pathname.startsWith("/audio/") && req.method === "GET") {
       try {
-        const { audioFilePath } = await import("./lib/audio.ts");
+        const { audioFilePath } = await import("./lib/storage.ts");
         const fp = audioFilePath(url.pathname);
         if (!fs.existsSync(fp)) { res.writeHead(404, { "content-type": "text/plain; charset=utf-8" }); res.end("Not found"); return; }
         res.writeHead(200, { "content-type": "audio/mpeg" });

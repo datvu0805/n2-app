@@ -47,6 +47,12 @@ npx vitest run tests/seed.test.ts
 Quy tắc: câu nào báo `trùng stem sau chuẩn hoá` thì xem lại — có thể chỉ
 khác khoảng trắng mà cùng ý, đừng cố nhập cho đủ số lượng.
 
+> Giới hạn đã biết: dedup trong `import-seed` chỉ bắt trùng **khác khoảng
+> trắng/hoa-thường**. Trùng paraphrase đổi từ (vd 彼は学生だ / 彼が学生だ)
+> không bị chặn lúc import — `isParaphraseDuplicate` trong `lib/ai.ts`
+> (ngưỡng cosine 0.93 qua Ollama embedding) để dành cho bước QA hàng loạt
+> có AI, chưa đấu vào import để giữ import chạy offline được.
+
 ## Sự cố thường gặp
 
 - `audio unavailable` (503): VOICEVOX chưa lên — `docker compose logs voicevox`.

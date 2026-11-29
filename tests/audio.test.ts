@@ -2,7 +2,7 @@ import { it, expect, vi, afterEach } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
 import { saveAudioFile } from "../lib/storage";
-import { synthesizeListening, synthesizeDialogue } from "../lib/audio";
+import { synthesizeListening, synthesizeDialogue, audioCacheKey } from "../lib/audio";
 
 afterEach(() => {
   for (const f of fs.readdirSync(path.join("data", "audio"))) {
@@ -72,6 +72,36 @@ it("synthesizeDialogue speaker lạ dùng giọng mặc định, vẫn 2 segment
   expect(seenSpeakers).toEqual([1, 1]);
 });
 
+it("VOICEVOX treo thì timeout và báo audio unavailable", async () => {
+  vi.stubGlobal("fetch", vi.fn(async (_u: string, init?: { signal?: AbortSignal }) =>
+    new Promise<never>((_res, rej) => {
+      if (init?.signal?.aborted) { rej(new Error("aborted")); return; }
+      init?.signal?.addEventListener("abort", () => rej(new Error("aborted")));
+    }),
+  ));
+  const t0 = Date.now();
+  await expect(synthesizeListening("câu timeout " + Date.now(), { timeoutMs: 150 })).rejects.toThrow("audio unavailable");
+  expect(Date.now() - t0).toBeLessThan(9000);
+  vi.unstubAllGlobals();
+});
+
+it("cache rỗng (0 byte) thì build lại chứ không trả file hỏng", async () => {
+  const text = "câu kiểm tra cache rỗng";
+  const name = audioCacheKey({ t: text, s: 0.97 });
+  await saveAudioFile(`${name}.mp3`, Buffer.alloc(0));
+  try {
+    const spy = vi.fn(async () => fakeMp3());
+    const url = await synthesizeListening(text, {
+      synthTurn: spy as never,
+      concatMp3: async () => fakeMp3(),
+    });
+    expect(spy).toHaveBeenCalled();
+    expect(url).toBe(`/audio/${name}.mp3`);
+    expect(fs.statSync(path.join("data", "audio", `${name}.mp3`)).size).toBeGreaterThan(0);
+  } finally {
+    try { fs.unlinkSync(path.join("data", "audio", `${name}.mp3`)); } catch { /* bỏ qua */ }
+  }
+});
 it("VOICEVOX lỗi thì báo audio unavailable (để route trả 503)", async () => {
   await saveAudioFile("aud-probe.mp3", fakeMp3());
   try {

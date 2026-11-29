@@ -67,3 +67,29 @@ it("generateVariant giữ answer và đủ 4 choices; lỗi thì trả câu gố
   vi.stubGlobal("fetch", vi.fn(async () => { throw new Error("down"); }));
   expect(await generateVariant(q)).toEqual(q);
 });
+
+it("generateVariant dùng answer do AI trả về (kể cả khi đảo thứ tự)", async () => {
+  vi.stubGlobal("fetch", vi.fn(async () =>
+    okJson({ response: JSON.stringify({ stem: "Cách đọc của「残業」は？", choices: ["ざんごう", "さんぎょう", "ざんぎょう", "ざんきょう"], answer: 2 }) }),
+  ));
+  const v = await generateVariant(q);
+  expect(v.answer).toBe(2);
+  expect(v.choices[2]).toBe("ざんぎょう");
+});
+
+it("generateVariant answer ngoài 0-3 thì giữ câu gốc", async () => {
+  vi.stubGlobal("fetch", vi.fn(async () =>
+    okJson({ response: JSON.stringify({ stem: "Câu mới?", choices: ["a", "b", "c", "d"], answer: 9 }) }),
+  ));
+  expect(await generateVariant(q)).toEqual(q);
+});
+
+it("explainAnswer fallback khi AI nhắc đáp án khác với đáp án đúng", async () => {
+  vi.stubGlobal("fetch", vi.fn(async () => okJson({ response: "Đáp án đúng là ざんごう vì nghe giống." })));
+  expect(await explainAnswer(q)).toBe(q.explanation_vi);
+});
+
+it("explainAnswer dùng câu AI khi nhắc đúng đáp án, không nhắc đáp án khác", async () => {
+  vi.stubGlobal("fetch", vi.fn(async () => okJson({ response: "Vì 残業 đọc là ざんぎょう." })));
+  expect(await explainAnswer(q)).toBe("Vì 残業 đọc là ざんぎょう.");
+});

@@ -36,11 +36,17 @@ export async function explainAnswer(q: Question, opts?: AiOpts): Promise<string>
       model: OLLAMA_MODEL,
       prompt:
         `Giải thích ngắn gọn (2-3 câu, tiếng Việt, trình độ N2) vì sao đáp án ` +
-        `số ${q.answer} («${q.choices[q.answer]}») đúng cho câu sau:\n${q.stem}\nChỉ trả lời phần giải thích.`,
+        `«${q.choices[q.answer]}» đúng cho câu sau:\n${q.stem}\nChỉ trả lời phần giải thích, ` +
+        `không được gọi một lựa chọn khác là đáp án đúng.`,
       stream: false,
     }, timeoutMs)) as { response?: unknown };
-    if (typeof data.response === "string" && data.response.trim()) return data.response.trim();
-    return q.explanation_vi;
+    if (typeof data.response !== "string" || !data.response.trim()) return q.explanation_vi;
+    const text = data.response.trim();
+    // Chắn ảo giác: nếu AI gọi một lựa chọn KHÁC là đáp án mà không nhắc đáp án đúng → bỏ, dùng câu seed.
+    const correct = q.choices[q.answer];
+    const namesOther = q.choices.some((c, i) => i !== q.answer && c && text.includes(c));
+    if (namesOther && !text.includes(correct)) return q.explanation_vi;
+    return text;
   } catch {
     return q.explanation_vi;
   }
@@ -85,18 +91,22 @@ export async function generateVariant(q: Question, opts?: AiOpts): Promise<Quest
     const data = (await postJson("/api/generate", {
       model: OLLAMA_MODEL,
       prompt:
-        `Viết lại câu trắc nghiệm tiếng Nhật sau thành một biến thể khác ý tương đương, ` +
-        `giữ nguyên đáp án đúng. Trả về DUY NHẤT một object JSON {"stem": string, "choices": [4 chuỗi]}.\n` +
-        `Câu gốc: ${q.stem}\nLựa chọn gốc: ${JSON.stringify(q.choices)}`,
+        `Viết lại câu trắc nghiệm tiếng Nhật sau thành một biến thể khác ý tương đương. ` +
+        `Được đảo thứ tự các lựa chọn. Trả về DUY NHẤT một object JSON ` +
+        `{"stem": string, "choices": [đúng 4 chuỗi], "answer": chỉ số 0-3 của đáp án đúng trong choices mới}.\n` +
+        `Câu gốc: ${q.stem}\nLựa chọn gốc: ${JSON.stringify(q.choices)}\nĐáp án gốc: ${JSON.stringify(q.choices[q.answer])}`,
       stream: false,
       format: "json",
     }, timeoutMs)) as { response?: unknown };
     if (typeof data.response !== "string") return q;
-    const parsed = JSON.parse(data.response) as { stem?: unknown; choices?: unknown };
+    const parsed = JSON.parse(data.response) as { stem?: unknown; choices?: unknown; answer?: unknown };
     if (typeof parsed.stem !== "string" || !parsed.stem.trim()) return q;
     if (!Array.isArray(parsed.choices) || parsed.choices.length !== 4) return q;
     if (!parsed.choices.every((c) => typeof c === "string" && c.trim())) return q;
-    return { ...q, stem: parsed.stem, choices: parsed.choices as [string, string, string, string], answer: q.answer };
+    // Không tin đáp án cũ: buộc AI chỉ rõ đáp án trong choices mới, sai định dạng thì bỏ biến thể.
+    if (!Number.isInteger(parsed.answer) || (parsed.answer as number) < 0 || (parsed.answer as number) > 3) return q;
+    if (parsed.stem === q.stem) return q;
+    return { ...q, stem: parsed.stem, choices: parsed.choices as [string, string, string, string], answer: parsed.answer as 0 | 1 | 2 | 3 };
   } catch {
     return q;
   }
