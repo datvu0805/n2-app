@@ -2,3 +2,5 @@ node_modules/
 .git/
 .superpowers/
 npm-debug.log
+data/raw/
+data/bank-*.json
