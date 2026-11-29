@@ -135,6 +135,18 @@ export function resolveVoice(
   return { mood, age, speakerId, speed: round2(speed), pitch: round2(pitch), intonation: p.intonation };
 }
 
+// Khoảng nghỉ sau mỗi lượt (ms) — sau câu hỏi nghỉ lâu hơn để người nghe kịp suy nghĩ,
+// sau câu buồn/xin lỗi nghỉ nhẹ; giận thì ngắt ngắn, dồn dập.
+export function pauseAfter(mood: Mood): number {
+  switch (mood) {
+    case "question": return 600;
+    case "sad":
+    case "apologetic": return 450;
+    case "angry": return 300;
+    default: return 350;
+  }
+}
+
 function round2(n: number): number {
   return Math.round(n * 100) / 100;
 }

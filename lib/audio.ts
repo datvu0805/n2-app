@@ -7,7 +7,7 @@ import os from "node:os";
 import path from "node:path";
 import { saveAudioFile, audioFilePath } from "./storage.ts";
 import { parseDialogue, type DialogueTurn } from "./dialogue.ts";
-import { resolveVoice, prosodyFor, type Mood, type AgeGroup } from "./mood.ts";
+import { resolveVoice, pauseAfter, prosodyFor, type Mood, type AgeGroup } from "./mood.ts";
 export type { DialogueTurn, Mood, AgeGroup };
 export interface ProsodyOpts { pitch: number; intonation: number }
 
@@ -20,7 +20,7 @@ const DEFAULT_SPEED = 0.97;
 
 export interface AudioDeps {
   synthTurn?: (text: string, speakerId: number, speed: number, prosody?: ProsodyOpts) => Promise<Buffer>;
-  concatMp3?: (wavs: Buffer[]) => Promise<Buffer>;
+  concatMp3?: (wavs: Buffer[], gapsMs?: number[]) => Promise<Buffer>;
   timeoutMs?: number;
 }
 
@@ -71,32 +71,83 @@ async function voicevoxSynth(
   }
 }
 
-function ffmpegConcat(wavs: Buffer[]): Promise<Buffer> {
+function runTool(cmd: string, args: string[], timeout: number): Promise<void> {
+  return new Promise((res, rej) => {
+    execFile(cmd, args, { timeout }, (err) => (err ? rej(err) : res()));
+  });
+}
+
+function probeAudio(wavPath: string): Promise<{ rate: number; channels: number }> {
+  const fallback = { rate: 24000, channels: 1 };
+  return new Promise((res) => {
+    execFile(
+      "ffprobe",
+      ["-v", "error", "-select_streams", "a:0", "-show_entries", "stream=sample_rate,channels", "-of", "csv=p=0", wavPath],
+      { timeout: 15000 },
+      (err, stdout) => {
+        try {
+          if (err) { res(fallback); return; }
+          const parts = String(stdout).trim().split(/[,\s]+/).map(Number);
+          const rate = parts[0], channels = parts[1];
+          res({
+            rate: Number.isFinite(rate) && rate > 0 ? rate : fallback.rate,
+            channels: Number.isFinite(channels) && channels > 0 ? channels : fallback.channels,
+          });
+        } catch { res(fallback); }
+      },
+    );
+  });
+}
+
+function ffmpegConcat(wavs: Buffer[], gapsMs: number[] = []): Promise<Buffer> {
   return new Promise((resolve, reject) => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), "aud-"));
-    try {
-      const files = wavs.map((w, i) => {
-        const f = path.join(dir, `p${i}.wav`);
-        fs.writeFileSync(f, w);
-        return f;
-      });
-      const listFile = path.join(dir, "list.txt");
-      fs.writeFileSync(listFile, files.map((f) => `file '${f.replace(/'/g, "'\\''")}'`).join("\n"));
-      const out = path.join(dir, "out.mp3");
-      execFile("ffmpeg", ["-y", "-f", "concat", "-safe", "0", "-i", listFile, "-c:a", "libmp3lame", out],
-        { timeout: 60000 },
-        (err) => {
-          if (err) { fs.rmSync(dir, { recursive: true, force: true }); reject(new Error("audio unavailable")); return; }
-          try {
-            const bytes = fs.readFileSync(out);
-            fs.rmSync(dir, { recursive: true, force: true });
-            resolve(bytes);
-          } catch (e) { reject(e instanceof Error ? e : new Error("audio unavailable")); }
+    const cleanup = () => { try { fs.rmSync(dir, { recursive: true, force: true }); } catch { /* bỏ qua */ } };
+    const fail = (e: unknown) => { cleanup(); reject(e instanceof Error ? e : new Error("audio unavailable")); };
+    void (async () => {
+      try {
+        const files = wavs.map((w, i) => {
+          const f = path.join(dir, `p${i}.wav`);
+          fs.writeFileSync(f, w);
+          return f;
         });
-    } catch (e) {
-      fs.rmSync(dir, { recursive: true, force: true });
-      reject(e instanceof Error ? e : new Error("audio unavailable"));
-    }
+        const gaps = gapsMs.slice(0, files.length - 1);
+        let ordered = files;
+        if (files.length > 1 && gaps.some((g) => g > 0)) {
+          try {
+            const { rate, channels } = await probeAudio(files[0]);
+            ordered = [];
+            for (let i = 0; i < files.length; i++) {
+              ordered.push(files[i]);
+              const g = i < files.length - 1 ? (gaps[i] ?? 0) : 0;
+              if (g > 0) {
+                const sil = path.join(dir, `s${i}.wav`);
+                await runTool("ffmpeg", [
+                  "-y", "-f", "lavfi", "-i", `anullsrc=r=${rate}:cl=${channels === 2 ? "stereo" : "mono"}`,
+                  "-t", String(Math.min(g, 1500) / 1000),
+                  "-ar", String(rate), "-ac", String(channels), sil,
+                ], 30000);
+                ordered.push(sil);
+              }
+            }
+          } catch { ordered = files; /* không chèn được silence thì ghép khít như cũ */ }
+        }
+        const listFile = path.join(dir, "list.txt");
+        fs.writeFileSync(listFile, ordered.map((f) => `file '${f.replace(/'/g, "'\\''")}'`).join("\n"));
+        const out = path.join(dir, "out.mp3");
+        execFile("ffmpeg", ["-y", "-f", "concat", "-safe", "0", "-i", listFile, "-c:a", "libmp3lame", out],
+          { timeout: 60000 },
+          (err) => {
+            if (err) { fail(err); return; }
+            try {
+              const bytes = fs.readFileSync(out);
+              if (!bytes || bytes.length === 0) { fail(new Error("audio unavailable")); return; }
+              cleanup();
+              resolve(bytes);
+            } catch (e) { fail(e); }
+          });
+      } catch (e) { fail(e); }
+    })();
   });
 }
 
@@ -164,14 +215,15 @@ export async function synthesizeDialogue(
   const concat = deps?.concatMp3 ?? ffmpegConcat;
   const synth = deps?.synthTurn ?? ((t, id, sp, pr) => voicevoxSynth(t, id, sp, pr, timeout));
   const fallback = map[clean[0].speaker] ?? voices[0].speakerId;
-  return cachedOrBuild(cacheKey({ d: clean, s: speed, v: voices }), async () => {
+  const gaps = voices.slice(0, -1).map((v) => pauseAfter(v.mood));
+  return cachedOrBuild(cacheKey({ d: clean, s: speed, v: voices, g: gaps }), async () => {
     const wavs: Buffer[] = [];
     for (let i = 0; i < clean.length; i++) {
       const v = voices[i];
       const id = clean[i].speakerId ?? map[clean[i].speaker] ?? fallback;
       wavs.push(await synth(clean[i].text, id, v.speed, { pitch: v.pitch, intonation: v.intonation }));
     }
-    return concat(wavs);
+    return concat(wavs, gaps);
   });
 }
 

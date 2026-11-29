@@ -23,6 +23,41 @@ it("mỗi lượt có prosody riêng theo ngữ cảnh (hỏi cao hơn buồn)",
   expect(calls[0].id).not.toBe(calls[1].id);
 });
 
+it("giữa các lượt có khoảng nghỉ, sau câu hỏi nghỉ lâu hơn", async () => {
+  const seen: { gaps?: number[] }[] = [];
+  await synthesizeDialogue(
+    [
+      { speaker: "男", text: "明日の会議、何時から？" },
+      { speaker: "女", text: "十時からです。" },
+      { speaker: "男", text: "わかりました。" },
+    ],
+    {
+      synthTurn: (async () => Buffer.from("WAV")) as never,
+      concatMp3: (async (_w: Buffer[], gaps?: number[]) => {
+        seen.push({ gaps });
+        return fakeMp3();
+      }) as never,
+    },
+  );
+  expect(seen).toHaveLength(1);
+  expect(seen[0].gaps).toHaveLength(2);
+  expect(seen[0].gaps![0]).toBeGreaterThan(seen[0].gaps![1]);
+});
+
+it("1 lượt thì không có khoảng nghỉ", async () => {
+  const seen: { gaps?: number[] }[] = [];
+  await synthesizeDialogue(
+    [{ speaker: "男", text: "こんにちは" }],
+    {
+      synthTurn: (async () => Buffer.from("WAV")) as never,
+      concatMp3: (async (_w: Buffer[], gaps?: number[]) => {
+        seen.push({ gaps });
+        return fakeMp3();
+      }) as never,
+    },
+  );
+  expect(seen[0].gaps ?? []).toHaveLength(0);
+});
 it("turn ghi sẵn mood/age được tôn trọng (cách 2)", async () => {
   const calls: { speed: number; prosody: { pitch: number } }[] = [];
   await synthesizeDialogue(
