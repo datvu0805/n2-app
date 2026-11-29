@@ -324,7 +324,13 @@ const server = http.createServer(async (req, res) => {
         const { synthesizeDialogue, synthesizeAuto } = await import("./lib/audio.ts");
         if (Array.isArray(body.turns)) {
           const turns = body.turns.filter((t) => t && typeof t.text === "string" && t.text.trim())
-            .map((t) => ({ speaker: String(t.speaker ?? "A"), text: t.text.trim() }));
+            .map((t) => ({
+              speaker: String(t.speaker ?? "A"),
+              text: t.text.trim(),
+              ...(typeof t.mood === "string" ? { mood: t.mood } : {}),
+              ...(typeof t.age === "string" ? { age: t.age } : {}),
+              ...(Number.isInteger(t.speakerId) ? { speakerId: t.speakerId } : {}),
+            }));
           if (!turns.length) { send(res, 400, { error_vi: "Hội thoại trống, không tạo được audio." }); return; }
           send(res, 200, { audio_url: await synthesizeDialogue(turns) });
           return;

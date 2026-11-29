@@ -7,7 +7,9 @@ import os from "node:os";
 import path from "node:path";
 import { saveAudioFile, audioFilePath } from "./storage.ts";
 import { parseDialogue, type DialogueTurn } from "./dialogue.ts";
-export type { DialogueTurn };
+import { resolveVoice, prosodyFor, type Mood, type AgeGroup } from "./mood.ts";
+export type { DialogueTurn, Mood, AgeGroup };
+export interface ProsodyOpts { pitch: number; intonation: number }
 
 const VOICEVOX_URL = process.env.VOICEVOX_URL ?? "http://voicevox:50021";
 const DEFAULT_SPEAKER = Number(process.env.VOICEVOX_SPEAKER ?? 1);
@@ -17,7 +19,7 @@ const NARRATOR_SPEAKER = Number(process.env.VOICEVOX_NARRATOR ?? 8); // 春日�
 const DEFAULT_SPEED = 0.97;
 
 export interface AudioDeps {
-  synthTurn?: (text: string, speakerId: number, speed: number) => Promise<Buffer>;
+  synthTurn?: (text: string, speakerId: number, speed: number, prosody?: ProsodyOpts) => Promise<Buffer>;
   concatMp3?: (wavs: Buffer[]) => Promise<Buffer>;
   timeoutMs?: number;
 }
@@ -35,7 +37,13 @@ function parseSpeakerMap(): Record<string, number> {
   return map;
 }
 
-async function voicevoxSynth(text: string, speakerId: number, speed: number, timeoutMs: number): Promise<Buffer> {
+async function voicevoxSynth(
+  text: string,
+  speakerId: number,
+  speed: number,
+  prosody: ProsodyOpts = { pitch: 0, intonation: 1.0 },
+  timeoutMs: number,
+): Promise<Buffer> {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
@@ -46,6 +54,8 @@ async function voicevoxSynth(text: string, speakerId: number, speed: number, tim
     if (!q.ok) throw new Error(`audio_query ${q.status}`);
     const query = (await q.json()) as Record<string, unknown>;
     query.speedScale = speed;
+    query.pitchScale = (typeof query.pitchScale === "number" ? query.pitchScale : 0) + prosody.pitch;
+    query.intonationScale = prosody.intonation;
     const s = await fetch(`${VOICEVOX_URL}/synthesis?speaker=${speakerId}`, {
       method: "POST",
       headers: { "content-type": "application/json" },
@@ -120,9 +130,9 @@ export async function synthesizeListening(text: string, deps?: AudioDeps & { spe
   if (!clean) throw new Error("transcript rỗng, không tạo được audio");
   const speed = deps?.speed ?? DEFAULT_SPEED;
   const timeout = deps?.timeoutMs ?? DEFAULT_TIMEOUT_MS;
-  const synth = deps?.synthTurn ?? ((t, id, sp) => voicevoxSynth(t, id, sp, timeout));
+  const synth = deps?.synthTurn ?? ((t, id, sp, pr) => voicevoxSynth(t, id, sp, pr, timeout));
   const concat = deps?.concatMp3 ?? ffmpegConcat;
-  return cachedOrBuild(cacheKey({ t: clean, s: speed }), async () => concat([await synth(clean, DEFAULT_SPEAKER, speed)]));
+  return cachedOrBuild(cacheKey({ t: clean, s: speed }), async () => concat([await synth(clean, DEFAULT_SPEAKER, speed, { pitch: 0, intonation: 1.0 })]));
 }
 
 export async function synthesizeDialogue(
@@ -131,22 +141,36 @@ export async function synthesizeDialogue(
 ): Promise<string> {
   const clean = (turns ?? [])
     .filter((t) => t && typeof t.text === "string" && t.text.trim())
-    .map((t) => ({ speaker: String(t.speaker ?? ""), text: t.text.trim() }));
+    .map((t) => ({
+      speaker: String(t.speaker ?? ""),
+      text: t.text.trim(),
+      mood: (t as DialogueTurn).mood,
+      age: (t as DialogueTurn).age,
+      speakerId: (t as DialogueTurn).speakerId,
+    }));
   if (clean.length === 0) throw new Error("hội thoại rỗng, không tạo được audio");
   const speed = deps?.speed ?? DEFAULT_SPEED;
   const timeout = deps?.timeoutMs ?? DEFAULT_TIMEOUT_MS;
+  const context = clean.map((t) => t.text).join(" ");
+  const voices = clean.map((t) =>
+    resolveVoice(t.speaker, t.text, context, { mood: t.mood, age: t.age, speakerId: t.speakerId }),
+  );
   const map = deps?.speakerMap ?? {
     ...parseSpeakerMap(),
     "男": MALE_SPEAKER,
     "女": FEMALE_SPEAKER,
     "": NARRATOR_SPEAKER,
   };
-  const fallback = map[clean[0].speaker] ?? DEFAULT_SPEAKER;
-  const synth = deps?.synthTurn ?? ((t, id, sp) => voicevoxSynth(t, id, sp, timeout));
   const concat = deps?.concatMp3 ?? ffmpegConcat;
-  return cachedOrBuild(cacheKey({ d: clean, s: speed, m: map }), async () => {
+  const synth = deps?.synthTurn ?? ((t, id, sp, pr) => voicevoxSynth(t, id, sp, pr, timeout));
+  const fallback = map[clean[0].speaker] ?? voices[0].speakerId;
+  return cachedOrBuild(cacheKey({ d: clean, s: speed, v: voices }), async () => {
     const wavs: Buffer[] = [];
-    for (const t of clean) wavs.push(await synth(t.text, map[t.speaker] ?? fallback, speed));
+    for (let i = 0; i < clean.length; i++) {
+      const v = voices[i];
+      const id = clean[i].speakerId ?? map[clean[i].speaker] ?? fallback;
+      wavs.push(await synth(clean[i].text, id, v.speed, { pitch: v.pitch, intonation: v.intonation }));
+    }
     return concat(wavs);
   });
 }

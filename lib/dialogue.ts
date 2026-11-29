@@ -1,8 +1,12 @@
 // Tách transcript nghe thành lượt thoại theo marker 男/女.
 // Không marker → 1 lượt dẫn chuyện (speaker ""). Dùng cho hội thoại đa giọng.
+import type { Mood, AgeGroup } from "./mood.ts";
 export interface DialogueTurn {
   speaker: string;
   text: string;
+  mood?: Mood;
+  age?: AgeGroup;
+  speakerId?: number;
 }
 
 const MARK_RE = /(男|女)\s*[「『]([^」』]+)[」』]/g;
