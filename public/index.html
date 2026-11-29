@@ -31,12 +31,30 @@
       <span class="pill pill-xp">📖 <b id="xpG">0</b> ngữ pháp</span>
       <span class="pill pill-fire">🔥 <b id="streak">0</b></span>
     </div>
+    <div class="who" id="whoRow" hidden>Chơi với tên <b id="whoName"></b> · <button id="profileBtn" class="linklike">Hồ sơ</button></div>
     <div class="levelbar" aria-hidden="true"><div id="levelFill" style="width:0%"></div></div>
   </header>
 
   <main>
+    <!-- ĐĂNG KÝ -->
+    <section id="tab-user">
+      <div class="card start-card">
+        <p class="hello">👋 Đăng nhập N2</p>
+        <p class="hint">Mỗi người 1 tài khoản để lên bảng xếp hạng chung.</p>
+        <div class="reg-form">
+          <label for="nickInput">Tên đăng nhập</label>
+          <input id="nickInput" maxlength="20" placeholder="vd: lan" autocomplete="username">
+          <label for="pinInput">Mật khẩu (ít nhất 4 ký tự)</label>
+          <input id="pinInput" type="password" maxlength="72" placeholder="••••••" autocomplete="current-password">
+        </div>
+        <p class="reg-err" id="regErr" role="alert" hidden></p>
+        <button id="loginBtn" class="btn-big">Đăng nhập</button>
+        <button id="regBtn" class="btn-ghost" style="width:100%">Tạo tài khoản mới</button>
+        <p class="hint" id="sbNote" hidden>Database chưa bật — báo admin nhé.</p>
+      </div>
+    </section>
     <!-- LUYỆN -->
-    <section id="tab-luyen">
+    <section id="tab-luyen" hidden>
       <div class="start-card card">
         <p class="hello">Hôm nay học gì nè? 👇</p>
         <div class="seg" role="group" aria-label="Chọn phần">
@@ -60,6 +78,57 @@
       <div id="mock"></div>
     </section>
 
+    <!-- PHÒNG THI -->
+    <section id="tab-exam" hidden>
+      <div class="start-card card exam-card">
+        <p class="hello">⛩️ Phòng thi N2</p>
+        <div class="rules">
+          <p>📝 <b>30 câu</b> ngôn ngữ (từ vựng + ngữ pháp) — <b>30 phút</b></p>
+          <p>📊 Điểm quy đổi <b>/180</b> theo 3 đầu: ngôn ngữ / đọc hiểu / nghe hiểu — đỗ cần <b>≥90</b>, <b>&lt;19</b> một đầu là trượt (điểm liệt)</p>
+          <p>🔒 Đọc hiểu + nghe hiểu <b>sắp có</b> (chờ thêm dữ liệu) — hiện tại tính tham khảo trên phần ngôn ngữ</p>
+          <p>⏱️ Hết giờ <b>tự nộp bài</b>, không pause, không xem đáp án giữa chừng</p>
+          <p>🏆 Điểm nộp lên bảng xếp hạng <b>phòng thi</b> riêng</p>
+        </div>
+        <button id="examBtn" class="btn-big btn-exam">Vào phòng thi</button>
+        <p class="hint">Thi nghiêm như thi thật: chọn đáp án rồi mới được sang câu khác? Không — được xem lại, đổi đáp án thoải mái trước khi nộp.</p>
+      </div>
+      <div id="exam"></div>
+    </section>
+
+    <!-- XẾP HẠNG -->
+    <section id="tab-board" hidden>
+      <div class="card fun-card">
+        <h2>🏆 Top 10 thi thử</h2>
+        <p class="hint">20 câu · điểm cao nhất thắng, bằng điểm thì ai nhanh hơn thắng.</p>
+        <div id="board"></div>
+        <button id="boardReload" class="btn-ghost">Xem lại bảng</button>
+      </div>
+    </section>
+
+    <!-- HỒ SƠ -->
+    <section id="tab-profile" hidden>
+      <div class="card fun-card">
+        <h2>👤 Hồ sơ</h2>
+        <p class="hint">Tên đăng nhập: <b id="pfUser"></b></p>
+        <div class="reg-form">
+          <label for="pfNick">Nickname (tên hiện trên bảng xếp hạng)</label>
+          <input id="pfNick" maxlength="20" placeholder="vd: Lan cute">
+        </div>
+        <div class="q-actions"><button class="btn-next" id="pfSaveNick">Lưu nickname</button></div>
+        <div class="reg-form" style="margin-top:12px">
+          <label for="pfCur">Mật khẩu hiện tại</label>
+          <input id="pfCur" type="password" maxlength="72" autocomplete="current-password">
+          <label for="pfNew">Mật khẩu mới (ít nhất 4 ký tự)</label>
+          <input id="pfNew" type="password" maxlength="72" autocomplete="new-password">
+        </div>
+        <div class="q-actions"><button class="btn-next" id="pfSavePw">Đổi mật khẩu</button></div>
+        <p class="reg-err" id="pfErr" role="alert" hidden></p>
+        <p class="hint" id="pfOk" hidden style="color:#15803d;font-weight:800"></p>
+        <div class="q-actions"><button class="btn-skip" id="pfBack">← Quay lại</button></div>
+        <div class="q-actions"><button class="btn-ghost" id="logoutBtn" style="width:100%">Đăng xuất</button></div>
+      </div>
+    </section>
+
     <!-- TIẾN ĐỘ -->
     <section id="tab-srs" hidden>
       <div class="card fun-card">
@@ -74,7 +143,9 @@
   <nav class="bottomnav" aria-label="Điều hướng">
     <button data-tab="luyen" class="active"><span>✏️</span>Luyện</button>
     <button data-tab="mock"><span>⏱️</span>Thi thử</button>
-    <button data-tab="srs"><span>🏆</span>Tiến độ</button>
+    <button data-tab="exam"><span>⛩️</span>Phòng thi</button>
+    <button data-tab="board"><span>🏆</span>Bảng</button>
+    <button data-tab="srs"><span>📊</span>Tiến độ</button>
   </nav>
 
   <div id="xpFloat" aria-hidden="true"></div>

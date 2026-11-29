@@ -21,12 +21,17 @@ function xpFloat(text) {
 }
 
 // Tabs (bottom nav, one-thumb)
+const TABS = ["user", "luyen", "mock", "exam", "board", "srs", "profile"];
+function showTab(t) {
+  $$(".bottomnav button").forEach((x) => x.classList.toggle("active", x.dataset.tab === t));
+  TABS.forEach((k) => { const el = $("#tab-" + k); if (el) el.hidden = k !== t; });
+  if (t === "srs") renderProgress();
+  if (t === "board") renderBoard();
+}
 $$(".bottomnav button").forEach((b) => b.onclick = () => {
   stopTimer();
-  $$(".bottomnav button").forEach((x) => x.classList.remove("active"));
-  b.classList.add("active");
-  ["luyen", "mock", "srs"].forEach((t) => $("#tab-" + t).hidden = t !== b.dataset.tab);
-  if (b.dataset.tab === "srs") renderProgress();
+  if (!myToken()) { showTab("user"); return; }
+  showTab(b.dataset.tab);
 });
 
 // Section picker
@@ -43,9 +48,14 @@ async function fetchQuiz(sec, n) {
   const ctrl = new AbortController();
   const to = setTimeout(() => ctrl.abort(), 8000);
   try {
-    const r = await fetch(`/api/quiz?section=${sec}&n=${n}`, { signal: ctrl.signal });
+    const recent = store.get("n2_recent", []);
+    const ex = recent.length ? `&exclude=${encodeURIComponent(recent.join(","))}` : "";
+    const r = await fetch(`/api/quiz?section=${sec}&n=${n}${ex}`, { signal: ctrl.signal });
     if (!r.ok) throw new Error("http " + r.status);
-    return await r.json();
+    const qs = await r.json();
+    const keep = [...qs.map((q) => q.id), ...recent].slice(0, 60);
+    store.set("n2_recent", keep);
+    return qs;
   } finally { clearTimeout(to); }
 }
 const netErr = (box, retry) => {
@@ -53,7 +63,6 @@ const netErr = (box, retry) => {
   box.querySelector("button").onclick = retry;
 };
 const KEYS = ["A", "B", "C", "D"];
-const SEC_LABEL = { vocab: "🈷️ Từ vựng", grammar: "🧩 Ngữ pháp" };
 
 // ---- LUYỆN: 1 câu / màn, feedback ngay, auto-next ----
 async function startQuiz() {
@@ -157,6 +166,8 @@ async function startMock() {
   catch { netErr(box, startMock); return; }
 
   let idx = 0, timeLeft = 600;
+  const t0 = Date.now();
+  submitting = false;
   const picks = new Array(qs.length).fill(null);
   box.innerHTML = `<div class="card">
     <div class="q-top"><span class="q-count" id="mc"></span><span class="timer" id="mt"></span></div>
@@ -194,7 +205,9 @@ async function startMock() {
     };
   }
 
-  function finish() {
+  async function finish() {
+    if (submitting) return;
+    submitting = true;
     stopTimer();
     let score = 0;
     const rows = qs.map((q, i) => {
@@ -207,13 +220,194 @@ async function startMock() {
     const st = xp();
     if (pass) { st.vocab += 20; st.streak += 1; store.set("xp", st); renderXp(); xpFloat("+20 XP 🎉"); buzz(true); }
     else buzz(false);
+    const duration_sec = Math.max(1, Math.round((Date.now() - t0) / 1000));
     mpf.style.width = "100%"; tEl.textContent = timeLeft <= 0 ? "Hết giờ!" : "Đã nộp!";
     qEl.innerHTML = `<div class="result"><p class="big">${pass ? "🏆" : "📝"}</p>
       <h3>${timeLeft <= 0 ? "Hết giờ! " : ""}Bạn đúng ${score}/${qs.length} (${pct}%)</h3>
-      <p class="hint">${pass ? "Đạt mock mini! Thưởng +20 XP 🎉" : "Chưa đạt 60% — ôn tiếp nhé 💪"}</p></div>` +
-      rows.map((r, i) => `<div class="exp show ${r.ok ? "ok" : "ng"}">Câu ${i + 1}: ${r.ok ? "✅ Đúng" : `❌ Sai — đáp án: <b>${r.q.choices[r.q.answer]}</b>`}<br>${r.q.explanation_vi}</div>`).join("") +
+      <p class="hint">${pass ? "Đạt mock mini! Thưởng +20 XP 🎉" : "Chưa đạt 60% — ôn tiếp nhé 💪"}</p></div>
+      <div id="lbslot"><p class="hint">⏳ Đang nộp điểm…</p></div>` +
+      rows.map((r, i) => `<div class="exp show ${r.ok ? "ok" : "ng"}">Câu ${i + 1}: ${r.ok ? "✅ Đúng" : `❌ Bạn chọn: <b>${r.pick == null ? "bỏ trống" : esc(r.q.choices[r.pick])}</b> — đáp án: <b>${r.q.choices[r.q.answer]}</b>`}<br>💡 ${r.q.explanation_vi}</div>`).join("") +
       `<div class="q-actions"><button class="btn-next" id="magain">Thi lại</button></div>`;
     qEl.querySelector("#magain").onclick = startMock;
+    const slot = qEl.querySelector("#lbslot");
+    const tok = myToken();
+    if (!tok) {
+      slot.innerHTML = `<p class="hint">📝 Đăng ký tên để lên bảng xếp hạng chung.</p>`;
+    } else {
+      const attempt = (typeof crypto !== "undefined" && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now());
+      const payload = { token: tok, score, total: qs.length, duration_sec, client_attempt_id: attempt };
+      try {
+        const j = await postScore(payload);
+        slot.innerHTML = `<h3 style="margin:12px 0 4px">🏆 Top 10</h3>` + boardHtml(j.top || [], j.myRank || null);
+      } catch (e) {
+        store.set("n2_pending", payload);
+        const msg = (e && e.status === 401) ? "Phiên hết hạn, đăng nhập lại." : ((e && e.msg) || "Mất mạng.");
+        slot.innerHTML = `<p class="hint">⚠️ Chưa nộp được (${esc(msg)}). Bài đã lưu trong máy.</p>
+          <div class="q-actions"><button class="btn-next" id="lbslotRetry">Nộp lại</button></div>`;
+        slot.querySelector("#lbslotRetry").onclick = async () => {
+          try {
+            const j = await postScore({ token: myToken(), ...store.get("n2_pending", payload) });
+            store.set("n2_pending", null);
+            slot.innerHTML = `<h3 style="margin:12px 0 4px">🏆 Top 10</h3>` + boardHtml(j.top || [], j.myRank || null);
+          } catch (e2) { slot.querySelector(".hint").textContent = `⚠️ ${(e2 && e2.msg) || "Mất mạng."} Bài vẫn lưu trong máy.`; }
+        };
+      }
+    }
+    box.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  show();
+}
+
+// ---- PHÒNG THI N2: đề /api/exam, 3 đầu điểm /60, đỗ ≥90 + liệt ≥19 ----
+const PART_LABEL = { lang: "言語知識", reading: "読解", listening: "聴解" };
+const PART_LABEL_VI = { lang: "Ngôn ngữ", reading: "Đọc hiểu", listening: "Nghe hiểu" };
+async function fetchExam(n) {
+  const ctrl = new AbortController();
+  const to = setTimeout(() => ctrl.abort(), 8000);
+  try {
+    const recent = store.get("n2_recent", []);
+    const ex = recent.length ? `&exclude=${encodeURIComponent(recent.join(","))}` : "";
+    const r = await fetch(`/api/exam?n=${n}${ex}`, { signal: ctrl.signal });
+    if (!r.ok) throw new Error("http " + r.status);
+    const paper = await r.json();
+    const keep = [...paper.questions.map((q) => q.id), ...recent].slice(0, 60);
+    store.set("n2_recent", keep);
+    return paper;
+  } finally { clearTimeout(to); }
+}
+// Quy đổi tham khảo: mỗi phần → /60, tổng → /180 (JLPT thật dùng IRT, không công bố).
+function gradeExamClient(picks, paper) {
+  let score = 0;
+  const parts = {};
+  for (const p of paper.parts) {
+    let correct = 0;
+    for (const id of p.questionIds) {
+      const i = paper.questions.findIndex((q) => q.id === id);
+      if (i >= 0 && picks[i] === paper.questions[i].answer) correct++;
+    }
+    parts[p.part] = {
+      correct, total: p.questionIds.length,
+      scaled: p.questionIds.length ? Math.round(correct / p.questionIds.length * 60) : null,
+    };
+  }
+  score = paper.questions.filter((q, i) => picks[i] === q.answer).length;
+  const scaledTotal = Math.round(score / paper.questions.length * 180);
+  const failedParts = Object.keys(parts).filter((k) => parts[k].scaled !== null && parts[k].scaled < 19);
+  return { score, scaledTotal, parts, failedParts, pass: scaledTotal >= 90 && failedParts.length === 0 };
+}
+async function startExam() {
+  stopTimer();
+  const box = $("#exam");
+  box.innerHTML = `<div class="card"><p>⏳ Đang phát đề thi…</p></div>`;
+  let paper;
+  try { paper = await fetchExam(30); }
+  catch { netErr(box, startExam); return; }
+  const qs = paper.questions;
+  if (!qs.length) { box.innerHTML = `<div class="card"><p>Hết câu hỏi mất rồi 😅</p></div>`; return; }
+  let idx = 0, timeLeft = paper.durationSec || 1800, confirmUntil = 0;
+  const t0 = Date.now(); submitting = false;
+  const picks = new Array(qs.length).fill(null);
+  const partOf = (i) => (qs[i].section === "vocab" ? "言語知識・文字語彙" : "言語知識・文法");
+  box.innerHTML = `<div class="card">
+    <div class="q-top"><span class="q-count" id="ec"></span><span class="timer" id="et"></span></div>
+    <div class="progress"><div id="epf"></div></div>
+    <div class="exam-grid" id="egrid" role="group" aria-label="Danh sách câu"></div>
+    <div id="eq"></div></div>`;
+  const tEl = box.querySelector("#et"), qEl = box.querySelector("#eq"),
+        ec = box.querySelector("#ec"), epf = box.querySelector("#epf"),
+        grid = box.querySelector("#egrid");
+  const drawT = () => {
+    tEl.textContent = `⏱ ${Math.floor(timeLeft / 60)}:${String(timeLeft % 60).padStart(2, "0")}`;
+    tEl.classList.toggle("urgent", timeLeft <= 300);
+  };
+  drawT();
+  timer = setInterval(() => { timeLeft--; drawT(); if (timeLeft <= 0) finish(); }, 1000);
+
+  function drawGrid() {
+    grid.innerHTML = qs.map((_, i) =>
+      `<button data-i="${i}" class="${picks[i] != null ? "done" : ""}${i === idx ? " now" : ""}" aria-label="Câu ${i + 1}${picks[i] != null ? " đã làm" : ""}">${i + 1}</button>`).join("");
+    grid.querySelectorAll("button").forEach((b) => b.onclick = () => { idx = Number(b.dataset.i); show(); });
+  }
+  function show() {
+    const q = qs[idx];
+    ec.textContent = `Câu ${idx + 1}/${qs.length} · ${partOf(idx)}`;
+    epf.style.width = (picks.filter((p) => p != null).length / qs.length * 100) + "%";
+    drawGrid();
+    qEl.innerHTML = `<p class="q"><span class="sec-tag">${q.section === "vocab" ? "Từ vựng" : "Ngữ pháp"}</span>${q.stem}</p>` +
+      q.choices.map((c, i) => `<button class="choice ${picks[idx] === i ? "picked" : ""}" data-i="${i}"><span class="key">${KEYS[i]}</span><span>${c}</span></button>`).join("") +
+      `<div class="q-actions">
+        ${idx > 0 ? `<button class="btn-skip" id="eback">← Trước</button>` : ""}
+        ${idx === qs.length - 1 ? `<button class="btn-next" id="esubmit">Nộp bài</button>` : `<button class="btn-next" id="enext">Câu tiếp →</button>`}
+      </div>`;
+    qEl.querySelectorAll(".choice").forEach((b) => b.onclick = () => {
+      picks[idx] = Number(b.dataset.i);
+      qEl.querySelectorAll(".choice").forEach((x) => x.classList.remove("picked"));
+      b.classList.add("picked");
+      drawGrid();
+      epf.style.width = (picks.filter((p) => p != null).length / qs.length * 100) + "%";
+    });
+    const back = qEl.querySelector("#eback");
+    if (back) back.onclick = () => { idx--; show(); };
+    const next = qEl.querySelector("#enext");
+    if (next) next.onclick = () => { idx++; show(); };
+    const sub = qEl.querySelector("#esubmit");
+    if (sub) sub.onclick = () => {
+      const blank = picks.filter((p) => p == null).length;
+      if (Date.now() < confirmUntil || blank === 0) { finish(); return; }
+      confirmUntil = Date.now() + 8000;
+      sub.textContent = `Còn ${blank} câu trống — bấm lại để nộp`;
+    };
+  }
+
+  async function finish() {
+    if (submitting) return;
+    submitting = true;
+    stopTimer();
+    const g = gradeExamClient(picks, paper);
+    const rows = qs.map((q, i) => ({ q, pick: picks[i], ok: picks[i] === q.answer }));
+    const st = xp();
+    if (g.pass) { st.vocab += 30; st.streak += 1; store.set("xp", st); renderXp(); xpFloat("+30 XP 🎉"); buzz(true); }
+    else buzz(false);
+    const duration_sec = Math.max(1, Math.round((Date.now() - t0) / 1000));
+    const partLine = (k) => g.parts[k].scaled === null
+      ? `${PART_LABEL_VI[k]}: 🔒 sắp có`
+      : `${PART_LABEL_VI[k]} ${g.parts[k].scaled}/60${g.failedParts.includes(k) ? " ⚠️liệt" : ""}`;
+    epf.style.width = "100%"; tEl.textContent = timeLeft <= 0 ? "Hết giờ — tự nộp!" : "Đã nộp!";
+    qEl.innerHTML = `<div class="result"><p class="big">${g.pass ? "🌸" : "📝"}</p>
+      <h3>${timeLeft <= 0 ? "Hết giờ! " : ""}${g.pass ? "合格 — Đỗ rồi!" : "不合格 — Chưa đỗ"}</h3>
+      <p><b>${g.scaledTotal}/180</b> (đúng ${g.score}/${qs.length})</p>
+      <p class="hint">${partLine("lang")} · ${partLine("reading")} · ${partLine("listening")}</p>
+      ${g.failedParts.length ? `<p class="hint">⚠️ Điểm liệt (&lt;19/60): ${g.failedParts.map((k) => PART_LABEL_VI[k]).join(", ")} — giỏi phần khác cũng không gánh được.</p>` : ""}
+      <p class="hint">Điểm quy đổi tham khảo (JLPT thật chấm theo IRT, không công bố cách quy đổi). Đọc/nghe có dữ liệu mới tính đỗ chuẩn.</p>
+      ${g.pass ? "<p class='hint'>Đạt! Thưởng +30 XP 🎉</p>" : "<p class='hint'>Ôn tiếp nhé 💪</p>"}</div>
+      <div id="elbslot"><p class="hint">⏳ Đang nộp điểm…</p></div>` +
+      rows.map((r, i) => `<div class="exp show ${r.ok ? "ok" : "ng"}">Câu ${i + 1} [${r.q.section === "vocab" ? "Từ vựng" : "Ngữ pháp"}]: ${r.ok ? "✅ Đúng" : `❌ Bạn chọn: <b>${r.pick == null ? "bỏ trống" : esc(r.q.choices[r.pick])}</b> — đáp án đúng phải là: <b>${r.q.choices[r.q.answer]}</b>`}<br>💡 ${r.q.explanation_vi}</div>`).join("") +
+      `<div class="q-actions"><button class="btn-next" id="eagain">Thi lại</button></div>`;
+    qEl.querySelector("#eagain").onclick = startExam;
+    const slot = qEl.querySelector("#elbslot");
+    const tok = myToken();
+    if (!tok) {
+      slot.innerHTML = `<p class="hint">📝 Đăng nhập để lên bảng xếp hạng chung.</p>`;
+    } else {
+      const attempt = (typeof crypto !== "undefined" && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now());
+      const payload = { token: tok, mode: "exam", score: g.score, total: qs.length, duration_sec, client_attempt_id: attempt };
+      try {
+        const j = await postScore(payload);
+        slot.innerHTML = `<h3 style="margin:12px 0 4px">🏆 Top 10 phòng thi</h3>` + boardHtml(j.top || [], j.myRank || null);
+      } catch (e) {
+        store.set("n2_pending", payload);
+        const msg = (e && e.status === 401) ? "Phiên hết hạn, đăng nhập lại." : ((e && e.msg) || "Mất mạng.");
+        slot.innerHTML = `<p class="hint">⚠️ Chưa nộp được (${esc(msg)}). Bài đã lưu trong máy.</p>
+          <div class="q-actions"><button class="btn-next" id="elbslotRetry">Nộp lại</button></div>`;
+        slot.querySelector("#elbslotRetry").onclick = async () => {
+          try {
+            const j = await postScore({ token: myToken(), ...store.get("n2_pending", payload) });
+            store.set("n2_pending", null);
+            slot.innerHTML = `<h3 style="margin:12px 0 4px">🏆 Top 10 phòng thi</h3>` + boardHtml(j.top || [], j.myRank || null);
+          } catch (e2) { slot.querySelector(".hint").textContent = `⚠️ ${(e2 && e2.msg) || "Mất mạng."} Bài vẫn lưu trong máy.`; }
+        };
+      }
+    }
     box.scrollIntoView({ behavior: "smooth", block: "start" });
   }
   show();
@@ -233,7 +427,149 @@ function renderProgress() {
   $("#badges").innerHTML = badges.length ? badges.map((b) => `<span class="badge">${b}</span>`).join("") : `<p class="hint">Chơi 10 câu để mở huy hiệu đầu tiên 🌱</p>`;
 }
 
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const myToken = () => store.get("n2_token", null);
+const myName = () => store.get("n2_name", null);
+let submitting = false;
+
+function boot() {
+  renderXp();
+  const name = myName();
+  if (myToken() && name) {
+    $("#whoRow").hidden = false; $("#whoName").textContent = name;
+    document.querySelector(".bottomnav").hidden = false;
+    showTab("luyen");
+  } else {
+    $("#whoRow").hidden = true;
+    document.querySelector(".bottomnav").hidden = true;
+    showTab("user");
+  }
+  checkPending();
+}
+function regError(msg) { const e = $("#regErr"); e.hidden = !msg; e.textContent = msg || ""; }
+function readCreds() {
+  const username = $("#nickInput").value, password = $("#pinInput").value;
+  if (username.trim().length < 2) { regError("Tên đăng nhập ít nhất 2 ký tự."); return null; }
+  if (password.length < 4) { regError("Mật khẩu ít nhất 4 ký tự."); return null; }
+  return { username: username.trim(), password };
+}
+async function auth(path, creds, okCode) {
+  regError("");
+  $("#loginBtn").disabled = true; $("#regBtn").disabled = true;
+  try {
+    const r = await fetch(path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(creds) });
+    const j = await r.json().catch(() => ({}));
+    if ((r.status === okCode) && j.token) {
+      store.set("n2_token", j.token); store.set("n2_name", (j.nickname || creds.username).trim());
+      boot();
+    }
+    else if (r.status === 409) regError("Tên này có người dùng rồi, chọn tên khác.");
+    else if (r.status === 401) regError("Sai tên hoặc mật khẩu.");
+    else if (r.status === 503) { $("#sbNote").hidden = false; regError("Database chưa bật — báo admin nhé."); }
+    else regError(j.error_vi || "Lỗi, thử lại sau.");
+  } catch { regError("📡 Mất mạng rồi — kiểm tra mạng rồi bấm lại."); }
+  $("#loginBtn").disabled = false; $("#regBtn").disabled = false;
+}
+async function register() { const c = readCreds(true); if (c) await auth("/api/users", c, 201); }
+async function login() { const c = readCreds(false); if (c) await auth("/api/login", c, 200); }
+
+function boardHtml(top, myRank) {
+  if (!top.length) return `<p class="board-empty">Chưa có ai nộp bài — bạn làm người đầu tiên đi! 🏁</p>`;
+  const medal = ["🥇", "🥈", "🥉"];
+  const me = myName();
+  let h = top.map((e, i) => {
+    const mins = Math.floor(e.duration_sec / 60), secs = String(e.duration_sec % 60).padStart(2, "0");
+    return `<div class="board-row${me && e.user === me ? " me" : ""}"><span class="rank">${medal[i] || (i + 1)}</span><span class="who-name">${esc(e.user)}${me && e.user === me ? " (bạn)" : ""}</span><span class="pts">${e.score}/${e.total} · ${mins}:${secs}</span></div>`;
+  }).join("");
+  if (myRank && myRank > top.length) h += `<p class="my-rank">Bạn đứng thứ ${myRank} — cố lên! 💪</p>`;
+  else if (myRank) h += `<p class="my-rank">Bạn đứng thứ ${myRank}! 🎉</p>`;
+  return h;
+}
+async function renderBoard() {
+  const box = $("#board");
+  box.innerHTML = `<p class="board-empty">⏳ Đang tải bảng…</p>`;
+  try {
+    const tok = myToken();
+    const r = await fetch(`/api/leaderboard?limit=10${tok ? `&token=${encodeURIComponent(tok)}` : ""}`);
+    if (r.status === 503) { box.innerHTML = `<p class="board-empty">Database chưa bật.<br>Báo admin nhé.</p>`; return; }
+    const j = await r.json();
+    box.innerHTML = boardHtml(j.top || [], j.myRank || null);
+  } catch { box.innerHTML = `<p class="board-empty">📡 Mất mạng rồi — bấm "Xem lại bảng" để thử lại.</p>`; }
+}
+async function postScore(p) {
+  const r = await fetch("/api/scores", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(p) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw { status: r.status, msg: j.error_vi || "Lỗi, thử lại sau." };
+  return j;
+}
+function checkPending() {
+  const p = store.get("n2_pending", null);
+  if (!p || !myToken()) return;
+  const box = $("#mock");
+  if (!box) return;
+  box.innerHTML = `<div class="card"><p><b>📝 Còn 1 bài chưa nộp</b> (${p.score}/${p.total})</p>
+    <div class="q-actions"><button class="btn-next" id="retryBtn">Nộp lại</button></div>
+    <p class="hint" id="retryErr"></p></div>`;
+  box.querySelector("#retryBtn").onclick = async () => {
+    try {
+      const j = await postScore({ token: myToken(), ...p });
+      store.set("n2_pending", null);
+      showTab("board");
+      void j;
+    } catch (e) { box.querySelector("#retryErr").textContent = (e && e.msg) || "Mất mạng, thử lại sau."; }
+  };
+}
+
 $("#startBtn").onclick = startQuiz;
 $("#mockBtn").onclick = startMock;
+$("#examBtn").onclick = startExam;
+$("#boardReload").onclick = renderBoard;
+$("#regBtn").onclick = register;
+$("#loginBtn").onclick = login;
+function doLogout() { localStorage.removeItem("n2_token"); localStorage.removeItem("n2_name"); boot(); }
+function pfMsg(ok, text) {
+  const e = $("#pfErr"), o = $("#pfOk");
+  e.hidden = !(!ok && text); e.textContent = (!ok && text) || "";
+  o.hidden = !(ok && text); o.textContent = (ok && text) || "";
+}
+async function loadProfile() {
+  pfMsg(false, "");
+  try {
+    const r = await fetch(`/api/me?token=${encodeURIComponent(myToken())}`);
+    if (r.status === 401) { doLogout(); return; }
+    const j = await r.json();
+    $("#pfUser").textContent = j.username;
+    $("#pfNick").value = j.nickname || "";
+  } catch { pfMsg(false, "📡 Mất mạng rồi — thử lại sau."); }
+}
+async function saveNickname() {
+  const nick = $("#pfNick").value.trim();
+  if (nick.length < 2) { pfMsg(false, "Nickname ít nhất 2 ký tự."); return; }
+  pfMsg(false, "");
+  try {
+    const r = await fetch("/api/profile", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ token: myToken(), nickname: nick }) });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok) {
+      store.set("n2_name", j.nickname); $("#whoName").textContent = j.nickname;
+      pfMsg(true, "Đã lưu nickname mới! 🎉");
+    } else pfMsg(false, j.error_vi || "Lỗi, thử lại sau.");
+  } catch { pfMsg(false, "📡 Mất mạng rồi — thử lại sau."); }
+}
+async function changePassword() {
+  const cur = $("#pfCur").value, nw = $("#pfNew").value;
+  if (nw.length < 4) { pfMsg(false, "Mật khẩu mới ít nhất 4 ký tự."); return; }
+  pfMsg(false, "");
+  try {
+    const r = await fetch("/api/password", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ token: myToken(), current_password: cur, new_password: nw }) });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok) { $("#pfCur").value = ""; $("#pfNew").value = ""; pfMsg(true, "Đổi mật khẩu xong! 🔐"); }
+    else pfMsg(false, j.error_vi || "Lỗi, thử lại sau.");
+  } catch { pfMsg(false, "📡 Mất mạng rồi — thử lại sau."); }
+}
+$("#profileBtn").onclick = () => { showTab("profile"); loadProfile(); };
+$("#pfSaveNick").onclick = saveNickname;
+$("#pfSavePw").onclick = changePassword;
+$("#pfBack").onclick = () => showTab("luyen");
+$("#logoutBtn").onclick = doLogout;
 $("#resetBtn").onclick = () => { localStorage.removeItem("xp"); localStorage.removeItem("hist"); renderXp(); renderProgress(); };
-renderXp();
+boot();
