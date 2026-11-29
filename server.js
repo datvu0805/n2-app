@@ -104,9 +104,16 @@ const server = http.createServer(async (req, res) => {
         reading: readingSeed,
         listening: listeningSeed,
       };
+      // Xáo trộn mỗi lần phát đề để đề không lặp y hệt (pool đọc/nghe hiện vừa đủ
+      // quota nên tập câu có thể trùng, nhưng thứ tự luôn khác; exclude xoay vòng).
+      const shuffle = (arr) => {
+        const a = [...arr];
+        for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[a[i], a[j]] = [a[j], a[i]]; }
+        return a;
+      };
       const takeFresh = (pool, k) => {
         const fresh = pool.filter((q) => !skip.has(q.id));
-        return (fresh.length >= k ? fresh : pool).slice(0, Math.max(0, k));
+        return shuffle(fresh.length >= k ? fresh : pool).slice(0, Math.max(0, k));
       };
       const pick = {
         vocab: takeFresh(poolOf.vocab, Q.vocab),
