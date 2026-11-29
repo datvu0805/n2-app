@@ -101,6 +101,7 @@ async function startQuiz() {
     qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}</span>${stemJP(q)}</p>` +
       (q.passage ? `<div class="passage">${esc(q.passage)}</div>` : "") +
       (q.audio_url ? `<audio controls preload="auto" src="${esc(q.audio_url)}"></audio>` : "") +
+      (q.transcript && !q.audio_url ? `<button class="btn-listen" id="listenBtn">🔊 Nghe (chỉ phát 1 lần)</button><p class="hint">🎙️ Giọng máy tham khảo — thi thật là giọng người đọc.</p>` : "") +
       q.choices.map((c, i) => `<button class="choice" data-i="${i}"><span class="key">${KEYS[i]}</span><span>${c}</span></button>`).join("") +
       `<div class="exp" id="exp" aria-live="polite"></div>
        <div class="q-actions"><button class="btn-skip" id="skip">⏭ Bỏ qua</button></div>`;
@@ -191,6 +192,7 @@ async function startMock() {
     qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}</span>${stemJP(q)}</p>` +
       (q.passage ? `<div class="passage">${esc(q.passage)}</div>` : "") +
       (q.audio_url ? `<audio controls preload="auto" src="${esc(q.audio_url)}"></audio>` : "") +
+      (q.transcript && !q.audio_url ? `<button class="btn-listen" id="listenBtn">🔊 Nghe (chỉ phát 1 lần)</button><p class="hint">🎙️ Giọng máy tham khảo — thi thật là giọng người đọc.</p>` : "") +
       q.choices.map((c, i) => `<button class="choice ${picks[idx] === i ? "picked" : ""}" data-i="${i}"><span class="key">${KEYS[i]}</span><span>${c}</span></button>`).join("") +
       `<div class="q-actions">
         ${idx > 0 ? `<button class="btn-skip" id="back">← Trước</button>` : ""}
@@ -341,6 +343,7 @@ async function startExam() {
     qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}</span>${stemJP(q)}</p>` +
       (q.passage ? `<div class="passage">${esc(q.passage)}</div>` : "") +
       (q.audio_url ? `<audio controls preload="auto" src="${esc(q.audio_url)}"></audio>` : "") +
+      (q.transcript && !q.audio_url ? `<button class="btn-listen" id="listenBtn">🔊 Nghe (chỉ phát 1 lần)</button><p class="hint">🎙️ Giọng máy tham khảo — thi thật là giọng người đọc.</p>` : "") +
       q.choices.map((c, i) => `<button class="choice ${picks[idx] === i ? "picked" : ""}" data-i="${i}"><span class="key">${KEYS[i]}</span><span>${c}</span></button>`).join("") +
       `<div class="q-actions">
         ${idx > 0 ? `<button class="btn-skip" id="eback">← Trước</button>` : ""}
@@ -355,6 +358,26 @@ async function startExam() {
     });
     const back = qEl.querySelector("#eback");
     if (back) back.onclick = () => { idx--; show(); };
+    // Nghe TTS 0 đồng: giọng máy đọc transcript, đúng 1 lần/câu như luật thi thật.
+    const lb = qEl.querySelector("#listenBtn");
+    if (lb) lb.onclick = () => {
+      const synth = window.speechSynthesis;
+      if (!synth || typeof SpeechSynthesisUtterance === "undefined") {
+        lb.textContent = "⚠️ Máy này không đọc được — đọc transcript phía trên nhé";
+        return;
+      }
+      try {
+        synth.cancel();
+        const u = new SpeechSynthesisUtterance(q.transcript);
+        u.lang = "ja-JP"; u.rate = 0.95;
+        const ja = synth.getVoices().filter((v) => (v.lang || "").toLowerCase().startsWith("ja"));
+        if (ja.length) u.voice = ja[0];
+        lb.disabled = true; lb.textContent = "🔊 Đang phát… (1/1)";
+        u.onend = () => { lb.textContent = "🔊 Đã phát 1/1"; };
+        u.onerror = () => { lb.disabled = false; lb.textContent = "🔊 Nghe lại (lỗi giọng đọc)"; };
+        synth.speak(u);
+      } catch { lb.textContent = "⚠️ Không phát được âm thanh"; }
+    };
     const next = qEl.querySelector("#enext");
     if (next) next.onclick = () => { idx++; show(); };
     const sub = qEl.querySelector("#esubmit");

@@ -194,3 +194,5 @@ button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 @media (max-width:360px){.app{padding:8px 8px 96px}.q{font-size:18px}.choice{font-size:16px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .passage{background:#f8fafc;border-left:4px solid #8b5cf6;border-radius:8px;padding:10px 12px;margin:10px 0;font-size:15px;line-height:1.9;white-space:pre-wrap}
+.btn-listen{display:block;width:100%;margin:10px 0;padding:12px;border:none;border-radius:12px;background:#0ea5e9;color:#fff;font-size:16px;font-weight:800;cursor:pointer}
+.btn-listen:disabled{opacity:.55;cursor:default}
