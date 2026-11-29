@@ -278,7 +278,7 @@ function gradeExamClient(picks, paper) {
     };
   }
   score = paper.questions.filter((q, i) => picks[i] === q.answer).length;
-  const scaledTotal = Math.round(score / paper.questions.length * 180);
+  const scaledTotal = paper.questions.length === 0 ? 0 : Math.round(score / paper.questions.length * 180);
   const failedParts = Object.keys(parts).filter((k) => parts[k].scaled !== null && parts[k].scaled < 19);
   return { score, scaledTotal, parts, failedParts, pass: scaledTotal >= 90 && failedParts.length === 0 };
 }

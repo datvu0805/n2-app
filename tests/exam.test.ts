@@ -110,3 +110,11 @@ it("buildFullPaper cắt theo quota từng khối + báo coverage thiếu", () =
   expect(secs.slice(30, 51).every((s) => s === "grammar")).toBe(true);
   expect(secs.slice(51).every((s) => s === "reading")).toBe(true);
 });
+
+it("gradeExam không nổ khi paper rỗng (guard chia 0)", async () => {
+  const { gradeExam } = await import("../lib/exam");
+  const r = gradeExam([], { questions: [], parts: [], durationSec: 0 } as any);
+  expect(r.score).toBe(0);
+  expect(r.scaledTotal).toBe(0);
+  expect(r.pass).toBe(false);
+});

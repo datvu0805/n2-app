@@ -149,7 +149,7 @@ export function gradeExam(
     };
   }
   const score = paper.questions.filter((q, i) => (answers[i] ?? null) === q.answer).length;
-  const scaledTotal = Math.round((score / paper.questions.length) * cfg.scaleMax * 3);
+  const scaledTotal = paper.questions.length === 0 ? 0 : Math.round((score / paper.questions.length) * cfg.scaleMax * 3);
   const available = (Object.keys(parts) as ExamPart[]).filter((k) => parts[k].scaled !== null);
   const failedParts = available.filter((k) => (parts[k].scaled as number) < cfg.passPart);
   return {

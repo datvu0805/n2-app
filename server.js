@@ -17,6 +17,13 @@ try {
       && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && (q.section === "vocab" || q.section === "grammar"));
 } catch { genSeed = []; }
 const vocabPool = [...seed.filter((q) => q.section === "vocab"), ...genSeed.filter((q) => q.section === "vocab")];
+let genGrammarSeed = [];
+try {
+  genGrammarSeed = JSON.parse(fs.readFileSync("data/seed-n2-gen-grammar.json", "utf8"))
+    .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
+      && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && q.section === "grammar");
+} catch { genGrammarSeed = []; }
+const grammarPool = [...seed.filter((q) => q.section === "grammar"), ...genGrammarSeed];
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json" };
 
 let _pool = null;
@@ -108,7 +115,7 @@ const server = http.createServer(async (req, res) => {
       const Q = { vocab: 30, grammar: 21, reading: 24, listening: 32, s1Sec: 6300, s2Sec: 3000 };
       const poolOf = {
         vocab: vocabPool,
-        grammar: seed.filter((q) => q.section === "grammar"),
+        grammar: grammarPool,
         reading: readingSeed,
         listening: listeningSeed,
       };
