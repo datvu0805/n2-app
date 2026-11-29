@@ -1,0 +1,572 @@
+[
+ {
+  "id": "gen-hk1",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「かくにん」と読む漢字はどれ？ (xác nhận)",
+  "choices": [
+   "許可",
+   "確認",
+   "安全",
+   "経験"
+  ],
+  "answer": 1,
+  "explanation_vi": "確認 = かくにん (xác nhận)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk2",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「かんしゃ」と読む漢字はどれ？ (cảm ơn, biết ơn)",
+  "choices": [
+   "玄関",
+   "約束",
+   "感謝",
+   "反省"
+  ],
+  "answer": 2,
+  "explanation_vi": "感謝 = かんしゃ (cảm ơn, biết ơn)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk3",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「かくだい」と読む漢字はどれ？ (mở rộng)",
+  "choices": [
+   "玄関",
+   "募集",
+   "確認",
+   "拡大"
+  ],
+  "answer": 3,
+  "explanation_vi": "拡大 = かくだい (mở rộng)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk4",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「あんぜん」と読む漢字はどれ？ (an toàn)",
+  "choices": [
+   "危険",
+   "反省",
+   "失望",
+   "安全"
+  ],
+  "answer": 3,
+  "explanation_vi": "安全 = あんぜん (an toàn)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk5",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「ぼしゅう」と読む漢字はどれ？ (tuyển dụng)",
+  "choices": [
+   "相談",
+   "募集",
+   "布団",
+   "連絡"
+  ],
+  "answer": 1,
+  "explanation_vi": "募集 = ぼしゅう (tuyển dụng)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk6",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「かんげい」と読む漢字はどれ？ (hoan nghênh)",
+  "choices": [
+   "混雑",
+   "歓迎",
+   "故障",
+   "豊富"
+  ],
+  "answer": 1,
+  "explanation_vi": "歓迎 = かんげい (hoan nghênh)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk7",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「そんがい」と読む漢字はどれ？ (thiệt hại)",
+  "choices": [
+   "損害",
+   "給料",
+   "経験",
+   "許可"
+  ],
+  "answer": 0,
+  "explanation_vi": "損害 = そんがい (thiệt hại)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk8",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「ちこく」と読む漢字はどれ？ (đến muộn)",
+  "choices": [
+   "禁止",
+   "遅刻",
+   "故障",
+   "改善"
+  ],
+  "answer": 1,
+  "explanation_vi": "遅刻 = ちこく (đến muộn)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk9",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「かいぜん」と読む漢字はどれ？ (cải thiện)",
+  "choices": [
+   "勇気",
+   "後悔",
+   "給料",
+   "改善"
+  ],
+  "answer": 3,
+  "explanation_vi": "改善 = かいぜん (cải thiện)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk10",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「ふとん」と読む漢字はどれ？ (chăn nệm)",
+  "choices": [
+   "相談",
+   "約束",
+   "布団",
+   "準備"
+  ],
+  "answer": 2,
+  "explanation_vi": "布団 = ふとん (chăn nệm)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk11",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「はっぴょう」と読む漢字はどれ？ (phát biểu)",
+  "choices": [
+   "残業",
+   "期待",
+   "発表",
+   "勇気"
+  ],
+  "answer": 2,
+  "explanation_vi": "発表 = はっぴょう (phát biểu)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk12",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「こしょう」と読む漢字はどれ？ (hỏng hóc, trục trặc)",
+  "choices": [
+   "緊張",
+   "期待",
+   "安全",
+   "故障"
+  ],
+  "answer": 3,
+  "explanation_vi": "故障 = こしょう (hỏng hóc, trục trặc)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk13",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「はんせい」と読む漢字はどれ？ (kiểm điểm, tự phê)",
+  "choices": [
+   "欠席",
+   "緊張",
+   "反省",
+   "感謝"
+  ],
+  "answer": 2,
+  "explanation_vi": "反省 = はんせい (kiểm điểm, tự phê)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk14",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「せいちょう」と読む漢字はどれ？ (trưởng thành, lớn lên)",
+  "choices": [
+   "自由",
+   "歓迎",
+   "成長",
+   "発表"
+  ],
+  "answer": 2,
+  "explanation_vi": "成長 = せいちょう (trưởng thành, lớn lên)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk15",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「さいよう」と読む漢字はどれ？ (tuyển chọn)",
+  "choices": [
+   "採用",
+   "発表",
+   "失望",
+   "経験"
+  ],
+  "answer": 0,
+  "explanation_vi": "採用 = さいよう (tuyển chọn)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk16",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「しつぼう」と読む漢字はどれ？ (thất vọng)",
+  "choices": [
+   "改善",
+   "経験",
+   "残業",
+   "失望"
+  ],
+  "answer": 3,
+  "explanation_vi": "失望 = しつぼう (thất vọng)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk17",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「きたい」と読む漢字はどれ？ (kỳ vọng)",
+  "choices": [
+   "謝罪",
+   "会議",
+   "期待",
+   "失望"
+  ],
+  "answer": 2,
+  "explanation_vi": "期待 = きたい (kỳ vọng)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk18",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「じゅんび」と読む漢字はどれ？ (chuẩn bị)",
+  "choices": [
+   "約束",
+   "洗濯",
+   "準備",
+   "危険"
+  ],
+  "answer": 2,
+  "explanation_vi": "準備 = じゅんび (chuẩn bị)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk19",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「けっせき」と読む漢字はどれ？ (vắng mặt)",
+  "choices": [
+   "欠席",
+   "約束",
+   "改善",
+   "採用"
+  ],
+  "answer": 0,
+  "explanation_vi": "欠席 = けっせき (vắng mặt)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk20",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「けっしん」と読む漢字はどれ？ (quyết tâm)",
+  "choices": [
+   "約束",
+   "改善",
+   "決心",
+   "禁止"
+  ],
+  "answer": 2,
+  "explanation_vi": "決心 = けっしん (quyết tâm)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk21",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「じゆう」と読む漢字はどれ？ (tự do)",
+  "choices": [
+   "後悔",
+   "努力",
+   "自由",
+   "約束"
+  ],
+  "answer": 2,
+  "explanation_vi": "自由 = じゆう (tự do)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk22",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「ゆうき」と読む漢字はどれ？ (dũng khí)",
+  "choices": [
+   "反省",
+   "勇気",
+   "相談",
+   "混雑"
+  ],
+  "answer": 1,
+  "explanation_vi": "勇気 = ゆうき (dũng khí)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk23",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「きんし」と読む漢字はどれ？ (cấm)",
+  "choices": [
+   "禁止",
+   "安全",
+   "玄人",
+   "会議"
+  ],
+  "answer": 0,
+  "explanation_vi": "禁止 = きんし (cấm)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk24",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「どりょく」と読む漢字はどれ？ (nỗ lực)",
+  "choices": [
+   "残業",
+   "許可",
+   "反省",
+   "努力"
+  ],
+  "answer": 3,
+  "explanation_vi": "努力 = どりょく (nỗ lực)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk25",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「きんちょう」と読む漢字はどれ？ (căng thẳng, hồi hộp)",
+  "choices": [
+   "緊張",
+   "準備",
+   "改善",
+   "決心"
+  ],
+  "answer": 0,
+  "explanation_vi": "緊張 = きんちょう (căng thẳng, hồi hộp)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk26",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「ざんぎょう」と読む漢字はどれ？ (tăng ca)",
+  "choices": [
+   "勇気",
+   "反省",
+   "残業",
+   "玄関"
+  ],
+  "answer": 2,
+  "explanation_vi": "残業 = ざんぎょう (tăng ca)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk27",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「きゅうりょう」と読む漢字はどれ？ (lương)",
+  "choices": [
+   "改善",
+   "経験",
+   "欠席",
+   "給料"
+  ],
+  "answer": 3,
+  "explanation_vi": "給料 = きゅうりょう (lương)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk28",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「けいけん」と読む漢字はどれ？ (kinh nghiệm)",
+  "choices": [
+   "経験",
+   "採用",
+   "残業",
+   "反省"
+  ],
+  "answer": 0,
+  "explanation_vi": "経験 = けいけん (kinh nghiệm)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk29",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「しゃざい」と読む漢字はどれ？ (xin lỗi, tạ lỗi)",
+  "choices": [
+   "故障",
+   "遅刻",
+   "緊張",
+   "謝罪"
+  ],
+  "answer": 3,
+  "explanation_vi": "謝罪 = しゃざい (xin lỗi, tạ lỗi)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ },
+ {
+  "id": "gen-hk30",
+  "level": "N2",
+  "section": "vocab",
+  "qtype": "choice",
+  "stem": "「かいぎ」と読む漢字はどれ？ (cuộc họp)",
+  "choices": [
+   "会議",
+   "自由",
+   "注意",
+   "布団"
+  ],
+  "answer": 0,
+  "explanation_vi": "会議 = かいぎ (cuộc họp)",
+  "tags": [
+   "hyoki",
+   "gen:kuromoji"
+  ]
+ }
+]

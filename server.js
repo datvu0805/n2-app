@@ -9,6 +9,14 @@ let readingSeed = [];
 try { readingSeed = JSON.parse(fs.readFileSync("data/seed-n2-reading.json", "utf8")); } catch { readingSeed = []; }
 let listeningSeed = [];
 try { listeningSeed = JSON.parse(fs.readFileSync("data/seed-n2-listening.json", "utf8")); } catch { listeningSeed = []; }
+// Câu sinh tự động (kuromoji QA): chỉ nhận câu đủ chuẩn, id gắn tiền tố gen-
+let genSeed = [];
+try {
+  genSeed = JSON.parse(fs.readFileSync("data/seed-n2-gen.json", "utf8"))
+    .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
+      && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && (q.section === "vocab" || q.section === "grammar"));
+} catch { genSeed = []; }
+const vocabPool = [...seed.filter((q) => q.section === "vocab"), ...genSeed.filter((q) => q.section === "vocab")];
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json" };
 
 let _pool = null;
@@ -99,7 +107,7 @@ const server = http.createServer(async (req, res) => {
       const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
       const Q = { vocab: 30, grammar: 21, reading: 24, listening: 32, s1Sec: 6300, s2Sec: 3000 };
       const poolOf = {
-        vocab: seed.filter((q) => q.section === "vocab"),
+        vocab: vocabPool,
         grammar: seed.filter((q) => q.section === "grammar"),
         reading: readingSeed,
         listening: listeningSeed,
@@ -147,7 +155,9 @@ const server = http.createServer(async (req, res) => {
       const section = url.searchParams.get("section") || "all";
       const n = Math.min(Number(url.searchParams.get("n")) || 10, 50);
       const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
-      let pool = section === "all" ? seed : seed.filter((q) => q.section === section);
+      // Quiz luyện cũng dùng chung pool mở rộng (gốc + sinh tự động).
+      const quizBase = [...seed, ...genSeed];
+      let pool = section === "all" ? quizBase : quizBase.filter((q) => q.section === section);
       const fresh = pool.filter((q) => !skip.has(q.id));
       if (fresh.length >= n) pool = fresh; // hết câu mới thì dùng lại câu cũ
       const arr = [...pool].sort(() => Math.random() - 0.5).slice(0, n);
