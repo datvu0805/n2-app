@@ -98,7 +98,9 @@ async function startQuiz() {
     const q = qs[idx];
     qc.textContent = `Câu ${idx + 1}/${qs.length}`;
     pf.style.width = (idx / qs.length * 100) + "%";
-    qEl.innerHTML = `<p class="q"><span class="sec-tag">${q.section === "vocab" ? "Từ vựng" : "Ngữ pháp"}</span>${q.stem}</p>` +
+    qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}</span>${stemJP(q)}</p>` +
+      (q.passage ? `<div class="passage">${esc(q.passage)}</div>` : "") +
+      (q.audio_url ? `<audio controls preload="auto" src="${esc(q.audio_url)}"></audio>` : "") +
       q.choices.map((c, i) => `<button class="choice" data-i="${i}"><span class="key">${KEYS[i]}</span><span>${c}</span></button>`).join("") +
       `<div class="exp" id="exp" aria-live="polite"></div>
        <div class="q-actions"><button class="btn-skip" id="skip">⏭ Bỏ qua</button></div>`;
@@ -186,7 +188,9 @@ async function startMock() {
     const q = qs[idx];
     mc.textContent = `Câu ${idx + 1}/${qs.length}`;
     mpf.style.width = (idx / qs.length * 100) + "%";
-    qEl.innerHTML = `<p class="q"><span class="sec-tag">${q.section === "vocab" ? "Từ vựng" : "Ngữ pháp"}</span>${q.stem}</p>` +
+    qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}</span>${stemJP(q)}</p>` +
+      (q.passage ? `<div class="passage">${esc(q.passage)}</div>` : "") +
+      (q.audio_url ? `<audio controls preload="auto" src="${esc(q.audio_url)}"></audio>` : "") +
       q.choices.map((c, i) => `<button class="choice ${picks[idx] === i ? "picked" : ""}" data-i="${i}"><span class="key">${KEYS[i]}</span><span>${c}</span></button>`).join("") +
       `<div class="q-actions">
         ${idx > 0 ? `<button class="btn-skip" id="back">← Trước</button>` : ""}
@@ -259,8 +263,9 @@ async function startMock() {
 }
 
 // ---- PHÒNG THI N2: đề /api/exam, 3 đầu điểm /60, đỗ ≥90 + liệt ≥19 ----
-const PART_LABEL = { lang: "言語知識", reading: "読解", listening: "聴解" };
 const PART_LABEL_VI = { lang: "Ngôn ngữ", reading: "Đọc hiểu", listening: "Nghe hiểu" };
+const secName = (q) => q.section === "vocab" ? "Từ vựng" : q.section === "grammar" ? "Ngữ pháp" : q.section === "reading" ? `Đọc hiểu${q.mondai ? `・${q.mondai}` : ""}` : "Nghe hiểu";
+const stemJP = (q) => String(q.stem ?? "").replace(/\s*\([^()]*\)\s*$/, "");
 async function fetchExam(n) {
   const ctrl = new AbortController();
   const to = setTimeout(() => ctrl.abort(), 8000);
@@ -307,7 +312,7 @@ async function startExam() {
   let idx = 0, timeLeft = paper.durationSec || 1800, confirmUntil = 0;
   const t0 = Date.now(); submitting = false;
   const picks = new Array(qs.length).fill(null);
-  const partOf = (i) => (qs[i].section === "vocab" ? "言語知識・文字語彙" : "言語知識・文法");
+  const partOf = (i) => qs[i].section === "vocab" ? "言語知識・文字語彙" : qs[i].section === "grammar" ? "言語知識・文法" : qs[i].section === "reading" ? `読解・${qs[i].mondai || "読解"}` : "聴解";
   box.innerHTML = `<div class="card">
     <div class="q-top"><span class="q-count" id="ec"></span><span class="timer" id="et"></span></div>
     <div class="progress"><div id="epf"></div></div>
@@ -333,7 +338,9 @@ async function startExam() {
     ec.textContent = `Câu ${idx + 1}/${qs.length} · ${partOf(idx)}`;
     epf.style.width = (picks.filter((p) => p != null).length / qs.length * 100) + "%";
     drawGrid();
-    qEl.innerHTML = `<p class="q"><span class="sec-tag">${q.section === "vocab" ? "Từ vựng" : "Ngữ pháp"}</span>${q.stem}</p>` +
+    qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}</span>${stemJP(q)}</p>` +
+      (q.passage ? `<div class="passage">${esc(q.passage)}</div>` : "") +
+      (q.audio_url ? `<audio controls preload="auto" src="${esc(q.audio_url)}"></audio>` : "") +
       q.choices.map((c, i) => `<button class="choice ${picks[idx] === i ? "picked" : ""}" data-i="${i}"><span class="key">${KEYS[i]}</span><span>${c}</span></button>`).join("") +
       `<div class="q-actions">
         ${idx > 0 ? `<button class="btn-skip" id="eback">← Trước</button>` : ""}
@@ -381,7 +388,7 @@ async function startExam() {
       <p class="hint">Điểm quy đổi tham khảo (JLPT thật chấm theo IRT, không công bố cách quy đổi). Đọc/nghe có dữ liệu mới tính đỗ chuẩn.</p>
       ${g.pass ? "<p class='hint'>Đạt! Thưởng +30 XP 🎉</p>" : "<p class='hint'>Ôn tiếp nhé 💪</p>"}</div>
       <div id="elbslot"><p class="hint">⏳ Đang nộp điểm…</p></div>` +
-      rows.map((r, i) => `<div class="exp show ${r.ok ? "ok" : "ng"}">Câu ${i + 1} [${r.q.section === "vocab" ? "Từ vựng" : "Ngữ pháp"}]: ${r.ok ? "✅ Đúng" : `❌ Bạn chọn: <b>${r.pick == null ? "bỏ trống" : esc(r.q.choices[r.pick])}</b> — đáp án đúng phải là: <b>${r.q.choices[r.q.answer]}</b>`}<br>💡 ${r.q.explanation_vi}</div>`).join("") +
+      rows.map((r, i) => `<div class="exp show ${r.ok ? "ok" : "ng"}">Câu ${i + 1} [${secName(r.q)}]: ${r.ok ? "✅ Đúng" : `❌ Bạn chọn: <b>${r.pick == null ? "bỏ trống" : esc(r.q.choices[r.pick])}</b> — đáp án đúng phải là: <b>${r.q.choices[r.q.answer]}</b>`}<br>💡 ${r.q.explanation_vi}</div>`).join("") +
       `<div class="q-actions"><button class="btn-next" id="eagain">Thi lại</button></div>`;
     qEl.querySelector("#eagain").onclick = startExam;
     const slot = qEl.querySelector("#elbslot");

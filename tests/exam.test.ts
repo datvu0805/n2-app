@@ -24,6 +24,23 @@ it("buildExamPaper xếp từ vựng trước ngữ pháp, đọc/nghe trống c
   expect(byPart.listening).toEqual([]);
 });
 
+it("paper 30 câu luôn có phần đọc (quota ~1/3 như đề thật)", () => {
+  const vs = Array.from({ length: 40 }, (_, i) => q(`v${i}`, "vocab"));
+  const rs = Array.from({ length: 12 }, (_, i) => ({ ...q(`r${i}`, "vocab"), section: "reading" as const, passage: "本文", mondai: "短文" }));
+  const paper = buildExamPaper([...rs, ...vs], 30);
+  expect(paper.questions.length).toBe(30);
+  expect(paper.parts.find((p) => p.part === "reading")?.questionIds.length).toBe(10);
+  expect(paper.parts.find((p) => p.part === "lang")?.questionIds.length).toBe(20);
+  const ids = paper.questions.map((x) => x.id);
+  expect(new Set(ids).size).toBe(30);
+});
+it("buildExamPaper xếp từ vựng → ngữ pháp → đọc hiểu", () => {
+  const r = (id: string): Question => ({ ...q(id, "vocab"), section: "reading" as const, passage: "本文", mondai: "短文" });
+  const paper = buildExamPaper([r("r1"), q("g1", "grammar"), q("v1", "vocab")], 30);
+  expect(paper.questions.map((x) => x.id)).toEqual(["v1", "g1", "r1"]);
+  expect(paper.parts.find((p) => p.part === "reading")?.questionIds).toEqual(["r1"]);
+});
+
 it("làm đúng hết: 180 điểm, đỗ, nhưng báo chưa đủ đọc/nghe", () => {
   const qs = [q("v1", "vocab"), q("g1", "grammar", 2)];
   const paper = buildExamPaper(qs, 30);

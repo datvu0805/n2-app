@@ -137,6 +137,7 @@ body{
 .bottomnav{position:fixed;left:50%;transform:translateX(-50%);bottom:10px;z-index:10;
   width:min(480px,calc(100% - 20px));display:flex;gap:8px;background:#25304ad9;
   backdrop-filter:blur(8px);border-radius:22px;padding:8px}
+.bottomnav[hidden]{display:none}
 .bottomnav button{flex:1;min-height:56px;border:none;border-radius:16px;background:transparent;
   color:#cbd5e1;font-size:13px;font-weight:800;cursor:pointer;display:flex;flex-direction:column;
   align-items:center;justify-content:center;gap:2px}
@@ -150,6 +151,37 @@ body{
 @keyframes fly{from{transform:translate(-50%,0);opacity:1}to{transform:translate(-50%,-90px);opacity:0}}
 
 .fun-card h2{margin:0 0 8px;font-size:19px}
+.exam-card{border-color:#fda4af;box-shadow:0 4px 0 #fb7185}
+.btn-exam{background:linear-gradient(180deg,#fb7185,#e11d48);box-shadow:0 5px 0 #9f1239}
+.rules{text-align:left;background:#fff1f2;border:2px dashed #fda4af;border-radius:14px;
+  padding:10px 14px;margin:10px 0;font-size:14px;line-height:1.7}
+.rules p{margin:4px 0}
+.exam-grid{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.exam-grid button{min-width:44px;min-height:44px;border-radius:12px;border:2px solid #e5e7eb;
+  background:#fff;font-size:14px;font-weight:800;color:var(--muted);cursor:pointer}
+.exam-grid button.done{background:#dcfce7;border-color:var(--green);color:#14532d}
+.exam-grid button.now{background:#25304a;border-color:#25304a;color:#fff}
+.who{font-size:13px;color:var(--muted);margin-top:8px}
+.linklike{border:none;background:none;color:var(--blue);font-size:13px;font-weight:700;cursor:pointer;
+  min-height:44px;padding:8px;text-decoration:underline}
+.reg-form{display:grid;gap:6px;text-align:left;margin:10px 0}
+.reg-form label{font-size:13px;font-weight:800}
+.reg-form input{min-height:52px;font-size:17px;border:2px solid #e5e7eb;border-radius:14px;
+  padding:8px 14px;color:var(--ink);background:#fff;width:100%}
+.reg-form input:focus{border-color:var(--yellow);outline:none}
+.reg-err{background:var(--red-bg);border:2px solid var(--red);border-radius:12px;color:#7f1d1d;
+  font-size:14px;padding:10px;margin:8px 0}
+#guestBtn{margin-top:8px;width:100%}
+
+/* Leaderboard */
+.board-row{display:flex;align-items:center;gap:10px;padding:10px 12px;margin:6px 0;
+  background:#f8fafc;border:2px solid #e5e7eb;border-radius:14px;font-size:15px;min-height:52px}
+.board-row .rank{font-size:18px;font-weight:900;min-width:34px;text-align:center}
+.board-row .who-name{flex:1;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.board-row .pts{font-weight:800;white-space:nowrap}
+.board-row.me{background:#fff7d6;border-color:var(--yellow);box-shadow:0 2px 0 var(--yellow)}
+.board-empty{text-align:center;color:var(--muted);font-size:14px;padding:12px}
+.my-rank{margin-top:8px;font-size:15px;font-weight:800;text-align:center}
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 .badge{background:#fff7d6;border:2px solid var(--yellow);border-radius:14px;padding:8px 12px;font-size:14px;font-weight:700}
 .net-err{background:var(--red-bg);border:2px solid var(--red);border-radius:14px;padding:14px;
@@ -161,3 +193,4 @@ body{
 button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 @media (max-width:360px){.app{padding:8px 8px 96px}.q{font-size:18px}.choice{font-size:16px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.passage{background:#f8fafc;border-left:4px solid #8b5cf6;border-radius:8px;padding:10px 12px;margin:10px 0;font-size:15px;line-height:1.9;white-space:pre-wrap}
