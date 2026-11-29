@@ -7,6 +7,8 @@ import { normalizeNickname, validateNickname, validatePassword, hashPassword, ve
 const seed = JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"));
 let readingSeed = [];
 try { readingSeed = JSON.parse(fs.readFileSync("data/seed-n2-reading.json", "utf8")); } catch { readingSeed = []; }
+let listeningSeed = [];
+try { listeningSeed = JSON.parse(fs.readFileSync("data/seed-n2-listening.json", "utf8")); } catch { listeningSeed = []; }
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json" };
 
 let _pool = null;
@@ -90,29 +92,29 @@ const server = http.createServer(async (req, res) => {
       return;
     }
     if (url.pathname === "/api/exam" && req.method !== "POST") {
-      // Phòng thi N2: từ vựng → ngữ pháp → đọc hiểu (đúng thứ tự đề thật);
-      // nghe trả parts trống — client hiển thị "sắp có" (chờ audio Phase B).
+      // Phòng thi N2: ngôn ngữ 60 / đọc 30 / nghe 10 (mirror lib/exam.ts).
+      // Nghe đọc bằng giọng máy trình duyệt (0 chi phí); có audio_url thì phát file.
       const n = Math.min(Number(url.searchParams.get("n")) || 30, 50);
       const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
       const langQs = [
         ...seed.filter((q) => q.section === "vocab"),
         ...seed.filter((q) => q.section === "grammar"),
       ];
-      // Tỉ trọng như đề thật: đọc hiểu ~1/3 đề thi viết (mirror lib/exam.ts).
       // Hết câu mới thì dùng lại câu cũ (giống /api/quiz), từng phần riêng.
       const takeFresh = (pool, k) => {
         const fresh = pool.filter((q) => !skip.has(q.id));
-        return (fresh.length >= k ? fresh : pool).slice(0, k);
+        return (fresh.length >= k ? fresh : pool).slice(0, Math.max(0, k));
       };
-      const readingQs = takeFresh(readingSeed, Math.min(readingSeed.length, Math.round(n / 3)));
-      const questions = [...takeFresh(langQs, n - readingQs.length), ...readingQs];
+      const readingQs = takeFresh(readingSeed, Math.min(readingSeed.length, Math.round(n * 0.3)));
+      const listeningQs = takeFresh(listeningSeed, Math.min(listeningSeed.length, Math.round(n * 0.1)));
+      const questions = [...takeFresh(langQs, n - readingQs.length - listeningQs.length), ...readingQs, ...listeningQs];
       const inPaper = (arr) => questions.filter((q) => arr.includes(q)).map((q) => q.id);
       send(res, 200, {
         questions,
         parts: [
           { part: "lang", questionIds: inPaper(langQs) },
           { part: "reading", questionIds: inPaper(readingSeed) },
-          { part: "listening", questionIds: [] },
+          { part: "listening", questionIds: inPaper(listeningSeed) },
         ],
         durationSec: 1800,
       });

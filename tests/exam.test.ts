@@ -24,13 +24,19 @@ it("buildExamPaper xếp từ vựng trước ngữ pháp, đọc/nghe trống c
   expect(byPart.listening).toEqual([]);
 });
 
-it("paper 30 câu luôn có phần đọc (quota ~1/3 như đề thật)", () => {
+it("paper 30 câu chia 3 phần (ngôn ngữ 60 / đọc 30 / nghe 10)", () => {
   const vs = Array.from({ length: 40 }, (_, i) => q(`v${i}`, "vocab"));
   const rs = Array.from({ length: 12 }, (_, i) => ({ ...q(`r${i}`, "vocab"), section: "reading" as const, passage: "本文", mondai: "短文" }));
-  const paper = buildExamPaper([...rs, ...vs], 30);
+  const ls = Array.from({ length: 6 }, (_, i) => ({ ...q(`l${i}`, "vocab"), section: "listening" as const, transcript: "本文" }));
+  const paper = buildExamPaper([...ls, ...rs, ...vs], 30);
   expect(paper.questions.length).toBe(30);
-  expect(paper.parts.find((p) => p.part === "reading")?.questionIds.length).toBe(10);
-  expect(paper.parts.find((p) => p.part === "lang")?.questionIds.length).toBe(20);
+  expect(paper.parts.find((p) => p.part === "lang")?.questionIds.length).toBe(18);
+  expect(paper.parts.find((p) => p.part === "reading")?.questionIds.length).toBe(9);
+  expect(paper.parts.find((p) => p.part === "listening")?.questionIds.length).toBe(3);
+  const secs = paper.questions.map((x) => x.section);
+  expect(secs.slice(0, 18).every((s) => s === "vocab")).toBe(true);
+  expect(secs.slice(18, 27).every((s) => s === "reading")).toBe(true);
+  expect(secs.slice(27).every((s) => s === "listening")).toBe(true);
   const ids = paper.questions.map((x) => x.id);
   expect(new Set(ids).size).toBe(30);
 });

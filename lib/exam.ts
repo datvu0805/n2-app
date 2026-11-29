@@ -44,10 +44,12 @@ export function buildExamPaper(all: Question[], n = N2_EXAM.totalQuestions): Exa
   const grammar = all.filter((q) => q.section === "grammar");
   const reading = all.filter((q) => partOfQuestion(q) === "reading");
   const listening = all.filter((q) => partOfQuestion(q) === "listening");
-  // Tỉ trọng như đề thật: đọc hiểu ~1/3 đề thi viết; nghe là section riêng,
-  // chưa có audio nên quota 0 (parts.listening vẫn liệt kê để UI báo "sắp có").
-  const readingN = Math.min(reading.length, Math.round(n / 3));
-  const ordered = [...vocab, ...grammar].slice(0, n - readingN).concat(reading.slice(0, readingN));
+  // Tỉ trọng đề thi viết + nghe riêng: ngôn ngữ 60 / đọc 30 / nghe 10.
+  // parts nào trống thì scaled = null để UI báo "sắp có / tham khảo".
+  const readingN = Math.min(reading.length, Math.round(n * 0.3));
+  const listeningN = Math.min(listening.length, Math.round(n * 0.1));
+  const ordered = [...vocab, ...grammar].slice(0, n - readingN - listeningN)
+    .concat(reading.slice(0, readingN), listening.slice(0, listeningN));
   const ids = new Set(ordered.map((q) => q.id));
   const inPaper = (qs: Question[]) => qs.filter((q) => ids.has(q.id)).map((q) => q.id);
   return {
