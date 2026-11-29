@@ -43,7 +43,6 @@ export function buildExamPaper(all: Question[], n = N2_EXAM.totalQuestions): Exa
   const vocab = all.filter((q) => q.section === "vocab");
   const grammar = all.filter((q) => q.section === "grammar");
   const reading = all.filter((q) => partOfQuestion(q) === "reading");
-  const listening = all.filter((q) => partOfQuestion(q) === "listening");
   // Tỉ trọng như đề thật: đọc hiểu ~1/3 đề thi viết; nghe là section riêng,
   // chưa có audio nên quota 0 (parts.listening vẫn liệt kê để UI báo "sắp có").
   const readingN = Math.min(reading.length, Math.round(n / 3));
