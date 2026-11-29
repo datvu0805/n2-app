@@ -4,3 +4,4 @@ node_modules/
 npm-debug.log
 data/raw/
 data/bank-*.json
+.worktrees/
