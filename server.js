@@ -300,6 +300,40 @@ const server = http.createServer(async (req, res) => {
       })));
       return;
     }
+    if (url.pathname === "/api/audio" && req.method === "POST") {
+      const body = await readBody(req);
+      try {
+        const { synthesizeListening, synthesizeDialogue } = await import("./lib/audio.ts");
+        if (Array.isArray(body.turns)) {
+          const turns = body.turns.filter((t) => t && typeof t.text === "string" && t.text.trim())
+            .map((t) => ({ speaker: String(t.speaker ?? "A"), text: t.text.trim() }));
+          if (!turns.length) { send(res, 400, { error_vi: "Hội thoại trống, không tạo được audio." }); return; }
+          send(res, 200, { audio_url: await synthesizeDialogue(turns) });
+          return;
+        }
+        if (typeof body.transcript === "string" && body.transcript.trim()) {
+          send(res, 200, { audio_url: await synthesizeListening(body.transcript.trim()) });
+          return;
+        }
+        send(res, 400, { error_vi: "Thiếu transcript hoặc turns." });
+      } catch {
+        send(res, 503, { error_vi: "Chưa tạo được audio, thử lại sau." });
+      }
+      return;
+    }
+    if (url.pathname.startsWith("/audio/") && req.method === "GET") {
+      try {
+        const { audioFilePath } = await import("./lib/audio.ts");
+        const fp = audioFilePath(url.pathname);
+        if (!fs.existsSync(fp)) { res.writeHead(404, { "content-type": "text/plain; charset=utf-8" }); res.end("Not found"); return; }
+        res.writeHead(200, { "content-type": "audio/mpeg" });
+        fs.createReadStream(fp).pipe(res);
+      } catch {
+        res.writeHead(404, { "content-type": "text/plain; charset=utf-8" });
+        res.end("Not found");
+      }
+      return;
+    }
     if ((url.pathname === "/api/admin/reset-pin" || url.pathname === "/api/admin/reset-password") && req.method === "POST") {
       const pool = await needDb(res); if (!pool) return;
       const body = await readBody(req);

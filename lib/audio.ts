@@ -1,0 +1,130 @@
+// Tạo audio nghe bằng VOICEVOX local: đơn câu 1 giọng + hội thoại đa giọng.
+// Mỗi lượt thoại map sang 1 speaker id khác nhau, ghép bằng FFmpeg thành 1 file mp3.
+import { createHash } from "node:crypto";
+import { execFile } from "node:child_process";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { saveAudioFile, audioFilePath } from "./storage.ts";
+
+const VOICEVOX_URL = process.env.VOICEVOX_URL ?? "http://voicevox:50021";
+const DEFAULT_SPEAKER = Number(process.env.VOICEVOX_SPEAKER ?? 1);
+const DEFAULT_SPEED = 0.97;
+
+export interface DialogueTurn {
+  speaker: string;
+  text: string;
+}
+
+export interface AudioDeps {
+  synthTurn?: (text: string, speakerId: number, speed: number) => Promise<Buffer>;
+  concatMp3?: (wavs: Buffer[]) => Promise<Buffer>;
+}
+
+function parseSpeakerMap(): Record<string, number> {
+  const raw = process.env.VOICEVOX_SPEAKERS ?? "A=1,B=3";
+  const map: Record<string, number> = {};
+  for (const part of raw.split(",")) {
+    const [k, v] = part.split("=").map((s) => s.trim());
+    if (k && Number.isInteger(Number(v))) map[k] = Number(v);
+  }
+  if (Object.keys(map).length === 0) map.A = DEFAULT_SPEAKER;
+  return map;
+}
+
+async function voicevoxSynth(text: string, speakerId: number, speed: number): Promise<Buffer> {
+  try {
+    const q = await fetch(
+      `${VOICEVOX_URL}/audio_query?speaker=${speakerId}&text=${encodeURIComponent(text)}`,
+      { method: "POST" },
+    );
+    if (!q.ok) throw new Error(`audio_query ${q.status}`);
+    const query = (await q.json()) as Record<string, unknown>;
+    query.speedScale = speed;
+    const s = await fetch(`${VOICEVOX_URL}/synthesis?speaker=${speakerId}`, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(query),
+    });
+    if (!s.ok) throw new Error(`synthesis ${s.status}`);
+    return Buffer.from(await s.arrayBuffer());
+  } catch {
+    throw new Error("audio unavailable");
+  }
+}
+
+function ffmpegConcat(wavs: Buffer[]): Promise<Buffer> {
+  return new Promise((resolve, reject) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "aud-"));
+    try {
+      const files = wavs.map((w, i) => {
+        const f = path.join(dir, `p${i}.wav`);
+        fs.writeFileSync(f, w);
+        return f;
+      });
+      const listFile = path.join(dir, "list.txt");
+      fs.writeFileSync(listFile, files.map((f) => `file '${f.replace(/'/g, "'\\''")}'`).join("\n"));
+      const out = path.join(dir, "out.mp3");
+      execFile("ffmpeg", ["-y", "-f", "concat", "-safe", "0", "-i", listFile, "-c:a", "libmp3lame", out],
+        (err) => {
+          if (err) { fs.rmSync(dir, { recursive: true, force: true }); reject(new Error("audio unavailable")); return; }
+          try {
+            const bytes = fs.readFileSync(out);
+            fs.rmSync(dir, { recursive: true, force: true });
+            resolve(bytes);
+          } catch (e) { reject(e instanceof Error ? e : new Error("audio unavailable")); }
+        });
+    } catch (e) {
+      fs.rmSync(dir, { recursive: true, force: true });
+      reject(e instanceof Error ? e : new Error("audio unavailable"));
+    }
+  });
+}
+
+function cacheKey(obj: unknown): string {
+  return "aud-" + createHash("sha1").update(JSON.stringify(obj), "utf8").digest("hex");
+}
+
+async function cachedOrBuild(name: string, build: () => Promise<Buffer>): Promise<string> {
+  const urlPath = `/audio/${name}.mp3`;
+  try {
+    if (fs.existsSync(audioFilePath(urlPath))) return urlPath;
+  } catch { /* tên không hợp lệ thì build mới */ }
+  let bytes: Buffer;
+  try {
+    bytes = await build();
+  } catch {
+    throw new Error("audio unavailable");
+  }
+  if (!bytes || bytes.length === 0) throw new Error("audio unavailable");
+  return saveAudioFile(`${name}.mp3`, bytes);
+}
+
+export async function synthesizeListening(text: string, deps?: AudioDeps & { speed?: number }): Promise<string> {
+  const clean = String(text ?? "").trim();
+  if (!clean) throw new Error("transcript rỗng, không tạo được audio");
+  const speed = deps?.speed ?? DEFAULT_SPEED;
+  const synth = deps?.synthTurn ?? voicevoxSynth;
+  const concat = deps?.concatMp3 ?? ffmpegConcat;
+  return cachedOrBuild(cacheKey({ t: clean, s: speed }), async () => concat([await synth(clean, DEFAULT_SPEAKER, speed)]));
+}
+
+export async function synthesizeDialogue(
+  turns: DialogueTurn[],
+  deps?: AudioDeps & { speed?: number; speakerMap?: Record<string, number> },
+): Promise<string> {
+  const clean = (turns ?? [])
+    .filter((t) => t && typeof t.text === "string" && t.text.trim())
+    .map((t) => ({ speaker: String(t.speaker ?? "A"), text: t.text.trim() }));
+  if (clean.length === 0) throw new Error("hội thoại rỗng, không tạo được audio");
+  const speed = deps?.speed ?? DEFAULT_SPEED;
+  const map = deps?.speakerMap ?? parseSpeakerMap();
+  const fallback = map[clean[0].speaker] ?? DEFAULT_SPEAKER;
+  const synth = deps?.synthTurn ?? voicevoxSynth;
+  const concat = deps?.concatMp3 ?? ffmpegConcat;
+  return cachedOrBuild(cacheKey({ d: clean, s: speed, m: map }), async () => {
+    const wavs: Buffer[] = [];
+    for (const t of clean) wavs.push(await synth(t.text, map[t.speaker] ?? fallback, speed));
+    return concat(wavs);
+  });
+}

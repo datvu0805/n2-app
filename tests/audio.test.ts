@@ -1,0 +1,85 @@
+import { it, expect, vi, afterEach } from "vitest";
+import fs from "node:fs";
+import path from "node:path";
+import { saveAudioFile } from "../lib/storage";
+import { synthesizeListening, synthesizeDialogue } from "../lib/audio";
+
+afterEach(() => {
+  for (const f of fs.readdirSync(path.join("data", "audio"))) {
+    if (f.startsWith("aud-")) { try { fs.unlinkSync(path.join("data", "audio", f)); } catch { /* bỏ qua */ } }
+  }
+});
+
+const fakeMp3 = () => Buffer.from("ID3" + "fake-mp3-bytes");
+
+it("synthesizeListening cache hit: file có sẵn thì không gọi VOICEVOX", async () => {
+  const first = await synthesizeListening("明日は会議があります", {
+    synthTurn: async () => Buffer.from("WAV"),
+    concatMp3: async () => fakeMp3(),
+  });
+  expect(first.startsWith("/audio/aud-")).toBe(true);
+  const spy = vi.fn(async () => { throw new Error("must not call"); });
+  const second = await synthesizeListening("明日は会議があります", {
+    synthTurn: spy as never,
+    concatMp3: spy as never,
+  });
+  expect(second).toBe(first);
+});
+
+it("synthesizeListening từ chối transcript rỗng", async () => {
+  await expect(synthesizeListening("   ", {
+    synthTurn: async () => Buffer.from("WAV"),
+    concatMp3: async () => fakeMp3(),
+  })).rejects.toThrow();
+});
+
+it("synthesizeDialogue mỗi người một giọng, ghép 1 file mp3 hợp lệ", async () => {
+  const seenSpeakers: number[] = [];
+  const segs: Buffer[][] = [];
+  const url = await synthesizeDialogue(
+    [
+      { speaker: "A", text: "明日の会議、何時から？" },
+      { speaker: "B", text: "十時からです。" },
+    ],
+    {
+      speakerMap: { A: 1, B: 3 },
+      synthTurn: async (text: string, speakerId: number) => {
+        seenSpeakers.push(speakerId);
+        return Buffer.from(`WAV:${speakerId}:${text}`);
+      },
+      concatMp3: async (wavs: Buffer[]) => { segs.push(wavs); return fakeMp3(); },
+    },
+  );
+  expect(seenSpeakers).toEqual([1, 3]);
+  expect(segs).toHaveLength(1);
+  expect(segs[0]).toHaveLength(2);
+  expect(url.startsWith("/audio/aud-")).toBe(true);
+  const bytes = fs.readFileSync(path.join("data", "audio", url.slice("/audio/".length)));
+  expect(bytes.length).toBeGreaterThan(0);
+  expect(bytes.subarray(0, 3).toString()).toBe("ID3");
+});
+
+it("synthesizeDialogue speaker lạ dùng giọng mặc định, vẫn 2 segment", async () => {
+  const seenSpeakers: number[] = [];
+  await synthesizeDialogue(
+    [{ speaker: "A", text: "こんにちは" }, { speaker: "???", text: "おはよう" }],
+    {
+      speakerMap: { A: 1, B: 3 },
+      synthTurn: async (_t: string, id: number) => { seenSpeakers.push(id); return Buffer.from("WAV"); },
+      concatMp3: async () => fakeMp3(),
+    },
+  );
+  expect(seenSpeakers).toEqual([1, 1]);
+});
+
+it("VOICEVOX lỗi thì báo audio unavailable (để route trả 503)", async () => {
+  await saveAudioFile("aud-probe.mp3", fakeMp3());
+  try {
+    await expect(synthesizeListening("câu chưa từng cache " + Date.now(), {
+      synthTurn: async () => { throw new Error("voicevox down"); },
+      concatMp3: async () => fakeMp3(),
+    })).rejects.toThrow("audio unavailable");
+  } finally {
+    try { fs.unlinkSync(path.join("data", "audio", "aud-probe.mp3")); } catch { /* bỏ qua */ }
+  }
+});
