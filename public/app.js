@@ -302,7 +302,7 @@ async function startExam() {
   const picks = new Array(qs.length).fill(null);
   const partOf = (i) => qs[i].section === "vocab" ? "言語知識・文字語彙" : qs[i].section === "grammar" ? "言語知識・文法" : qs[i].section === "reading" ? `読解・${qs[i].mondai || "読解"}` : `聴解・${qs[i].mondai || "聴解"}`;
   box.innerHTML = `<div class="card">
-    <div class="q-top"><span class="q-count" id="ec"></span><span class="timer" id="et"></span></div>
+    <div class="q-top"><span class="q-count" id="ec"></span><span class="timer" id="et"></span><button class="btn-skip" id="ecancel">✕ Hủy bài</button></div>
     <div class="progress"><div id="epf"></div></div>
     ${missing ? `<p class="hint" id="cov">📌 Đề chuẩn còn thiếu: ${missing} — đang bổ sung thêm.</p>` : `<p class="hint" id="cov">📌 Đủ đề chuẩn N2: 75 + 32 câu.</p>`}
     <div class="exam-grid" id="egrid" role="group" aria-label="Danh sách câu"></div>
@@ -321,6 +321,19 @@ async function startExam() {
     if (sec === 0) advanceSection(true);
     else finish();
   }, 1000);
+  // Hủy bài giữa chừng (2 chạm chống bấm nhầm): dừng timer, xóa bài làm, về màn hình chờ.
+  let cancelUntil = 0;
+  const cancelBtn = box.querySelector("#ecancel");
+  cancelBtn.onclick = () => {
+    if (Date.now() < cancelUntil) {
+      stopTimer();
+      box.innerHTML = "";
+      document.querySelector("#tab-exam").scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    cancelUntil = Date.now() + 8000;
+    cancelBtn.textContent = "Bấm lại để hủy bài";
+  };
 
   function advanceSection(auto) {
     stopTimer();
