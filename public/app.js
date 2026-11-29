@@ -63,6 +63,7 @@ const netErr = (box, retry) => {
   box.querySelector("button").onclick = retry;
 };
 const KEYS = ["A", "B", "C", "D"];
+const seqEq = (a, b) => Array.isArray(a) && Array.isArray(b) && a.length === 4 && b.length === 4 && a.every((v, i) => v === b[i]);
 
 // Nghe: ưu tiên audio server (VOICEVOX, có cache + đa giọng hội thoại),
 // rớt xuống TTS 0 đồng của trình duyệt. Đúng 1 lần/câu như luật thi thật.
@@ -134,7 +135,7 @@ async function startQuiz() {
   const tick = () => {
     timeLeft--;
     drawTimer();
-    if (timeLeft <= 0) answer(null);
+    if (timeLeft <= 0) { const q = qs[idx]; q.qtype === "order" ? answerOrder(null) : answer(null); }
   };
   const drawTimer = () => {
     tEl.textContent = `⏱ Còn ${timeLeft}s`;
@@ -147,6 +148,7 @@ async function startQuiz() {
     const q = qs[idx];
     qc.textContent = `Câu ${idx + 1}/${qs.length}`;
     pf.style.width = (idx / qs.length * 100) + "%";
+    if (q.qtype === "order") return showOrder();
     qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}</span>${stemJP(q)}</p>` +
       (q.passage ? `<div class="passage">${esc(q.passage)}</div>` : "") +
       (q.audio_url ? `<audio controls preload="auto" src="${esc(q.audio_url)}"></audio>` : "") +
@@ -158,6 +160,69 @@ async function startQuiz() {
     qEl.querySelector("#skip").onclick = () => answer(null, true);
     const lb0 = qEl.querySelector("#listenBtn");
     if (lb0) lb0.onclick = () => playListening(lb0, q);
+  }
+
+  // SẮP XẾP (並べ替え): bấm từng mảnh theo đúng thứ tự câu.
+  function showOrder() {
+    const q = qs[idx];
+    const seq = [];
+    qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}・sắp xếp</span>${stemJP(q)}</p>` +
+      `<div class="order-slots" id="oslots">${[0, 1, 2, 3].map((i) => `<button class="oslot" data-s="${i}">＿</button>`).join("")}</div>` +
+      q.choices.map((c, i) => `<button class="choice" data-i="${i}"><span class="key">${KEYS[i]}</span><span>${c}</span></button>`).join("") +
+      `<div class="exp" id="exp" aria-live="polite"></div>
+       <div class="q-actions"><button class="btn-skip" id="skip">⏭ Bỏ qua</button><button class="btn-skip" id="undo">↩ Xóa mảnh cuối</button></div>`;
+    const paint = () => {
+      qEl.querySelectorAll(".oslot").forEach((s) => {
+        const v = seq[Number(s.dataset.s)];
+        s.textContent = v == null ? "＿" : q.choices[v];
+        s.classList.toggle("filled", v != null);
+      });
+      qEl.querySelectorAll(".choice").forEach((b) => b.classList.toggle("picked", seq.includes(Number(b.dataset.i))));
+    };
+    qEl.querySelectorAll(".choice").forEach((b) => b.onclick = () => {
+      if (locked) return;
+      const i = Number(b.dataset.i);
+      if (!seq.includes(i) && seq.length < 4) { seq.push(i); paint(); if (seq.length === 4) answerOrder(seq); }
+    });
+    qEl.querySelectorAll(".oslot").forEach((s) => s.onclick = () => {
+      if (locked) return;
+      seq.splice(Number(s.dataset.s), 1); paint();
+    });
+    qEl.querySelector("#undo").onclick = () => { if (!locked) { seq.pop(); paint(); } };
+    qEl.querySelector("#skip").onclick = () => answerOrder(null, true);
+    const lb = qEl.querySelector("#listenBtn");
+    if (lb) lb.onclick = () => playListening(lb, q);
+  }
+
+  function answerOrder(seq, skipped = false) {
+    if (locked) return; locked = true;
+    const q = qs[idx];
+    const ok = !skipped && seqEq(seq, q.order);
+    if (ok) score++;
+    const st = xp();
+    st.streak = ok ? st.streak + 1 : 0;
+    st.best = Math.max(st.best || 0, st.streak);
+    const gained = award(ok, st.streak);
+    st[q.section === "vocab" ? "vocab" : "grammar"] += gained;
+    store.set("xp", st); renderXp();
+    buzz(ok);
+    if (ok && gained) xpFloat(`+${gained} XP 🎉`);
+    const hist = store.get("hist", {});
+    hist[q.id] = { wrong: ok ? 0 : (hist[q.id]?.wrong ?? 0) + 1, last: Date.now() };
+    store.set("hist", hist);
+    const right = q.order.map((i) => q.choices[i]).join("");
+    qEl.querySelectorAll(".choice").forEach((b) => b.disabled = true);
+    const exp = qEl.querySelector("#exp");
+    exp.className = "exp show " + (ok ? "ok" : "ng");
+    exp.innerHTML = ok
+      ? `✅ <b>Đúng rồi!</b> +${gained} XP<br>${esc(right)}<br>${q.explanation_vi}`
+      : skipped
+        ? `⏭ <b>Bỏ qua.</b> Đáp án: <b>${esc(right)}</b><br>${q.explanation_vi}`
+        : `❌ <b>Sai rồi.</b> Đáp án: <b>${esc(right)}</b><br>${q.explanation_vi}`;
+    qEl.querySelector(".q-actions").innerHTML = `<button class="btn-next" id="nx">Tiếp tục →</button>`;
+    const go = () => { idx++; idx >= qs.length ? finish() : show(); };
+    qEl.querySelector("#nx").onclick = go;
+    setTimeout(() => { if (locked) go(); }, 4000);
   }
 
   function answer(pick, skipped = false) {
@@ -240,6 +305,7 @@ async function startMock() {
     const q = qs[idx];
     mc.textContent = `Câu ${idx + 1}/${qs.length}`;
     mpf.style.width = (idx / qs.length * 100) + "%";
+    if (q.qtype === "order") return showOrderMock();
     qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}</span>${stemJP(q)}</p>` +
       (q.passage ? `<div class="passage">${esc(q.passage)}</div>` : "") +
       (q.audio_url ? `<audio controls preload="auto" src="${esc(q.audio_url)}"></audio>` : "") +
@@ -264,13 +330,48 @@ async function startMock() {
     if (lb1) lb1.onclick = () => playListening(lb1, q);
   }
 
+  // Mock: sắp xếp — bấm từng mảnh, nhớ dãy đã bấm để chấm lúc nộp.
+  function showOrderMock() {
+    const q = qs[idx];
+    const seq = Array.isArray(picks[idx]) ? [...picks[idx]] : [];
+    qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}・sắp xếp</span>${stemJP(q)}</p>` +
+      `<div class="order-slots" id="oslots">${[0, 1, 2, 3].map((i) => `<button class="oslot" data-s="${i}">＿</button>`).join("")}</div>` +
+      q.choices.map((c, i) => `<button class="choice" data-i="${i}"><span class="key">${KEYS[i]}</span><span>${c}</span></button>`).join("") +
+      `<div class="q-actions">
+        ${idx > 0 ? `<button class="btn-skip" id="back">← Trước</button>` : ""}
+        <button class="btn-next" id="mnext">${idx === qs.length - 1 ? "Nộp bài" : "Câu tiếp →"}</button>
+      </div>`;
+    const paint = () => {
+      qEl.querySelectorAll(".oslot").forEach((s) => {
+        const v = seq[Number(s.dataset.s)];
+        s.textContent = v == null ? "＿" : q.choices[v];
+        s.classList.toggle("filled", v != null);
+      });
+      qEl.querySelectorAll(".choice").forEach((b) => b.classList.toggle("picked", seq.includes(Number(b.dataset.i))));
+    };
+    paint();
+    qEl.querySelectorAll(".choice").forEach((b) => b.onclick = () => {
+      const i = Number(b.dataset.i);
+      if (!seq.includes(i) && seq.length < 4) { seq.push(i); picks[idx] = [...seq]; paint(); }
+    });
+    qEl.querySelectorAll(".oslot").forEach((s) => s.onclick = () => {
+      seq.splice(Number(s.dataset.s), 1); picks[idx] = [...seq]; paint();
+    });
+    const back = qEl.querySelector("#back");
+    if (back) back.onclick = () => { idx--; show(); };
+    qEl.querySelector("#mnext").onclick = () => {
+      if (idx === qs.length - 1) finish();
+      else { idx++; show(); }
+    };
+  }
+
   async function finish() {
     if (submitting) return;
     submitting = true;
     stopTimer();
     let score = 0;
     const rows = qs.map((q, i) => {
-      const ok = picks[i] === q.answer;
+      const ok = q.qtype === "order" ? seqEq(picks[i], q.order) : picks[i] === q.answer;
       if (ok) score++;
       return { q, pick: picks[i], ok };
     });
@@ -285,7 +386,14 @@ async function startMock() {
       <h3>${timeLeft <= 0 ? "Hết giờ! " : ""}Bạn đúng ${score}/${qs.length} (${pct}%)</h3>
       <p class="hint">${pass ? "Đạt mock mini! Thưởng +20 XP 🎉" : "Chưa đạt 60% — ôn tiếp nhé 💪"}</p></div>
       <div id="lbslot"><p class="hint">⏳ Đang nộp điểm…</p></div>` +
-      rows.map((r, i) => `<div class="exp show ${r.ok ? "ok" : "ng"}">Câu ${i + 1}: ${r.ok ? "✅ Đúng" : `❌ Bạn chọn: <b>${r.pick == null ? "bỏ trống" : esc(r.q.choices[r.pick])}</b> — đáp án: <b>${r.q.choices[r.q.answer]}</b>`}<br>💡 ${r.q.explanation_vi}</div>`).join("") +
+      rows.map((r, i) => {
+        const isOrder = r.q.qtype === "order";
+        const picked = isOrder
+          ? (Array.isArray(r.pick) && r.pick.length ? r.pick.map((k) => r.q.choices[k]).join("") : "bỏ trống")
+          : (r.pick == null ? "bỏ trống" : r.q.choices[r.pick]);
+        const right = isOrder ? r.q.order.map((k) => r.q.choices[k]).join("") : r.q.choices[r.q.answer];
+        return `<div class="exp show ${r.ok ? "ok" : "ng"}">Câu ${i + 1}: ${r.ok ? "✅ Đúng" : `❌ Bạn chọn: <b>${esc(picked)}</b> — đáp án: <b>${esc(right)}</b>`}<br>💡 ${r.q.explanation_vi}</div>`;
+      }).join("") +
       `<div class="q-actions"><button class="btn-next" id="magain">Thi lại</button></div>`;
     qEl.querySelector("#magain").onclick = startMock;
     const slot = qEl.querySelector("#lbslot");

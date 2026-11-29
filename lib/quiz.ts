@@ -3,6 +3,13 @@ export function gradeQuiz(answers: (number | null)[], questions: Pick<Question, 
   const perQuestion = questions.map((q, i) => answers[i] === q.answer);
   return { score: perQuestion.filter(Boolean).length, perQuestion };
 }
+
+// Sắp xếp: đúng khi dãy index bấm vào khớp permutation đáp án.
+export function gradeOrder(pick: number[] | null, q: Pick<Question, "order">): boolean {
+  const ans = q.order;
+  if (!Array.isArray(pick) || pick.length !== 4 || !Array.isArray(ans) || ans.length !== 4) return false;
+  return pick.every((v, i) => v === ans[i]);
+}
 export function pickQuiz(questions: Question[], section: string | "all", n = 10): Question[] {
   const pool = section === "all" ? questions : questions.filter((q) => q.section === section);
   const arr = [...pool];

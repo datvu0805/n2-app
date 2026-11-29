@@ -114,6 +114,12 @@ body{
 .choice:disabled{cursor:default;opacity:1}
 .choice.picked{outline:3px solid #fde68a}
 
+/* Order (sắp xếp): 4 ô đáp án + 4 mảnh bấm */
+.order-slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.oslot{min-height:52px;font-size:17px;font-weight:700;border-radius:14px;
+  border:2px dashed #cbd5e1;background:#f8fafc;color:var(--ink);cursor:pointer;padding:6px 4px}
+.oslot.filled{border-style:solid;border-color:var(--yellow);background:#fffbeb}
+
 /* Feedback: icon + text, not color-only */
 .exp{margin-top:10px;border-radius:14px;padding:12px;font-size:15px;line-height:1.5;
   display:none}

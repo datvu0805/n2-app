@@ -8,6 +8,8 @@ export interface Question {
   stem: string;
   choices: [string, string, string, string];
   answer: 0 | 1 | 2 | 3;
+  /** sắp xếp (qtype=order): thứ tự đúng = index trong choices */
+  order?: [number, number, number, number];
   explanation_vi: string;
   tags: string[];
   /** đọc hiểu: đoạn văn (bắt buộc khi section=reading) */
@@ -29,6 +31,12 @@ export function validateQuestion(q: unknown): Question {
   if (typeof o.stem !== "string" || !o.stem) throw new Error("bad stem");
   if (!Array.isArray(o.choices) || o.choices.length !== 4) throw new Error("choices must have 4");
   if (o.answer !== 0 && o.answer !== 1 && o.answer !== 2 && o.answer !== 3) throw new Error("answer 0-3");
+  if (o.qtype === "order") {
+    if (!Array.isArray(o.order) || o.order.length !== 4) throw new Error("order needs 4 indices");
+    if (!o.order.every((x) => x === 0 || x === 1 || x === 2 || x === 3)) throw new Error("order 0-3");
+    if (new Set(o.order).size !== 4) throw new Error("order must be permutation");
+    if (new Set(o.choices.map((c) => String(c).trim())).size < 4) throw new Error("order choices distinct");
+  }
   if (typeof o.explanation_vi !== "string" || !o.explanation_vi) throw new Error("missing explanation_vi");
   if (!Array.isArray(o.tags)) throw new Error("tags must be array");
   if (o.section === "reading" && (typeof o.passage !== "string" || !o.passage.trim())) throw new Error("reading needs passage");

@@ -35,3 +35,12 @@ it("pickMixed bù phần thiếu từ kỹ năng khác", () => {
   expect(got).toHaveLength(10);
   expect(got.filter((x) => x.section === "vocab")).toHaveLength(2);
 });
+
+it("gradeOrder: đúng khi dãy bấm khớp permutation", async () => {
+  const { gradeOrder } = await import("../lib/quiz");
+  const q = { order: [1, 0, 2, 3] } as never;
+  expect(gradeOrder([1, 0, 2, 3], q)).toBe(true);
+  expect(gradeOrder([0, 1, 2, 3], q)).toBe(false);
+  expect(gradeOrder(null, q)).toBe(false);
+  expect(gradeOrder([1, 0, 2], q)).toBe(false);
+});

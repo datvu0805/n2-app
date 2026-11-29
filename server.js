@@ -128,7 +128,9 @@ const server = http.createServer(async (req, res) => {
       const Q = { vocab: 30, grammar: 21, reading: 24, listening: 32, s1Sec: 6300, s2Sec: 3000 };
       const poolOf = {
         vocab: vocabPool,
-        grammar: grammarPool,
+        // Phòng thi full-format (ExamPaper answers = number[]) chưa ôm câu sắp xếp
+        // (order cần dãy bấm) — để dành vòng sau; luyện + thi thử đã có.
+        grammar: grammarPool.filter((q) => q.qtype !== "order"),
         reading: readingSeed,
         listening: listeningSeed,
       };

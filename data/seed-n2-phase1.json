@@ -33009,5 +33009,5605 @@
    "diff:hard",
    "import:seed-n2-hard.json"
   ]
+ },
+ {
+  "id": "order-od-1",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nある ／ のですが。 ／ 頼みたい ／ ことが",
+  "choices": [
+   "ある",
+   "のですが。",
+   "頼みたい",
+   "ことが"
+  ],
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "頼みたいことがあるのですが。 (I need a favor.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-2",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nなさい。 ／ すぐ ／ それを ／ し",
+  "choices": [
+   "なさい。",
+   "すぐ",
+   "それを",
+   "し"
+  ],
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "すぐそれをしなさい。 (Do it at once.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-3",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n行方 ／ 不明に ／ トムは ／ なった。",
+  "choices": [
+   "行方",
+   "不明に",
+   "トムは",
+   "なった。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは行方不明になった。 (Tom vanished.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-4",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nスキー ／ んだ。 ／ する ／ よく",
+  "choices": [
+   "スキー",
+   "んだ。",
+   "する",
+   "よく"
+  ],
+  "order": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "よくスキーするんだ。 (I often ski.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-5",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nんだ。 ／ 僕を ／ いじめた ／ トムが",
+  "choices": [
+   "んだ。",
+   "僕を",
+   "いじめた",
+   "トムが"
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "トムが僕をいじめたんだ。 (Tom bullied me.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-6",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n外出 ／ います。 ／ 彼は ／ して",
+  "choices": [
+   "外出",
+   "います。",
+   "彼は",
+   "して"
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は外出しています。 (He's not in.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-7",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n車の ／ 気を ／ 運転に ／ つけて。",
+  "choices": [
+   "車の",
+   "気を",
+   "運転に",
+   "つけて。"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "車の運転に気をつけて。 (Drive carefully.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-8",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nんです。 ／ てる ／ お腹が ／ 減っ",
+  "choices": [
+   "んです。",
+   "てる",
+   "お腹が",
+   "減っ"
+  ],
+  "order": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "お腹が減ってるんです。 (I'm hungry.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-9",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n兄が ／ 私には ／ 双子の ／ いる。",
+  "choices": [
+   "兄が",
+   "私には",
+   "双子の",
+   "いる。"
+  ],
+  "order": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "私には双子の兄がいる。 (I have a twin.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-10",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n大きく ／ して。 ／ テレビの ／ 音",
+  "choices": [
+   "大きく",
+   "して。",
+   "テレビの",
+   "音"
+  ],
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "テレビの音大きくして。 (Turn up the TV.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-11",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいますか。 ／ 届いて ／ 声は ／ 僕の",
+  "choices": [
+   "いますか。",
+   "届いて",
+   "声は",
+   "僕の"
+  ],
+  "order": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "僕の声は届いていますか。 (Can you hear me?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-12",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n泳ぐ ／ ことは ／ 魚は ／ できる。",
+  "choices": [
+   "泳ぐ",
+   "ことは",
+   "魚は",
+   "できる。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "魚は泳ぐことはできる。 (A fish can swim.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-13",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n事は ／ 彼の ／ 忘れ ／ なさい。",
+  "choices": [
+   "事は",
+   "彼の",
+   "忘れ",
+   "なさい。"
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "彼の事は忘れなさい。 (Forget him.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-14",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nトム、 ／ 声で。 ／ 大きな ／ もっと",
+  "choices": [
+   "トム、",
+   "声で。",
+   "大きな",
+   "もっと"
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "トム、もっと大きな声で。 (Speak up, Tom.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-15",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n一 ／ 彼は ／ 人 ／ っきりである。",
+  "choices": [
+   "一",
+   "彼は",
+   "人",
+   "っきりである。"
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は一人っきりである。 (He is alone.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-16",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n彼女を ／ んだ。 ／ デートに ／ 誘った",
+  "choices": [
+   "彼女を",
+   "んだ。",
+   "デートに",
+   "誘った"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "彼女をデートに誘ったんだ。 (I asked her out.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-17",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nし ／ てないです。 ／ 彼は ／ 結婚",
+  "choices": [
+   "し",
+   "てないです。",
+   "彼は",
+   "結婚"
+  ],
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は結婚してないです。 (He is unmarried.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-18",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n出し抜いて ／ 男を ／ あの ／ やった。",
+  "choices": [
+   "出し抜いて",
+   "男を",
+   "あの",
+   "やった。"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "あの男を出し抜いてやった。 (I outwitted him.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-19",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nやら ／ あげて。 ／ トムに ／ せて",
+  "choices": [
+   "やら",
+   "あげて。",
+   "トムに",
+   "せて"
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "トムにやらせてあげて。 (Let Tom try.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-20",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nトムは ／ こいよ。 ／ すば ／ しっ",
+  "choices": [
+   "トムは",
+   "こいよ。",
+   "すば",
+   "しっ"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはすばしっこいよ。 (Tom is agile.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-21",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n飼ってます。 ／ 匹 ／ 一 ／ 猫を",
+  "choices": [
+   "飼ってます。",
+   "匹",
+   "一",
+   "猫を"
+  ],
+  "order": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "猫を一匹飼ってます。 (We have a cat.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-22",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nてたの？ ／ トムは ／ 道に ／ 迷っ",
+  "choices": [
+   "てたの？",
+   "トムは",
+   "道に",
+   "迷っ"
+  ],
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは道に迷ってたの？ (Was Tom lost?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-23",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nかかって ／ 霧が ／ 外は ／ いる。",
+  "choices": [
+   "かかって",
+   "霧が",
+   "外は",
+   "いる。"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "外は霧がかかっている。 (It's foggy out.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-24",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nちゃったよ。 ／ もう ／ トムは ／ 行っ",
+  "choices": [
+   "ちゃったよ。",
+   "もう",
+   "トムは",
+   "行っ"
+  ],
+  "order": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはもう行っちゃったよ。 (Tom already left.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-25",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nこの ／ マル ／ ことは ／ 秘で。",
+  "choices": [
+   "この",
+   "マル",
+   "ことは",
+   "秘で。"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "このことはマル秘で。 (This is a secret.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-26",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n後に ／ 町を ／ トムは、 ／ した。",
+  "choices": [
+   "後に",
+   "町を",
+   "トムは、",
+   "した。"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは、町を後にした。 (Tom left town.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-27",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nすぐ ／ これを ／ 読んで。 ／ 今",
+  "choices": [
+   "すぐ",
+   "これを",
+   "読んで。",
+   "今"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "今すぐこれを読んで。 (Read this now.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-28",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n悪 ／ トムは ／ そうだ。 ／ 具合が",
+  "choices": [
+   "悪",
+   "トムは",
+   "そうだ。",
+   "具合が"
+  ],
+  "order": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは具合が悪そうだ。 (Tom looks sick.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-29",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいるかも ／ 私は ／ 間違って ／ しれない。",
+  "choices": [
+   "いるかも",
+   "私は",
+   "間違って",
+   "しれない。"
+  ],
+  "order": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "私は間違っているかもしれない。 (I could be wrong.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-30",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nお ／ られません。 ／ 肉は ／ 食べ",
+  "choices": [
+   "お",
+   "られません。",
+   "肉は",
+   "食べ"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "お肉は食べられません。 (I can't eat meat.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-31",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n私は ／ ことが ／ 話す ／ できない。",
+  "choices": [
+   "私は",
+   "ことが",
+   "話す",
+   "できない。"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "私は話すことができない。 (I can't talk.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-32",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいる。 ／ 少し ／ 私は ／ 酔って",
+  "choices": [
+   "いる。",
+   "少し",
+   "私は",
+   "酔って"
+  ],
+  "order": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "私は少し酔っている。 (I am a bit drunk.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-33",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n生物 ／ んです。 ／ 彼は、 ／ 学者な",
+  "choices": [
+   "生物",
+   "んです。",
+   "彼は、",
+   "学者な"
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は、生物学者なんです。 (He's a biologist.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-34",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nんですか？ ／ 井戸は ／ その ／ 深い",
+  "choices": [
+   "んですか？",
+   "井戸は",
+   "その",
+   "深い"
+  ],
+  "order": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "その井戸は深いんですか？ (Is the well deep?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-35",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n好きだ。 ／ 私 ／ 犬が ／ たちは",
+  "choices": [
+   "好きだ。",
+   "私",
+   "犬が",
+   "たちは"
+  ],
+  "order": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "私たちは犬が好きだ。 (We love dogs.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-36",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nお ／ 名前は、 ／ さんですか？ ／ トム",
+  "choices": [
+   "お",
+   "名前は、",
+   "さんですか？",
+   "トム"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "お名前は、トムさんですか？ (Is your name Tom?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-37",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n時までに ／ １ ／ ０ ／ 来ます。",
+  "choices": [
+   "時までに",
+   "１",
+   "０",
+   "来ます。"
+  ],
+  "order": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "１０時までに来ます。 (I'll come by 10.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-38",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいた。 ／ 間違って ／ 彼は ／ 完全に",
+  "choices": [
+   "いた。",
+   "間違って",
+   "彼は",
+   "完全に"
+  ],
+  "order": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は完全に間違っていた。 (He was all wrong.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-39",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n嘘 ／ つかないでよ。 ／ 二度と ／ もう",
+  "choices": [
+   "嘘",
+   "つかないでよ。",
+   "二度と",
+   "もう"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "もう二度と嘘つかないでよ。 (Stop lying.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-40",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nごらん。 ／ 耳を ／ せて ／ 澄ま",
+  "choices": [
+   "ごらん。",
+   "耳を",
+   "せて",
+   "澄ま"
+  ],
+  "order": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "耳を澄ませてごらん。 (Listen carefully.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-41",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nアイロンを ／ これに ／ かけて ／ ください。",
+  "choices": [
+   "アイロンを",
+   "これに",
+   "かけて",
+   "ください。"
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "これにアイロンをかけてください。 (Please iron this.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-42",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nところだった。 ／ もう ／ 溺れる ／ ちょっとで",
+  "choices": [
+   "ところだった。",
+   "もう",
+   "溺れる",
+   "ちょっとで"
+  ],
+  "order": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "もうちょっとで溺れるところだった。 (I almost drowned.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-43",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n話して ／ その ／ ことを ／ 下さい。",
+  "choices": [
+   "話して",
+   "その",
+   "ことを",
+   "下さい。"
+  ],
+  "order": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "そのことを話して下さい。 (Tell me about it.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-44",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nやら ／ ください。 ／ もう一度 ／ せて",
+  "choices": [
+   "やら",
+   "ください。",
+   "もう一度",
+   "せて"
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "もう一度やらせてください。 (Let me try again.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-45",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいます。 ／ 飼って ／ ハムスターを ／ トムは",
+  "choices": [
+   "います。",
+   "飼って",
+   "ハムスターを",
+   "トムは"
+  ],
+  "order": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはハムスターを飼っています。 (Tom has a hamster.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-46",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nソファーの ／ 上に ／ あるよ。 ／ 置いて",
+  "choices": [
+   "ソファーの",
+   "上に",
+   "あるよ。",
+   "置いて"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "ソファーの上に置いてあるよ。 (It's on the sofa.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-47",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n出来る。 ／ 来る ／ 彼は ／ 事が",
+  "choices": [
+   "出来る。",
+   "来る",
+   "彼は",
+   "事が"
+  ],
+  "order": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は来る事が出来る。 (He can come.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-48",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n都合が ／ 悪い ／ んです。 ／ 月曜日は",
+  "choices": [
+   "都合が",
+   "悪い",
+   "んです。",
+   "月曜日は"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "月曜日は都合が悪いんです。 (Monday's not good.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-49",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nくれ！ ／ ことは ／ 俺の ／ ほっといて",
+  "choices": [
+   "くれ！",
+   "ことは",
+   "俺の",
+   "ほっといて"
+  ],
+  "order": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "俺のことはほっといてくれ！ (Leave me alone.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-50",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nとても ／ それは ／ ことです。 ／ 難しい",
+  "choices": [
+   "とても",
+   "それは",
+   "ことです。",
+   "難しい"
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "それはとても難しいことです。 (That's very hard.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-51",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n本当の ／ てるよ。 ／ こと ／ 知っ",
+  "choices": [
+   "本当の",
+   "てるよ。",
+   "こと",
+   "知っ"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "本当のこと知ってるよ。 (I know the truth.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-52",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいいから ／ 家に ／ なさい。 ／ い",
+  "choices": [
+   "いいから",
+   "家に",
+   "なさい。",
+   "い"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "いいから家にいなさい。 (Just stay at home.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-53",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nここで ／ ください。 ／ 待って ／ いて",
+  "choices": [
+   "ここで",
+   "ください。",
+   "待って",
+   "いて"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "ここで待っていてください。 (Please wait here.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-54",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nなさい。 ／ い ／ 静かに ／ して",
+  "choices": [
+   "なさい。",
+   "い",
+   "静かに",
+   "して"
+  ],
+  "order": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "静かにしていなさい。 (Keep quiet!)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-55",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n泳ぐ ／ トムは ／ 上手い。 ／ のが",
+  "choices": [
+   "泳ぐ",
+   "トムは",
+   "上手い。",
+   "のが"
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは泳ぐのが上手い。 (Tom can swim well.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-56",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n私は ／ できます。 ／ ことが ／ 読む",
+  "choices": [
+   "私は",
+   "できます。",
+   "ことが",
+   "読む"
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "私は読むことができます。 (I can read.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-57",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nトム ／ のだよ。 ／ この ／ カップは",
+  "choices": [
+   "トム",
+   "のだよ。",
+   "この",
+   "カップは"
+  ],
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "このカップはトムのだよ。 (This cup is Tom's.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-58",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nかわいいね。 ／ ワン ／ ちゃん ／ この",
+  "choices": [
+   "かわいいね。",
+   "ワン",
+   "ちゃん",
+   "この"
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "このワンちゃんかわいいね。 (This dog is cute.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-59",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nあるね。 ／ 君は ／ とても ／ 勇気が",
+  "choices": [
+   "あるね。",
+   "君は",
+   "とても",
+   "勇気が"
+  ],
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "君はとても勇気があるね。 (You're very brave.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-60",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nした。 ／ 船は、 ／ その ／ 出航",
+  "choices": [
+   "した。",
+   "船は、",
+   "その",
+   "出航"
+  ],
+  "order": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "その船は、出航した。 (The ship set sail.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-61",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nこれが ／ 欲しい ／ 私の ／ ものです。",
+  "choices": [
+   "これが",
+   "欲しい",
+   "私の",
+   "ものです。"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "これが私の欲しいものです。 (It's what I want.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-62",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n用意 ／ して ／ あります。 ／ 車は",
+  "choices": [
+   "用意",
+   "して",
+   "あります。",
+   "車は"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "車は用意してあります。 (The car is ready.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-63",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nこの ／ なさい。 ／ 部屋に ／ い",
+  "choices": [
+   "この",
+   "なさい。",
+   "部屋に",
+   "い"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "この部屋にいなさい。 (Stay in this room.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-64",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nたちは、 ／ 息子です。 ／ 彼の ／ 私",
+  "choices": [
+   "たちは、",
+   "息子です。",
+   "彼の",
+   "私"
+  ],
+  "order": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "私たちは、彼の息子です。 (We are his sons.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-65",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nパーティーは ／ その ／ あるの？ ／ いつ",
+  "choices": [
+   "パーティーは",
+   "その",
+   "あるの？",
+   "いつ"
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "そのパーティーはいつあるの？ (When is the party?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-66",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n誰が ／ のですか？ ／ 造った ／ それを",
+  "choices": [
+   "誰が",
+   "のですか？",
+   "造った",
+   "それを"
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "誰がそれを造ったのですか？ (Who built it?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-67",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいっつ ／ ーの。 ／ 死んでな ／ まだ",
+  "choices": [
+   "いっつ",
+   "ーの。",
+   "死んでな",
+   "まだ"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "まだ死んでないっつーの。 (I'm not dead yet.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-68",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n年生です。 ／ 私は ／ 高校 ／ 一",
+  "choices": [
+   "年生です。",
+   "私は",
+   "高校",
+   "一"
+  ],
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "私は高校一年生です。 (I'm a sophomore.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-69",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nついた。 ／ 嘘を ／ 彼は ／ 私に",
+  "choices": [
+   "ついた。",
+   "嘘を",
+   "彼は",
+   "私に"
+  ],
+  "order": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は私に嘘をついた。 (He lied to me.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-70",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n六 ／ 私は ／ 起きる。 ／ 時半に",
+  "choices": [
+   "六",
+   "私は",
+   "起きる。",
+   "時半に"
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "私は六時半に起きる。 (I get up at 6:30.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-71",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nなっ ／ あいつ、 ／ てるぞ。 ／ ぐでんぐでんに",
+  "choices": [
+   "なっ",
+   "あいつ、",
+   "てるぞ。",
+   "ぐでんぐでんに"
+  ],
+  "order": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "あいつ、ぐでんぐでんになってるぞ。 (He's dead drunk.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-72",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n口が ／ 堅い ／ 方だ。 ／ 彼女は",
+  "choices": [
+   "口が",
+   "堅い",
+   "方だ。",
+   "彼女は"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "彼女は口が堅い方だ。 (She keeps secrets.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-73",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいいですか。 ／ 着て ／ みても ／ それを",
+  "choices": [
+   "いいですか。",
+   "着て",
+   "みても",
+   "それを"
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "それを着てみてもいいですか。 (May I try it on?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-74",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nし ／ てるの？ ／ 勉強 ／ あいつって、今",
+  "choices": [
+   "し",
+   "てるの？",
+   "勉強",
+   "あいつって、今"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "あいつって、今勉強してるの？ (Is he studying now?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-75",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nどうして ／ あなたは ／ つくの？ ／ 嘘を",
+  "choices": [
+   "どうして",
+   "あなたは",
+   "つくの？",
+   "嘘を"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "どうしてあなたは嘘をつくの？ (Why are you lying?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-76",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n彼に ／ 与え ／ それを ／ なさい。",
+  "choices": [
+   "彼に",
+   "与え",
+   "それを",
+   "なさい。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "それを彼に与えなさい。 (Give that to him.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-77",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nてた ／ 酔っ ／ んだよ。 ／ かなり",
+  "choices": [
+   "てた",
+   "酔っ",
+   "んだよ。",
+   "かなり"
+  ],
+  "order": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "かなり酔ってたんだよ。 (I was rather drunk.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-78",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいる。 ／ メアリーを ／ トムは ／ 嫌って",
+  "choices": [
+   "いる。",
+   "メアリーを",
+   "トムは",
+   "嫌って"
+  ],
+  "order": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはメアリーを嫌っている。 (Tom hates Mary.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-79",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nして ／ ください。 ／ 運転 ／ 慎重に",
+  "choices": [
+   "して",
+   "ください。",
+   "運転",
+   "慎重に"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "慎重に運転してください。 (Drive carefully.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-80",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n薔薇を ／ した。 ／ 栽培 ／ 彼女は",
+  "choices": [
+   "薔薇を",
+   "した。",
+   "栽培",
+   "彼女は"
+  ],
+  "order": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "彼女は薔薇を栽培した。 (She grew roses.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-81",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nトムには、え ／ あります。 ／ く ／ ぼが",
+  "choices": [
+   "トムには、え",
+   "あります。",
+   "く",
+   "ぼが"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "トムには、えくぼがあります。 (Tom has dimples.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-82",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいる ／ んですか。 ／ なくなって ／ 何が",
+  "choices": [
+   "いる",
+   "んですか。",
+   "なくなって",
+   "何が"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "何がなくなっているんですか。 (What's missing?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-83",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n見て ／ トムの ／ て。 ／ 面倒を",
+  "choices": [
+   "見て",
+   "トムの",
+   "て。",
+   "面倒を"
+  ],
+  "order": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "トムの面倒を見てて。 (Look after Tom.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-84",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n自分を ／ 大切に ／ なさい。 ／ し",
+  "choices": [
+   "自分を",
+   "大切に",
+   "なさい。",
+   "し"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "自分を大切にしなさい。 (Respect yourself.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-85",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nお願い ／ コーラを ／ 二つ ／ します。",
+  "choices": [
+   "お願い",
+   "コーラを",
+   "二つ",
+   "します。"
+  ],
+  "order": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "コーラを二つお願いします。 (Two colas, please.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-86",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nし ／ なさい。 ／ 好きな ／ ことを",
+  "choices": [
+   "し",
+   "なさい。",
+   "好きな",
+   "ことを"
+  ],
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "好きなことをしなさい。 (Do what you like.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-87",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n言った ／ のか？ ／ 君に ／ トムが",
+  "choices": [
+   "言った",
+   "のか？",
+   "君に",
+   "トムが"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "トムが君に言ったのか？ (Did Tom tell you?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-88",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nまた ／ 会い ／ あとでお ／ しましょう。",
+  "choices": [
+   "また",
+   "会い",
+   "あとでお",
+   "しましょう。"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "またあとでお会いしましょう。 (I'll see you later.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-89",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nして ／ タンに ／ ください。 ／ 満",
+  "choices": [
+   "して",
+   "タンに",
+   "ください。",
+   "満"
+  ],
+  "order": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "満タンにしてください。 (Fill it up.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-90",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n嘘を ／ ついて ／ 彼は ／ いる。",
+  "choices": [
+   "嘘を",
+   "ついて",
+   "彼は",
+   "いる。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は嘘をついている。 (He's lying.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-91",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n自分 ／ 専用の ／ 欲しいな。 ／ 机が",
+  "choices": [
+   "自分",
+   "専用の",
+   "欲しいな。",
+   "机が"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "自分専用の机が欲しいな。 (I want my own desk.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-92",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nします。 ／ お ／ お願い ／ 勘定",
+  "choices": [
+   "します。",
+   "お",
+   "お願い",
+   "勘定"
+  ],
+  "order": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "お勘定お願いします。 (Check, please.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-93",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nする ／ フラフラ ／ んだ。 ／ 頭が",
+  "choices": [
+   "する",
+   "フラフラ",
+   "んだ。",
+   "頭が"
+  ],
+  "order": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "頭がフラフラするんだ。 (I feel dizzy.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-94",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n出発 ／ なさい。 ／ すぐに ／ し",
+  "choices": [
+   "出発",
+   "なさい。",
+   "すぐに",
+   "し"
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "すぐに出発しなさい。 (Leave at once.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-95",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nもんで。 ／ っぽい ／ 性格な ／ 飽き",
+  "choices": [
+   "もんで。",
+   "っぽい",
+   "性格な",
+   "飽き"
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "飽きっぽい性格なもんで。 (I'm easily bored.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-96",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nトムは ／ 家に ／ 今、 ／ いる？",
+  "choices": [
+   "トムは",
+   "家に",
+   "今、",
+   "いる？"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは今、家にいる？ (Is Tom at home now?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-97",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nたち、 ／ もう ／ 行かなくっちゃ。 ／ 僕",
+  "choices": [
+   "たち、",
+   "もう",
+   "行かなくっちゃ。",
+   "僕"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "僕たち、もう行かなくっちゃ。 (We need to go now.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-98",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nて。 ／ 待って ／ 座って ／ ここに",
+  "choices": [
+   "て。",
+   "待って",
+   "座って",
+   "ここに"
+  ],
+  "order": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "ここに座って待ってて。 (Sit here and wait.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-99",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nんですか？ ／ した ／ 引退 ／ トムは",
+  "choices": [
+   "んですか？",
+   "した",
+   "引退",
+   "トムは"
+  ],
+  "order": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは引退したんですか？ (Is Tom retired?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-100",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n口 ／ 一 ／ いいですか。 ／ 食べても",
+  "choices": [
+   "口",
+   "一",
+   "いいですか。",
+   "食べても"
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "一口食べてもいいですか。 (Can I have a bite?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-101",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n電話 ／ トムは ／ メアリーに ／ した。",
+  "choices": [
+   "電話",
+   "トムは",
+   "メアリーに",
+   "した。"
+  ],
+  "order": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはメアリーに電話した。 (Tom called Mary.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-102",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n疲れて ／ 少し ／ いる。 ／ 私は",
+  "choices": [
+   "疲れて",
+   "少し",
+   "いる。",
+   "私は"
+  ],
+  "order": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "私は少し疲れている。 (I'm a bit tired.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-103",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n彼は ／ サッカーが ／ 好きです。 ／ 大変",
+  "choices": [
+   "彼は",
+   "サッカーが",
+   "好きです。",
+   "大変"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "彼はサッカーが大変好きです。 (He loves soccer.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-104",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n首を ／ 横に ／ 振った。 ／ 私は",
+  "choices": [
+   "首を",
+   "横に",
+   "振った。",
+   "私は"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "私は首を横に振った。 (I shook my head.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-105",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nなさい。 ／ もっと ／ ゆっくり ／ 食べ",
+  "choices": [
+   "なさい。",
+   "もっと",
+   "ゆっくり",
+   "食べ"
+  ],
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "もっとゆっくり食べなさい。 (Eat more slowly.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-106",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n今日は ／ 都合が ／ んだ。 ／ 悪い",
+  "choices": [
+   "今日は",
+   "都合が",
+   "んだ。",
+   "悪い"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "今日は都合が悪いんだ。 (I'm not free today.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-107",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nトムは ／ ちょっかいを ／ 出した。 ／ メアリーに",
+  "choices": [
+   "トムは",
+   "ちょっかいを",
+   "出した。",
+   "メアリーに"
+  ],
+  "order": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはメアリーにちょっかいを出した。 (Tom teased Mary.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-108",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nこと ／ 変わった ／ ある？ ／ 何か",
+  "choices": [
+   "こと",
+   "変わった",
+   "ある？",
+   "何か"
+  ],
+  "order": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "何か変わったことある？ (What's new?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-109",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nとても ／ んだ。 ／ リッチな ／ トムは",
+  "choices": [
+   "とても",
+   "んだ。",
+   "リッチな",
+   "トムは"
+  ],
+  "order": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはとてもリッチなんだ。 (Tom is quite rich.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-110",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nインフルエンザに ／ トムね、 ／ かかっ ／ てるの。",
+  "choices": [
+   "インフルエンザに",
+   "トムね、",
+   "かかっ",
+   "てるの。"
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "トムね、インフルエンザにかかってるの。 (Tom has the flu.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-111",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n何を ／ いますか？ ／ 作って ／ トムは",
+  "choices": [
+   "何を",
+   "いますか？",
+   "作って",
+   "トムは"
+  ],
+  "order": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは何を作っていますか？ (What's Tom making?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-112",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nなさい。 ／ 態度に ／ 気を ／ 付け",
+  "choices": [
+   "なさい。",
+   "態度に",
+   "気を",
+   "付け"
+  ],
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "態度に気を付けなさい。 (Behave yourselves.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-113",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n笑顔を ／ 彼に ／ 見せた。 ／ 彼女は",
+  "choices": [
+   "笑顔を",
+   "彼に",
+   "見せた。",
+   "彼女は"
+  ],
+  "order": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "彼女は彼に笑顔を見せた。 (She smiled at him.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-114",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n２ ／ 酔っぱらっ ／ 人とも ／ てるの？",
+  "choices": [
+   "２",
+   "酔っぱらっ",
+   "人とも",
+   "てるの？"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "２人とも酔っぱらってるの？ (Are you both drunk?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-115",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nこと ／ 信じ ／ あなたの ／ てるわ。",
+  "choices": [
+   "こと",
+   "信じ",
+   "あなたの",
+   "てるわ。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "あなたのこと信じてるわ。 (I believe in you.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-116",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nして。 ／ それは ／ 半分に ／ カット",
+  "choices": [
+   "して。",
+   "それは",
+   "半分に",
+   "カット"
+  ],
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "それは半分にカットして。 (Cut it in half.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-117",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nここに ／ ために ／ 勝つ ／ いる。",
+  "choices": [
+   "ここに",
+   "ために",
+   "勝つ",
+   "いる。"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "勝つためにここにいる。 (We're here to win.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-118",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいました。 ／ 食べて ／ 昼 ／ ごはんを",
+  "choices": [
+   "いました。",
+   "食べて",
+   "昼",
+   "ごはんを"
+  ],
+  "order": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "昼ごはんを食べていました。 (I was having lunch.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-119",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nお願い ／ サインを ／ ここに ／ します。",
+  "choices": [
+   "お願い",
+   "サインを",
+   "ここに",
+   "します。"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "ここにサインをお願いします。 (Please sign here.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-120",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n雨が ／ 激しく ／ いる。 ／ 降って",
+  "choices": [
+   "雨が",
+   "激しく",
+   "いる。",
+   "降って"
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "激しく雨が降っている。 (It is raining hard.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-121",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nときに ／ なさい。 ／ 行きたい ／ 行き",
+  "choices": [
+   "ときに",
+   "なさい。",
+   "行きたい",
+   "行き"
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "行きたいときに行きなさい。 (Go when you want.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-122",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nんだけど。 ／ ちょっと ／ ある ／ お願いが",
+  "choices": [
+   "んだけど。",
+   "ちょっと",
+   "ある",
+   "お願いが"
+  ],
+  "order": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "ちょっとお願いがあるんだけど。 (I need a favor.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-123",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n彼は ／ して ／ 失業 ／ しまった。",
+  "choices": [
+   "彼は",
+   "して",
+   "失業",
+   "しまった。"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は失業してしまった。 (He lost his job.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-124",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n本は ／ この ／ 本です。 ／ 私の",
+  "choices": [
+   "本は",
+   "この",
+   "本です。",
+   "私の"
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "この本は私の本です。 (This book is mine.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-125",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nついて ／ 私は ／ いません。 ／ 嘘を",
+  "choices": [
+   "ついて",
+   "私は",
+   "いません。",
+   "嘘を"
+  ],
+  "order": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "私は嘘をついていません。 (I'm not lying.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-126",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n行った。 ／ 私は ／ 園に ／ 動物",
+  "choices": [
+   "行った。",
+   "私は",
+   "園に",
+   "動物"
+  ],
+  "order": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "私は動物園に行った。 (I went to the zoo.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-127",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nきた。 ／ すぐ ／ 帰って ／ 彼は",
+  "choices": [
+   "きた。",
+   "すぐ",
+   "帰って",
+   "彼は"
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼はすぐ帰ってきた。 (He came back soon.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-128",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nんだよ。 ／ 家、 ／ うちの ／ でかい",
+  "choices": [
+   "んだよ。",
+   "家、",
+   "うちの",
+   "でかい"
+  ],
+  "order": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "うちの家、でかいんだよ。 (My house is big.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-129",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nその ／ くれ。 ／ ビンを ／ あけて",
+  "choices": [
+   "その",
+   "くれ。",
+   "ビンを",
+   "あけて"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "そのビンをあけてくれ。 (Open the bottle.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-130",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n彼の ／ ことが ／ 彼女は ／ 好きです。",
+  "choices": [
+   "彼の",
+   "ことが",
+   "彼女は",
+   "好きです。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "彼女は彼のことが好きです。 (She likes him.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-131",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nごらん。 ／ 目で ／ 見て ／ 自分の",
+  "choices": [
+   "ごらん。",
+   "目で",
+   "見て",
+   "自分の"
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "自分の目で見てごらん。 (See for yourself.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-132",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n走る。 ／ 速く ／ とても ／ 彼は",
+  "choices": [
+   "走る。",
+   "速く",
+   "とても",
+   "彼は"
+  ],
+  "order": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼はとても速く走る。 (He runs very fast.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-133",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nあの ／ のですか？ ／ あなた ／ 本は",
+  "choices": [
+   "あの",
+   "のですか？",
+   "あなた",
+   "本は"
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "あの本はあなたのですか？ (Is that your book?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-134",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nこの ／ んだ。 ／ 大好きな ／ 町が",
+  "choices": [
+   "この",
+   "んだ。",
+   "大好きな",
+   "町が"
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "この町が大好きなんだ。 (I love this city.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-135",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n彼は ／ あった。 ／ 必要が ／ 休む",
+  "choices": [
+   "彼は",
+   "あった。",
+   "必要が",
+   "休む"
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は休む必要があった。 (He needed to rest.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-136",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n気 ／ もう、 ／ 満々。 ／ 食べる",
+  "choices": [
+   "気",
+   "もう、",
+   "満々。",
+   "食べる"
+  ],
+  "order": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "もう、食べる気満々。 (I'm already hungry.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-137",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n連れて ／ きて。 ／ トムを ／ ここへ",
+  "choices": [
+   "連れて",
+   "きて。",
+   "トムを",
+   "ここへ"
+  ],
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "トムをここへ連れてきて。 (Bring Tom in here.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-138",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n読書が大 ／ っ ／ んです。 ／ 嫌いな",
+  "choices": [
+   "読書が大",
+   "っ",
+   "んです。",
+   "嫌いな"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "読書が大っ嫌いなんです。 (I hate reading.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-139",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nして ／ やるから。 ／ 俺も ／ 協力",
+  "choices": [
+   "して",
+   "やるから。",
+   "俺も",
+   "協力"
+  ],
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "俺も協力してやるから。 (I'll help you, too.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-140",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nお願い ／ します。 ／ サインを ／ こちらに",
+  "choices": [
+   "お願い",
+   "します。",
+   "サインを",
+   "こちらに"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "こちらにサインをお願いします。 (Please sign here.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-141",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nください。 ／ 自由にお ／ 取り ／ ご",
+  "choices": [
+   "ください。",
+   "自由にお",
+   "取り",
+   "ご"
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "ご自由にお取りください。 (Help yourself.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-142",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nくれて ／ ありがとう。 ／ かけて ／ 気に",
+  "choices": [
+   "くれて",
+   "ありがとう。",
+   "かけて",
+   "気に"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "気にかけてくれてありがとう。 (Thanks for caring.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-143",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n猫を ／ いる。 ／ 彼は ／ 飼って",
+  "choices": [
+   "猫を",
+   "いる。",
+   "彼は",
+   "飼って"
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は猫を飼っている。 (He keeps a cat.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-144",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nそこに ／ いる？ ／ トムは ／ まだ",
+  "choices": [
+   "そこに",
+   "いる？",
+   "トムは",
+   "まだ"
+  ],
+  "order": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはまだそこにいる？ (Is Tom still there?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-145",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n運命に ／ ある。 ／ 死ぬ ／ 人は",
+  "choices": [
+   "運命に",
+   "ある。",
+   "死ぬ",
+   "人は"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "人は死ぬ運命にある。 (Man is mortal.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-146",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nした。 ／ 軽蔑 ／ 彼女は ／ 彼を",
+  "choices": [
+   "した。",
+   "軽蔑",
+   "彼女は",
+   "彼を"
+  ],
+  "order": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼女は彼を軽蔑した。 (She despised him.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-147",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nしては ／ 二度と ／ いけない。 ／ それを",
+  "choices": [
+   "しては",
+   "二度と",
+   "いけない。",
+   "それを"
+  ],
+  "order": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "二度とそれをしてはいけない。 (Don't do it again.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-148",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n言っ ／ 行けって ／ あっちへ ／ てるだろ！",
+  "choices": [
+   "言っ",
+   "行けって",
+   "あっちへ",
+   "てるだろ！"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "あっちへ行けって言ってるだろ！ (I said go away.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-149",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいる ／ トムは ／ ようだった。 ／ 怖がって",
+  "choices": [
+   "いる",
+   "トムは",
+   "ようだった。",
+   "怖がって"
+  ],
+  "order": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは怖がっているようだった。 (Tom seemed scared.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-150",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nくれ。 ／ 本を ／ とって ／ その",
+  "choices": [
+   "くれ。",
+   "本を",
+   "とって",
+   "その"
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "その本をとってくれ。 (Give me the book.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-151",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nおい ／ そろそろ ／ なりません。 ／ とましなければ",
+  "choices": [
+   "おい",
+   "そろそろ",
+   "なりません。",
+   "とましなければ"
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "そろそろおいとましなければなりません。 (I must leave now.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-152",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいるの。 ／ 渇いて ／ とても ／ 喉が",
+  "choices": [
+   "いるの。",
+   "渇いて",
+   "とても",
+   "喉が"
+  ],
+  "order": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "とても喉が渇いているの。 (I'm very thirsty.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-153",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n私の ／ 命の ／ 恩人だ。 ／ 彼は",
+  "choices": [
+   "私の",
+   "命の",
+   "恩人だ。",
+   "彼は"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は私の命の恩人だ。 (I owe him my life.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-154",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n男は ／ その ／ 逃げて ／ いった。",
+  "choices": [
+   "男は",
+   "その",
+   "逃げて",
+   "いった。"
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "その男は逃げていった。 (The man ran away.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-155",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n彼の ／ 止めた。 ／ 彼女は ／ 息の根を",
+  "choices": [
+   "彼の",
+   "止めた。",
+   "彼女は",
+   "息の根を"
+  ],
+  "order": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "彼女は彼の息の根を止めた。 (She choked him.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-156",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n車は ／ どこに ／ 私の ／ ありますか。",
+  "choices": [
+   "車は",
+   "どこに",
+   "私の",
+   "ありますか。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "私の車はどこにありますか。 (Where's my car?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-157",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n彼は ／ いますか。 ／ ここに ／ まだ",
+  "choices": [
+   "彼は",
+   "いますか。",
+   "ここに",
+   "まだ"
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "彼はまだここにいますか。 (Is he still here?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-158",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nもらった。 ／ して ／ 私は ／ 散髪を",
+  "choices": [
+   "もらった。",
+   "して",
+   "私は",
+   "散髪を"
+  ],
+  "order": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "私は散髪をしてもらった。 (I had my hair cut.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-159",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n開いて ／ 少し ／ いた。 ／ ドアは",
+  "choices": [
+   "開いて",
+   "少し",
+   "いた。",
+   "ドアは"
+  ],
+  "order": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "ドアは少し開いていた。 (The door was ajar.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-160",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n彼には ／ おきます。 ／ そう ／ 伝えて",
+  "choices": [
+   "彼には",
+   "おきます。",
+   "そう",
+   "伝えて"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "彼にはそう伝えておきます。 (I'll tell him that.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-161",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n俺 ／ した。 ／ たちは ／ 取引を",
+  "choices": [
+   "俺",
+   "した。",
+   "たちは",
+   "取引を"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "俺たちは取引をした。 (We made a bargain.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-162",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n文句を ／ トムが ／ 言っ ／ てるの？",
+  "choices": [
+   "文句を",
+   "トムが",
+   "言っ",
+   "てるの？"
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "トムが文句を言ってるの？ (Is Tom complaining?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-163",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n本は ／ のです。 ／ 彼女 ／ この",
+  "choices": [
+   "本は",
+   "のです。",
+   "彼女",
+   "この"
+  ],
+  "order": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "この本は彼女のです。 (This book is hers.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-164",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n車を ／ レンタル ／ トムは ／ した。",
+  "choices": [
+   "車を",
+   "レンタル",
+   "トムは",
+   "した。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは車をレンタルした。 (Tom rented a car.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-165",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいる ／ 彼は ／ 寝て ／ のですか。",
+  "choices": [
+   "いる",
+   "彼は",
+   "寝て",
+   "のですか。"
+  ],
+  "order": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は寝ているのですか。 (Is he sleeping?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-166",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nしまった。 ／ 怒ら ／ せて ／ トムを",
+  "choices": [
+   "しまった。",
+   "怒ら",
+   "せて",
+   "トムを"
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "トムを怒らせてしまった。 (I made Tom mad.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-167",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nどうやら ／ ようだ。 ／ 迷った ／ 道に",
+  "choices": [
+   "どうやら",
+   "ようだ。",
+   "迷った",
+   "道に"
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "どうやら道に迷ったようだ。 (I think we're lost.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-168",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nたちは ／ ピクニックが ／ 私 ／ 大好きです。",
+  "choices": [
+   "たちは",
+   "ピクニックが",
+   "私",
+   "大好きです。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "私たちはピクニックが大好きです。 (We love picnics.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-169",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n会計 ／ お願い ／ します。 ／ お",
+  "choices": [
+   "会計",
+   "お願い",
+   "します。",
+   "お"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "お会計お願いします。 (The bill, please.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-170",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nこと、お ／ 安い ／ ご用ですよ。 ／ こんな",
+  "choices": [
+   "こと、お",
+   "安い",
+   "ご用ですよ。",
+   "こんな"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "こんなこと、お安いご用ですよ。 (This is very easy.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-171",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいいですか。 ／ 出発 ／ もう ／ しても",
+  "choices": [
+   "いいですか。",
+   "出発",
+   "もう",
+   "しても"
+  ],
+  "order": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "もう出発してもいいですか。 (Can I leave now?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-172",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nトムを ／ とにかく ／ きて。 ／ 探して",
+  "choices": [
+   "トムを",
+   "とにかく",
+   "きて。",
+   "探して"
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "とにかくトムを探してきて。 (Just find Tom.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-173",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n来るかも ／ 今日 ／ しれないよ。 ／ 彼は",
+  "choices": [
+   "来るかも",
+   "今日",
+   "しれないよ。",
+   "彼は"
+  ],
+  "order": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は今日来るかもしれないよ。 (He may come today.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-174",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n私は ／ 犬を ／ いる。 ／ 飼って",
+  "choices": [
+   "私は",
+   "犬を",
+   "いる。",
+   "飼って"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "私は犬を飼っている。 (I have a dog.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-175",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいる。 ／ 彼らは ／ すんで ／ そこに",
+  "choices": [
+   "いる。",
+   "彼らは",
+   "すんで",
+   "そこに"
+  ],
+  "order": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼らはそこにすんでいる。 (They live there.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-176",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nやら ／ 僕に ／ ねえ、 ／ せて。",
+  "choices": [
+   "やら",
+   "僕に",
+   "ねえ、",
+   "せて。"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "ねえ、僕にやらせて。 (Here, let me do it.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-177",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n出来ます。 ／ ことが ／ 私は ／ 泳ぐ",
+  "choices": [
+   "出来ます。",
+   "ことが",
+   "私は",
+   "泳ぐ"
+  ],
+  "order": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "私は泳ぐことが出来ます。 (I'm able to swim.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-178",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n自分で ／ 勘定は ／ 自分の ／ 払います。",
+  "choices": [
+   "自分で",
+   "勘定は",
+   "自分の",
+   "払います。"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "自分の勘定は自分で払います。 (I'll pay my bill.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-179",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n言わなかった。 ／ トムは ／ ほとんど ／ 何も",
+  "choices": [
+   "言わなかった。",
+   "トムは",
+   "ほとんど",
+   "何も"
+  ],
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはほとんど何も言わなかった。 (Tom said little.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-180",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nゆっくり ／ 話して ／ もっと ／ ください。",
+  "choices": [
+   "ゆっくり",
+   "話して",
+   "もっと",
+   "ください。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "もっとゆっくり話してください。 (Speak more slowly.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-181",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n私は ／ 大好きだ。 ／ 歌が ／ この",
+  "choices": [
+   "私は",
+   "大好きだ。",
+   "歌が",
+   "この"
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "私はこの歌が大好きだ。 (I love this song.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-182",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n通って ／ 学校に ／ 私は ／ います。",
+  "choices": [
+   "通って",
+   "学校に",
+   "私は",
+   "います。"
+  ],
+  "order": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "私は学校に通っています。 (I go to school.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-183",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n見て ／ いません。 ／ それを ／ わたしは",
+  "choices": [
+   "見て",
+   "いません。",
+   "それを",
+   "わたしは"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "わたしはそれを見ていません。 (I didn't see it.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-184",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいる。 ／ ついて ／ うそを ／ 彼は",
+  "choices": [
+   "いる。",
+   "ついて",
+   "うそを",
+   "彼は"
+  ],
+  "order": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼はうそをついている。 (He is lying.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-185",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nいると ／ 思うよ。 ／ 中に ／ トムは",
+  "choices": [
+   "いると",
+   "思うよ。",
+   "中に",
+   "トムは"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは中にいると思うよ。 (I think Tom is in.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-186",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nトムは ／ のが ／ 泳ぐ ／ 好きです。",
+  "choices": [
+   "トムは",
+   "のが",
+   "泳ぐ",
+   "好きです。"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "トムは泳ぐのが好きです。 (Tom likes to swim.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-187",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n良く ／ ください。 ／ して ／ 行儀",
+  "choices": [
+   "良く",
+   "ください。",
+   "して",
+   "行儀"
+  ],
+  "order": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "行儀良くしてください。 (Please be polite.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-188",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nせて ／ ください。 ／ さ ／ 説明",
+  "choices": [
+   "せて",
+   "ください。",
+   "さ",
+   "説明"
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "説明させてください。 (Let me explain.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-189",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n時計を ／ 私は ／ なくして ／ しまった。",
+  "choices": [
+   "時計を",
+   "私は",
+   "なくして",
+   "しまった。"
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "私は時計をなくしてしまった。 (I've lost my watch.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-190",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nし ／ しっかり ／ 勉強 ／ なさい。",
+  "choices": [
+   "し",
+   "しっかり",
+   "勉強",
+   "なさい。"
+  ],
+  "order": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "しっかり勉強しなさい。 (Study hard.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-191",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n呼んだ。 ／ 名前を ／ 彼は ／ 私の",
+  "choices": [
+   "呼んだ。",
+   "名前を",
+   "彼は",
+   "私の"
+  ],
+  "order": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼は私の名前を呼んだ。 (He called my name.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-192",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n嘘を ／ ついて ／ いた。 ／ あなたに",
+  "choices": [
+   "嘘を",
+   "ついて",
+   "いた。",
+   "あなたに"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "あなたに嘘をついていた。 (I was lying to you.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-193",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n専門 ／ 私は ／ 家では ／ ありません。",
+  "choices": [
+   "専門",
+   "私は",
+   "家では",
+   "ありません。"
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "私は専門家ではありません。 (I'm not the expert.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-194",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n冷めて ／ 愛は ／ いった。 ／ 彼の",
+  "choices": [
+   "冷めて",
+   "愛は",
+   "いった。",
+   "彼の"
+  ],
+  "order": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "彼の愛は冷めていった。 (His love grew cold.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-195",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n来た。 ／ また ／ ここに ／ 彼は",
+  "choices": [
+   "来た。",
+   "また",
+   "ここに",
+   "彼は"
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼はまたここに来た。 (He came here again.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-196",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nして ／ 全員が ／ 出席 ／ いた。",
+  "choices": [
+   "して",
+   "全員が",
+   "出席",
+   "いた。"
+  ],
+  "order": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "全員が出席していた。 (All were present.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-197",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nお腹が ／ ものすごく ／ いる。 ／ すいて",
+  "choices": [
+   "お腹が",
+   "ものすごく",
+   "いる。",
+   "すいて"
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "ものすごくお腹がすいている。 (I'm starving.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-198",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nアドバイスが ／ んです。 ／ 必要な ／ あなたの",
+  "choices": [
+   "アドバイスが",
+   "んです。",
+   "必要な",
+   "あなたの"
+  ],
+  "order": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "あなたのアドバイスが必要なんです。 (I need your advice.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-199",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n私の ／ いった。 ／ 指輪が ／ どっか",
+  "choices": [
+   "私の",
+   "いった。",
+   "指輪が",
+   "どっか"
+  ],
+  "order": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "answer": 0,
+  "explanation_vi": "私の指輪がどっかいった。 (My ring is gone.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
+ },
+ {
+  "id": "order-od-200",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nある ／ 心に ／ 考えが ／ 浮かんだ。",
+  "choices": [
+   "ある",
+   "心に",
+   "考えが",
+   "浮かんだ。"
+  ],
+  "order": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "ある考えが心に浮かんだ。 (An idea came to me.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "diff:hard",
+   "import:seed-n2-order.json"
+  ]
  }
 ]
