@@ -92,31 +92,47 @@ const server = http.createServer(async (req, res) => {
       return;
     }
     if (url.pathname === "/api/exam" && req.method !== "POST") {
-      // Phòng thi N2: ngôn ngữ 60 / đọc 30 / nghe 10 (mirror lib/exam.ts).
-      // Nghe đọc bằng giọng máy trình duyệt (0 chi phí); có audio_url thì phát file.
-      const n = Math.min(Number(url.searchParams.get("n")) || 30, 50);
+      // Phòng thi FULL-FORMAT N2 (mirror lib/exam.ts N2_FULL):
+      // S1 75 câu/105' (từ vựng 30 + ngữ pháp 21 + đọc 24),
+      // S2 32 câu nghe/50'. Mỗi khối cắt ở mức min(structure, có sẵn);
+      // coverage cho client hiện "còn thiếu — đang bổ sung".
       const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
-      const langQs = [
-        ...seed.filter((q) => q.section === "vocab"),
-        ...seed.filter((q) => q.section === "grammar"),
-      ];
-      // Hết câu mới thì dùng lại câu cũ (giống /api/quiz), từng phần riêng.
+      const Q = { vocab: 30, grammar: 21, reading: 24, listening: 32, s1Sec: 6300, s2Sec: 3000 };
+      const poolOf = {
+        vocab: seed.filter((q) => q.section === "vocab"),
+        grammar: seed.filter((q) => q.section === "grammar"),
+        reading: readingSeed,
+        listening: listeningSeed,
+      };
       const takeFresh = (pool, k) => {
         const fresh = pool.filter((q) => !skip.has(q.id));
         return (fresh.length >= k ? fresh : pool).slice(0, Math.max(0, k));
       };
-      const readingQs = takeFresh(readingSeed, Math.min(readingSeed.length, Math.round(n * 0.3)));
-      const listeningQs = takeFresh(listeningSeed, Math.min(listeningSeed.length, Math.round(n * 0.1)));
-      const questions = [...takeFresh(langQs, n - readingQs.length - listeningQs.length), ...readingQs, ...listeningQs];
-      const inPaper = (arr) => questions.filter((q) => arr.includes(q)).map((q) => q.id);
+      const pick = {
+        vocab: takeFresh(poolOf.vocab, Q.vocab),
+        grammar: takeFresh(poolOf.grammar, Q.grammar),
+        reading: takeFresh(poolOf.reading, Q.reading),
+        listening: takeFresh(poolOf.listening, Q.listening),
+      };
+      const s1 = [...pick.vocab, ...pick.grammar, ...pick.reading];
+      const s2 = [...pick.listening];
+      const inPaper = (arr) => [...s1, ...s2].filter((q) => arr.includes(q)).map((q) => q.id);
       send(res, 200, {
-        questions,
-        parts: [
-          { part: "lang", questionIds: inPaper(langQs) },
-          { part: "reading", questionIds: inPaper(readingSeed) },
-          { part: "listening", questionIds: inPaper(listeningSeed) },
+        sections: [
+          { key: "s1", label: "Phần 1 · Ngôn ngữ + Đọc hiểu (105 phút)", durationSec: Q.s1Sec, questions: s1 },
+          { key: "s2", label: "Phần 2 · Nghe hiểu (50 phút)", durationSec: Q.s2Sec, questions: s2 },
         ],
-        durationSec: 1800,
+        parts: [
+          { part: "lang", questionIds: [...inPaper(poolOf.vocab), ...inPaper(poolOf.grammar)] },
+          { part: "reading", questionIds: inPaper(poolOf.reading) },
+          { part: "listening", questionIds: inPaper(poolOf.listening) },
+        ],
+        coverage: {
+          vocab: { need: Q.vocab, have: pick.vocab.length },
+          grammar: { need: Q.grammar, have: pick.grammar.length },
+          reading: { need: Q.reading, have: pick.reading.length },
+          listening: { need: Q.listening, have: pick.listening.length },
+        },
       });
       return;
     }

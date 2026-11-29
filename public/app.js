@@ -268,16 +268,17 @@ async function startMock() {
 const PART_LABEL_VI = { lang: "Ngôn ngữ", reading: "Đọc hiểu", listening: "Nghe hiểu" };
 const secName = (q) => q.section === "vocab" ? "Từ vựng" : q.section === "grammar" ? "Ngữ pháp" : q.section === "reading" ? `Đọc hiểu${q.mondai ? `・${q.mondai}` : ""}` : "Nghe hiểu";
 const stemJP = (q) => String(q.stem ?? "").replace(/\s*\([^()]*\)\s*$/, "");
-async function fetchExam(n) {
+async function fetchExam() {
   const ctrl = new AbortController();
-  const to = setTimeout(() => ctrl.abort(), 8000);
+  const to = setTimeout(() => ctrl.abort(), 15000);
   try {
     const recent = store.get("n2_recent", []);
-    const ex = recent.length ? `&exclude=${encodeURIComponent(recent.join(","))}` : "";
-    const r = await fetch(`/api/exam?n=${n}${ex}`, { signal: ctrl.signal });
+    const ex = recent.length ? `?exclude=${encodeURIComponent(recent.join(","))}` : "";
+    const r = await fetch(`/api/exam${ex}`, { signal: ctrl.signal });
     if (!r.ok) throw new Error("http " + r.status);
     const paper = await r.json();
-    const keep = [...paper.questions.map((q) => q.id), ...recent].slice(0, 60);
+    const all = paper.sections.flatMap((s) => s.questions);
+    const keep = [...all.map((q) => q.id), ...recent].slice(0, 200);
     store.set("n2_recent", keep);
     return paper;
   } finally { clearTimeout(to); }
@@ -307,17 +308,24 @@ async function startExam() {
   const box = $("#exam");
   box.innerHTML = `<div class="card"><p>⏳ Đang phát đề thi…</p></div>`;
   let paper;
-  try { paper = await fetchExam(30); }
+  try { paper = await fetchExam(); }
   catch { netErr(box, startExam); return; }
-  const qs = paper.questions;
+  const qs = paper.sections.flatMap((s) => s.questions);
+  const s1len = paper.sections[0].questions.length;
   if (!qs.length) { box.innerHTML = `<div class="card"><p>Hết câu hỏi mất rồi 😅</p></div>`; return; }
-  let idx = 0, timeLeft = paper.durationSec || 1800, confirmUntil = 0;
+  const secStart = (sec) => sec === 0 ? 0 : s1len;
+  const secEnd = (sec) => sec === 0 ? s1len : qs.length;
+  const secLabel = (sec) => sec === 0 ? "Phần 1 · Ngôn ngữ + Đọc hiểu" : "Phần 2 · Nghe hiểu";
+  const missing = Object.keys(paper.coverage).filter((k) => paper.coverage[k].have < paper.coverage[k].need)
+    .map((k) => `${PART_LABEL_VI[k]} ${paper.coverage[k].have}/${paper.coverage[k].need}`).join(" · ");
+  let idx = 0, sec = 0, timeLeft = paper.sections[0].durationSec, confirmUntil = 0;
   const t0 = Date.now(); submitting = false;
   const picks = new Array(qs.length).fill(null);
-  const partOf = (i) => qs[i].section === "vocab" ? "言語知識・文字語彙" : qs[i].section === "grammar" ? "言語知識・文法" : qs[i].section === "reading" ? `読解・${qs[i].mondai || "読解"}` : "聴解";
+  const partOf = (i) => qs[i].section === "vocab" ? "言語知識・文字語彙" : qs[i].section === "grammar" ? "言語知識・文法" : qs[i].section === "reading" ? `読解・${qs[i].mondai || "読解"}` : `聴解・${qs[i].mondai || "聴解"}`;
   box.innerHTML = `<div class="card">
     <div class="q-top"><span class="q-count" id="ec"></span><span class="timer" id="et"></span></div>
     <div class="progress"><div id="epf"></div></div>
+    ${missing ? `<p class="hint" id="cov">📌 Đề chuẩn còn thiếu: ${missing} — đang bổ sung thêm.</p>` : `<p class="hint" id="cov">📌 Đủ đề chuẩn N2: 75 + 32 câu.</p>`}
     <div class="exam-grid" id="egrid" role="group" aria-label="Danh sách câu"></div>
     <div id="eq"></div></div>`;
   const tEl = box.querySelector("#et"), qEl = box.querySelector("#eq"),
@@ -328,26 +336,56 @@ async function startExam() {
     tEl.classList.toggle("urgent", timeLeft <= 300);
   };
   drawT();
-  timer = setInterval(() => { timeLeft--; drawT(); if (timeLeft <= 0) finish(); }, 1000);
+  timer = setInterval(() => {
+    timeLeft--; drawT();
+    if (timeLeft > 0) return;
+    if (sec === 0) advanceSection(true);
+    else finish();
+  }, 1000);
+
+  function advanceSection(auto) {
+    stopTimer();
+    sec = 1; idx = s1len; confirmUntil = 0;
+    ec.textContent = `Hết Phần 1${auto ? " (hết giờ — tự nộp)" : ""} · sang Phần 2`;
+    epf.style.width = (picks.filter((p) => p != null).length / qs.length * 100) + "%";
+    drawGrid();
+    qEl.innerHTML = `<div class="result"><p class="big">🎧</p>
+      <h3>Phần 2 · Nghe hiểu (${paper.sections[1].questions.length} câu / 50 phút)</h3>
+      <p class="hint">Mỗi câu chỉ phát <b>1 lần</b>. Bài Phần 1 đã khóa — không quay lại được (như thi thật thu bài).</p>
+      ${missing.includes("Nghe") ? `<p class="hint">📌 Phần nghe hiện có ${paper.coverage.listening.have}/${paper.coverage.listening.need} câu — đang bổ sung.</p>` : ""}
+      <div class="q-actions"><button class="btn-next" id="gos2">Bắt đầu Phần 2 →</button></div></div>`;
+    qEl.querySelector("#gos2").onclick = () => {
+      timeLeft = paper.sections[1].durationSec;
+      drawT();
+      timer = setInterval(() => { timeLeft--; drawT(); if (timeLeft <= 0) finish(); }, 1000);
+      show();
+    };
+    box.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 
   function drawGrid() {
-    grid.innerHTML = qs.map((_, i) =>
+    const items = [];
+    for (let i = secStart(sec); i < secEnd(sec); i++) items.push(i);
+    grid.innerHTML = items.map((i) =>
       `<button data-i="${i}" class="${picks[i] != null ? "done" : ""}${i === idx ? " now" : ""}" aria-label="Câu ${i + 1}${picks[i] != null ? " đã làm" : ""}">${i + 1}</button>`).join("");
     grid.querySelectorAll("button").forEach((b) => b.onclick = () => { idx = Number(b.dataset.i); show(); });
   }
+  function sectionBlanks() { return picks.slice(secStart(sec), secEnd(sec)).filter((p) => p == null).length; }
   function show() {
     const q = qs[idx];
-    ec.textContent = `Câu ${idx + 1}/${qs.length} · ${partOf(idx)}`;
+    ec.textContent = `Phần ${sec + 1}/2 · Câu ${idx + 1}/${qs.length} · ${partOf(idx)}`;
     epf.style.width = (picks.filter((p) => p != null).length / qs.length * 100) + "%";
     drawGrid();
+    const isLast = idx === qs.length - 1;
+    const isSecEnd = !isLast && idx === secEnd(sec) - 1 && sec === 0;
     qEl.innerHTML = `<p class="q"><span class="sec-tag">${secName(q)}</span>${stemJP(q)}</p>` +
       (q.passage ? `<div class="passage">${esc(q.passage)}</div>` : "") +
       (q.audio_url ? `<audio controls preload="auto" src="${esc(q.audio_url)}"></audio>` : "") +
       (q.transcript && !q.audio_url ? `<button class="btn-listen" id="listenBtn">🔊 Nghe (chỉ phát 1 lần)</button><p class="hint">🎙️ Giọng máy tham khảo — thi thật là giọng người đọc.</p>` : "") +
       q.choices.map((c, i) => `<button class="choice ${picks[idx] === i ? "picked" : ""}" data-i="${i}"><span class="key">${KEYS[i]}</span><span>${c}</span></button>`).join("") +
       `<div class="q-actions">
-        ${idx > 0 ? `<button class="btn-skip" id="eback">← Trước</button>` : ""}
-        ${idx === qs.length - 1 ? `<button class="btn-next" id="esubmit">Nộp bài</button>` : `<button class="btn-next" id="enext">Câu tiếp →</button>`}
+        ${idx > secStart(sec) ? `<button class="btn-skip" id="eback">← Trước</button>` : ""}
+        ${isLast ? `<button class="btn-next" id="esubmit">Nộp bài</button>` : isSecEnd ? `<button class="btn-next" id="enext">Nộp Phần 1 →</button>` : `<button class="btn-next" id="enext">Câu tiếp →</button>`}
       </div>`;
     qEl.querySelectorAll(".choice").forEach((b) => b.onclick = () => {
       picks[idx] = Number(b.dataset.i);
@@ -379,7 +417,16 @@ async function startExam() {
       } catch { lb.textContent = "⚠️ Không phát được âm thanh"; }
     };
     const next = qEl.querySelector("#enext");
-    if (next) next.onclick = () => { idx++; show(); };
+    if (next) next.onclick = () => {
+      if (isSecEnd) {
+        const blank = sectionBlanks();
+        if (Date.now() < confirmUntil || blank === 0) { advanceSection(false); return; }
+        confirmUntil = Date.now() + 8000;
+        next.textContent = `Phần 1 còn ${blank} câu trống — bấm lại để sang Phần 2`;
+        return;
+      }
+      idx++; show();
+    };
     const sub = qEl.querySelector("#esubmit");
     if (sub) sub.onclick = () => {
       const blank = picks.filter((p) => p == null).length;
@@ -393,7 +440,7 @@ async function startExam() {
     if (submitting) return;
     submitting = true;
     stopTimer();
-    const g = gradeExamClient(picks, paper);
+    const g = gradeExamClient(picks, { questions: qs, parts: paper.parts });
     const rows = qs.map((q, i) => ({ q, pick: picks[i], ok: picks[i] === q.answer }));
     const st = xp();
     if (g.pass) { st.vocab += 30; st.streak += 1; store.set("xp", st); renderXp(); xpFloat("+30 XP 🎉"); buzz(true); }
