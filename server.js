@@ -1,29 +1,258 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
+import pg from "pg";
+import { normalizeNickname, validateNickname, validatePassword, hashPassword, verifyPassword, rankEntries } from "./lib/leaderboard.js";
 
 const seed = JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"));
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json" };
 
-const server = http.createServer((req, res) => {
+let _pool = null;
+function db() {
+  if (_pool) return _pool;
+  if (!process.env.DATABASE_URL) return null;
+  _pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });
+  _pool.on("error", () => { _pool = null; });
+  return _pool;
+}
+let _migrated = false;
+async function migrate(pool) {
+  if (_migrated) return; _migrated = true;
+  try {
+    await pool.query("alter table users add column if not exists nickname text");
+    await pool.query("alter table users add column if not exists nickname_norm text");
+    await pool.query("update users set nickname = username where nickname is null");
+    await pool.query("update users set nickname_norm = username_norm where nickname_norm is null");
+    await pool.query("do $$ begin alter table users add constraint users_nickname_norm_unique unique (nickname_norm); exception when duplicate_object then null; end $$");
+  } catch (e) { console.error("migrate:", e.message); }
+}
+const needDb = async (res) => {
+  const p = db();
+  if (!p) {
+    res.writeHead(503, { "content-type": "application/json" });
+    res.end(JSON.stringify({ error_vi: "Database chưa bật, báo admin nhé." }));
+    return null;
+  }
+  try { await p.query("select 1"); await migrate(p); return p; }
+  catch {
+    res.writeHead(503, { "content-type": "application/json" });
+    res.end(JSON.stringify({ error_vi: "Không nối được database, báo admin nhé." }));
+    return null;
+  }
+};
+const send = (res, code, obj) => {
+  res.writeHead(code, { "content-type": "application/json" });
+  res.end(JSON.stringify(obj));
+};
+function readBody(req, limit = 10 * 1024) {
+  return new Promise((resolve, reject) => {
+    let n = 0; const chunks = [];
+    req.on("data", (c) => { n += c.length; if (n > limit) { reject(new Error("too big")); req.destroy(); } else chunks.push(c); });
+    req.on("end", () => {
+      try { resolve(JSON.parse(Buffer.concat(chunks).toString("utf8") || "{}")); }
+      catch { reject(new Error("bad json")); }
+    });
+    req.on("error", reject);
+  });
+}
+const isInt = (v) => Number.isInteger(v) && v >= 0;
+
+async function tokenUser(pool, token) {
+  if (!token) return null;
+  const r = await pool.query("select user_id from sessions where token = $1", [token]);
+  return r.rows[0]?.user_id || null;
+}
+
+async function boardData(pool, mode, limit, token) {
+  const r = await pool.query(
+    `select s.score, s.total, s.duration_sec, s.created_at, s.user_id, u.username, u.nickname
+     from scores s join users u on u.id = s.user_id
+     where s.mode = $1 order by s.score desc, s.duration_sec asc, s.created_at asc limit 200`, [mode]);
+  const userId = token ? await tokenUser(pool, token) : null;
+  const ranked = rankEntries(r.rows.map((x) => ({
+    user: x.nickname || x.username, user_id: x.user_id,
+    score: x.score, total: x.total, duration_sec: x.duration_sec,
+    created_at: new Date(x.created_at).toISOString(),
+  })));
+  const top = ranked.slice(0, limit).map(({ user_id, ...rest }) => rest);
+  const myRank = userId ? (ranked.findIndex((x) => x.user_id === userId) + 1 || null) : null;
+  return { top, myRank };
+}
+
+const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || "/", "http://x");
-  if (url.pathname === "/health") {
-    res.writeHead(200, { "content-type": "application/json" });
-    res.end(JSON.stringify({ ok: true }));
-    return;
-  }
-  if (url.pathname === "/api/seed") {
-    res.writeHead(200, { "content-type": "application/json" });
-    res.end(JSON.stringify({ total: seed.length, vocab: seed.filter((q) => q.section === "vocab").length, grammar: seed.filter((q) => q.section === "grammar").length }));
-    return;
-  }
-  if (url.pathname === "/api/quiz") {
-    const section = url.searchParams.get("section") || "all";
-    const n = Math.min(Number(url.searchParams.get("n")) || 10, 50);
-    const pool = section === "all" ? seed : seed.filter((q) => q.section === section);
-    const arr = [...pool].sort(() => Math.random() - 0.5).slice(0, n);
-    res.writeHead(200, { "content-type": "application/json" });
-    res.end(JSON.stringify(arr));
+  try {
+    if (url.pathname === "/health") { send(res, 200, { ok: true }); return; }
+    if (url.pathname === "/api/seed") {
+      send(res, 200, { total: seed.length, vocab: seed.filter((q) => q.section === "vocab").length, grammar: seed.filter((q) => q.section === "grammar").length });
+      return;
+    }
+    if (url.pathname === "/api/exam" && req.method !== "POST") {
+      // Phòng thi N2: từ vựng trước, ngữ pháp sau (đúng thứ tự đề thật);
+      // đọc/nghe trả parts trống — client hiển thị "sắp có", không bịa câu hỏi.
+      const n = Math.min(Number(url.searchParams.get("n")) || 30, 50);
+      const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
+      const ordered = [
+        ...seed.filter((q) => q.section === "vocab"),
+        ...seed.filter((q) => q.section === "grammar"),
+      ];
+      const fresh = ordered.filter((q) => !skip.has(q.id));
+      const questions = (fresh.length >= n ? fresh : ordered).slice(0, n);
+      send(res, 200, {
+        questions,
+        parts: [
+          { part: "lang", questionIds: questions.map((q) => q.id) },
+          { part: "reading", questionIds: [] },
+          { part: "listening", questionIds: [] },
+        ],
+        durationSec: 1800,
+      });
+      return;
+    }
+    if (url.pathname === "/api/quiz" && req.method !== "POST") {
+      const section = url.searchParams.get("section") || "all";
+      const n = Math.min(Number(url.searchParams.get("n")) || 10, 50);
+      const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
+      let pool = section === "all" ? seed : seed.filter((q) => q.section === section);
+      const fresh = pool.filter((q) => !skip.has(q.id));
+      if (fresh.length >= n) pool = fresh; // hết câu mới thì dùng lại câu cũ
+      const arr = [...pool].sort(() => Math.random() - 0.5).slice(0, n);
+      send(res, 200, arr);
+      return;
+    }
+    if ((url.pathname === "/api/users" || url.pathname === "/api/register") && req.method === "POST") {
+      const pool = await needDb(res); if (!pool) return;
+      const body = await readBody(req);
+      const nv = validateNickname(body.username ?? body.nickname), pv = validatePassword(body.password ?? body.pin);
+      if (!nv.ok) { send(res, 400, { error_vi: nv.error_vi }); return; }
+      if (!pv.ok) { send(res, 400, { error_vi: pv.error_vi }); return; }
+      const wantNick = String(body.nickname ?? "").trim();
+      if (wantNick) {
+        const nn0 = validateNickname(wantNick);
+        if (!nn0.ok) { send(res, 400, { error_vi: "Nickname 2–20 ký tự, chỉ gồm chữ, số, cách, gạch dưới, gạch ngang." }); return; }
+      }
+      const uname = nv.value, unorm = normalizeNickname(nv.value);
+      const pwHash = await hashPassword(pv.value);
+      let userId = null, finalNick = null;
+      for (let attempt = 0; attempt < 10 && !userId; attempt++) {
+        const cand = wantNick || (attempt === 0 ? uname : `${uname}_${attempt + 1}`);
+        try {
+          const ins = await pool.query(
+            "insert into users(username, username_norm, nickname, nickname_norm, pw_hash) values($1,$2,$3,$4,$5) returning id",
+            [uname, unorm, cand, normalizeNickname(cand), pwHash]);
+          userId = ins.rows[0].id; finalNick = cand;
+        } catch (e) {
+          if (e.code !== "23505") throw e;
+          if ((e.constraint || "").includes("nickname")) {
+            if (wantNick) { send(res, 409, { error_vi: "Nickname này có người dùng rồi, chọn tên khác." }); return; }
+            continue; // nickname mặc định bị trùng → thử tên khác
+          }
+          send(res, 409, { error_vi: "Tên đăng nhập này có người dùng rồi, chọn tên khác." }); return;
+        }
+      }
+      if (!userId) { send(res, 409, { error_vi: "Nickname này có người dùng rồi, chọn tên khác." }); return; }
+      const ses = await pool.query("insert into sessions(user_id) values($1) returning token", [userId]);
+      send(res, 201, { token: ses.rows[0].token, nickname: finalNick });
+      return;
+    }
+    if (url.pathname === "/api/login" && req.method === "POST") {
+      const pool = await needDb(res); if (!pool) return;
+      const body = await readBody(req);
+      const norm = normalizeNickname(body.username ?? body.nickname);
+      const r = await pool.query("select id, username, nickname, pw_hash from users where username_norm = $1", [norm]);
+      const u = r.rows[0];
+      if (!u || !(await verifyPassword(String(body.password ?? body.pin ?? ""), u.pw_hash))) {
+        send(res, 401, { error_vi: "Sai tên hoặc mật khẩu." }); return;
+      }
+      const ses = await pool.query("insert into sessions(user_id) values($1) returning token", [u.id]);
+      send(res, 200, { token: ses.rows[0].token, username: u.username, nickname: u.nickname || u.username });
+      return;
+    }
+    if (url.pathname === "/api/me" && req.method === "GET") {
+      const pool = await needDb(res); if (!pool) return;
+      const userId = await tokenUser(pool, url.searchParams.get("token") || null);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      const r = await pool.query("select username, nickname from users where id = $1", [userId]);
+      send(res, 200, { username: r.rows[0].username, nickname: r.rows[0].nickname || r.rows[0].username });
+      return;
+    }
+    if (url.pathname === "/api/profile" && req.method === "POST") {
+      const pool = await needDb(res); if (!pool) return;
+      const body = await readBody(req);
+      const userId = await tokenUser(pool, body.token);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      const nn = validateNickname(String(body.nickname ?? "").trim());
+      if (!nn.ok) { send(res, 400, { error_vi: "Nickname 2–20 ký tự, chỉ gồm chữ, số, cách, gạch dưới, gạch ngang." }); return; }
+      try {
+        await pool.query("update users set nickname = $1, nickname_norm = $2 where id = $3",
+          [nn.value, normalizeNickname(nn.value), userId]);
+      } catch (e) {
+        if (e.code === "23505") { send(res, 409, { error_vi: "Nickname này có người dùng rồi, chọn tên khác." }); return; }
+        throw e;
+      }
+      send(res, 200, { nickname: nn.value });
+      return;
+    }
+    if (url.pathname === "/api/password" && req.method === "POST") {
+      const pool = await needDb(res); if (!pool) return;
+      const body = await readBody(req);
+      const userId = await tokenUser(pool, body.token);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      const r = await pool.query("select pw_hash from users where id = $1", [userId]);
+      if (!(await verifyPassword(String(body.current_password ?? ""), r.rows[0].pw_hash))) {
+        send(res, 401, { error_vi: "Mật khẩu hiện tại sai." }); return;
+      }
+      const pv = validatePassword(String(body.new_password ?? ""));
+      if (!pv.ok) { send(res, 400, { error_vi: pv.error_vi }); return; }
+      await pool.query("update users set pw_hash = $1 where id = $2", [await hashPassword(pv.value), userId]);
+      await pool.query("delete from sessions where user_id = $1 and token <> $2", [userId, body.token]);
+      send(res, 200, { ok: true });
+      return;
+    }
+    if (url.pathname === "/api/scores" && req.method === "POST") {
+      const pool = await needDb(res); if (!pool) return;
+      const body = await readBody(req);
+      const userId = await tokenUser(pool, body.token);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      if (!isInt(body.score) || !isInt(body.total) || !isInt(body.duration_sec) || typeof body.client_attempt_id !== "string" || !body.client_attempt_id) {
+        send(res, 400, { error_vi: "Điểm gửi lên thiếu, thử nộp lại." }); return;
+      }
+      const mode = body.mode === "exam" ? "exam" : "mock";
+      try {
+        await pool.query(
+          "insert into scores(user_id, mode, score, total, duration_sec, client_attempt_id) values($1,$2,$3,$4,$5,$6)",
+          [userId, mode, body.score, body.total, body.duration_sec, body.client_attempt_id]);
+      } catch (e) {
+        if (e.code !== "23505") throw e; // 23505 = nộp đúp, bỏ qua, vẫn trả hạng
+      }
+      send(res, 200, await boardData(pool, mode, 10, body.token));
+      return;
+    }
+    if (url.pathname === "/api/leaderboard" && req.method === "GET") {
+      const pool = await needDb(res); if (!pool) return;
+      const limit = Math.min(Number(url.searchParams.get("limit")) || 10, 50);
+      const mode = url.searchParams.get("mode") === "exam" ? "exam" : "mock";
+      send(res, 200, await boardData(pool, mode, limit, url.searchParams.get("token") || null));
+      return;
+    }
+    if ((url.pathname === "/api/admin/reset-pin" || url.pathname === "/api/admin/reset-password") && req.method === "POST") {
+      const pool = await needDb(res); if (!pool) return;
+      const body = await readBody(req);
+      if (!process.env.ADMIN_CODE || body.admin_code !== process.env.ADMIN_CODE) {
+        send(res, 403, { error_vi: "Mã admin sai." }); return;
+      }
+      const pv = validatePassword(body.new_password ?? body.new_pin);
+      if (!pv.ok) { send(res, 400, { error_vi: pv.error_vi }); return; }
+      const norm = normalizeNickname(body.username ?? body.nickname);
+      const upd = await pool.query("update users set pw_hash = $1 where username_norm = $2",
+        [await hashPassword(pv.value), norm]);
+      if (!upd.rowCount) { send(res, 404, { error_vi: "Không thấy tên này." }); return; }
+      await pool.query("delete from sessions where user_id = (select id from users where username_norm = $1)", [norm]);
+      send(res, 200, { ok: true });
+      return;
+    }
+  } catch (e) {
+    send(res, 500, { error_vi: "Máy chủ lỗi, thử lại sau." });
     return;
   }
   let file = url.pathname === "/" ? "/index.html" : url.pathname;
