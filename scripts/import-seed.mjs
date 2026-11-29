@@ -40,8 +40,17 @@ const haveIds = new Set(target.map((q) => q.id));
 const haveStems = new Set(target.map((q) => q.stem));
 
 const ok = [], bad = [];
+const srcIds = new Set(), srcStems = new Set();
 arr.forEach((q, i) => {
   const p = problems(q, i);
+  if (q && typeof q.id === "string") {
+    if (srcIds.has(q.id)) p.push("trùng id trong chính file nguồn");
+    else srcIds.add(q.id);
+  }
+  if (q && typeof q.stem === "string") {
+    if (srcStems.has(q.stem)) p.push("trùng stem trong chính file nguồn");
+    else srcStems.add(q.stem);
+  }
   if (haveIds.has(q.id)) p.push("trùng id với đích (đổi id mới)");
   if (haveStems.has(q.stem)) p.push("trùng stem với đích");
   if (p.length) bad.push({ i, id: q && q.id, p });

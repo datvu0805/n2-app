@@ -7,14 +7,16 @@ const kata2hira = (s) => String(s || "").replace(/[ァ-ン]/g, (c) =>
   String.fromCharCode(c.charCodeAt(0) - 0x60));
 
 // 1. Bank từ phase1 (câu kanji-reading đã được duyệt): kanji / reading / nghĩa
+// Dedup theo kanji (seed gốc có từ lặp như 残業 ở 2 câu) để đề không trùng.
 const phase1 = JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"));
-const bank = [];
+const bankRaw = [];
 for (const q of phase1) {
   const m = /^(.+?)\s*=\s*([ぁ-んァ-ンー]+)\s*\((.+)\)\s*$/.exec(String(q.explanation_vi || ""));
   const k = /「(.+)」/.exec(String(q.stem || ""));
-  if (m && k && k[1] === m[1]) bank.push({ kanji: m[1], reading: kata2hira(m[2]), meaning: m[3].trim() });
+  if (m && k && k[1] === m[1]) bankRaw.push({ kanji: m[1], reading: kata2hira(m[2]), meaning: m[3].trim() });
 }
-console.log(`bank: ${bank.length} từ`);
+const bank = [...new Map(bankRaw.map((w) => [w.kanji, w])).values()];
+if (bank.length < bankRaw.length) console.log(`bank dedup: ${bankRaw.length} → ${bank.length} từ`);
 
 // 2. kuromoji QA gate
 const tokenizer = await new Promise((res, rej) =>
