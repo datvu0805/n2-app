@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>N2 Luyện thi vui 🎌</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <span class="sun"></span>
+  <span class="cloud c1"></span>
+  <span class="cloud c2"></span>
+  <span class="petal p1">🌸</span><span class="petal p2">🌸</span>
+  <span class="petal p3">💮</span><span class="petal p4">🌸</span>
+  <span class="petal p5">💮</span><span class="petal p6">🌸</span>
+  <div class="hills"></div>
+</div>
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="mascot" aria-hidden="true">🐥</span>
+      <div>
+        <h1>N2 Luyện thi vui</h1>
+        <p class="tagline">Mỗi ngày 10 câu, đỗ N2 không lo!</p>
+      </div>
+    </div>
+    <div class="stats" role="status" aria-label="Điểm của bạn">
+      <span class="pill pill-xp">⭐ <b id="xpV">0</b> từ vựng</span>
+      <span class="pill pill-xp">📖 <b id="xpG">0</b> ngữ pháp</span>
+      <span class="pill pill-fire">🔥 <b id="streak">0</b></span>
+    </div>
+    <div class="levelbar" aria-hidden="true"><div id="levelFill" style="width:0%"></div></div>
+  </header>
+
+  <main>
+    <!-- LUYỆN -->
+    <section id="tab-luyen">
+      <div class="start-card card">
+        <p class="hello">Hôm nay học gì nè? 👇</p>
+        <div class="seg" role="group" aria-label="Chọn phần">
+          <button data-sec="all" class="on">🌈 Tất cả</button>
+          <button data-sec="vocab">🈷️ Từ vựng</button>
+          <button data-sec="grammar">🧩 Ngữ pháp</button>
+        </div>
+        <button id="startBtn" class="btn-big">▶ Bắt đầu</button>
+        <p class="hint">10 câu · 30 giây/câu · trả lời sai vẫn được giải thích ngay</p>
+      </div>
+      <div id="quiz"></div>
+    </section>
+
+    <!-- MOCK -->
+    <section id="tab-mock" hidden>
+      <div class="start-card card mock-card">
+        <p class="hello">🎯 Thi thử như thi thật!</p>
+        <p class="hint">20 câu · 10 phút · <b>không</b> hiện đáp án giữa chừng.<br>Nộp bài mới biết điểm.</p>
+        <button id="mockBtn" class="btn-big btn-mock">Bắt đầu thi thử</button>
+      </div>
+      <div id="mock"></div>
+    </section>
+
+    <!-- TIẾN ĐỘ -->
+    <section id="tab-srs" hidden>
+      <div class="card fun-card">
+        <h2>🏆 Tiến độ của bạn</h2>
+        <div id="progress"></div>
+        <div id="badges" class="badges"></div>
+        <button id="resetBtn" class="btn-ghost">Xóa tiến độ</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottomnav" aria-label="Điều hướng">
+    <button data-tab="luyen" class="active"><span>✏️</span>Luyện</button>
+    <button data-tab="mock"><span>⏱️</span>Thi thử</button>
+    <button data-tab="srs"><span>🏆</span>Tiến độ</button>
+  </nav>
+
+  <div id="xpFloat" aria-hidden="true"></div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
