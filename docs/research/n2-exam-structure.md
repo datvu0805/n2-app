@@ -1,46 +1,49 @@
 # Cấu trúc đề thi JLPT N2 + Kế hoạch cho app
 
-> Ghi chú nguồn: số liệu dưới đây tổng hợp từ hiểu biết về đề N2 các năm + đối chiếu tài liệu nhóm đã có
-> (`docs/research/n2-app-problems.md`, plan Phase 1). Agent tra cứu nguồn chính thống (jlpt.jp) bị lỗi mạng
-> nên **các con số cần verify lại với đề mẫu chính thức** trước khi chốt seed: https://www.jlpt.jp/e/samples/sample09.html
-> và https://www.jlpt.jp/e/about/composition.html. Khung cấu trúc (tên phần, dạng bài, luật tính giờ) ổn định nhiều năm.
+> Trạng thái verify (2026-11-29): nguồn chính thống `jlpt.jp` đang **bảo trì toàn trang**,
+> `jees.or.jp/jlpt/` 404, `jpf.go.jp` chặn 403; agent verify lỗi rate-limit (429).
+> Số câu chuẩn dưới đây do **chính chủ dự án chốt** (đối chiếu đề mẫu các năm — JLPT không
+> công bố số câu cố định từng mondai nhỏ): **P1 = 75 câu/105' (từ vựng 30 + ngữ pháp 21 + đọc 24),
+> P2 = 32 câu nghe/50'**. Khi `jlpt.jp` hết bảo trì, verify lại:
+> /e/about/composition.html, /e/samples/sample09.html, /e/about/levelsummary.html.
 
 ## 1. Tổng quan (khung bất biến)
 
 - Thi trong **1 buổi, 2 section liên tiếp**, không nghỉ dài giữa chừng:
-  - **Section 1: Ngôn ngữ + Đọc — 105 phút**: 文字・語彙・文法 (kiến thức ngôn ngữ) + 読解 (đọc hiểu).
-  - **Section 2: Nghe — 50 phút**: 聴解, phát audio chung cả phòng, **mỗi câu chỉ phát 1 lần**, hết băng là hết giờ.
+  - **Phần 1: Kiến thức ngôn ngữ + Đọc — 105 phút, 75 câu**: 文字・語彙・文法 + 読解.
+  - **Phần 2: Nghe — 50 phút, 32 câu**: 聴解, phát audio chung cả phòng, **mỗi câu chỉ phát 1 lần**, hết băng là hết giờ.
 - **Thang điểm**: 3 điểm thành phần × 60 = **tổng 180**: 言語知識 (từ vựng + ngữ pháp) / 読解 / 聴解.
-- **Đỗ**: tổng **≥ 90/180** VÀ mỗi phần **≥ 19/60** (điểm liệt). Giỏi 1 phần không gánh được phần liệt — app hiện tại tách XP vocab/grammar là đúng hướng, cần tách tiếp điểm Đọc và Nghe riêng.
+- **Đỗ**: tổng **≥ 90/180** VÀ mỗi phần **≥ 19/60** (điểm liệt).
 
-## 2. Section 1 — Chữ, Từ vựng, Ngữ pháp (~35–40 câu, ước lượng)
+## 2. Phần 1 — Kiến thức ngôn ngữ: 51 câu (105 phút, chung với đọc hiểu)
 
-| Mondai | Dạng | Ước lượng |
+| Khối | Mondai | Dạng | Số câu |
+|---|---|---|---|
+| Từ vựng & chữ Hán (30) | 1 | 漢字読み — chọn cách đọc kanji trong câu | ↓ |
+| | 2 | 表記 — chọn cách viết kanji của từ hiragana/kana | 30 |
+| | 3 | 語形成 — cấu tạo từ | ↓ |
+| | 4 | 文脈規定 — điền từ hợp ngữ cảnh | ↓ |
+| | 5 | 言い換え類義 — chọn từ đồng nghĩa phần gạch chân | ↓ |
+| | 6 | 用法 — chọn câu dùng đúng từ đã cho | ↓ |
+| Ngữ pháp (21) | 7 | 文法形式判断 — điền trợ từ/dạng ngữ pháp vào __( )__ | 21 |
+| | 8 | 文の組み立て — sắp xếp ★ vào vị trí đúng | ↓ |
+| | 9 | 文章の文法 — điền vào đoạn văn ngắn (đục lỗ) | ↓ |
+
+> App: choice 4 đáp án phủ được Mondai 1–6 + 7; **Mondai 8 (xếp sao ★) cần `qtype: order` UI riêng; Mondai 9 cần field `passage`.**
+
+## 3. Phần 1 — Đọc hiểu: 24 câu (Mondai 10–14, chung 105 phút)
+
+| Mondai | Dạng | Mô tả |
 |---|---|---|
-| 1 | 漢字読み — chọn cách đọc kanji trong câu | ~5 |
-| 2 | 表記 — chọn cách viết kanji của từ hiragana | ~5 |
-| 3 | 文脈規定 — điền từ hợp ngữ cảnh | ~7 |
-| 4 | 言い換え類義 — chọn từ đồng nghĩa thay thế phần gạch chân | ~5 |
-| 5 | 用法 — chọn câu dùng đúng từ đã cho | ~5 |
-| 6 | 文法形式判断 — điền trợ từ/dạng ngữ pháp vào __( )__ | ~12 |
-| 7 | 文の組み立て — sắp xếp ★ vào vị trí đúng | ~5 |
-| 8 | 文章の文法 — điền vào đoạn văn ngắn | ~5 |
+| 10 | 短文 | Đoạn ngắn, 1 câu hỏi |
+| 11 | 中文 | Đoạn vừa ~500 chữ, 3 câu hỏi/đoạn |
+| 12 | 統合理解 | 2 văn bản đối chiếu (vd: thư + tờ rơi) |
+| 13 | 長文 (trường văn) | Đoạn dài (essay/bình luận), hỏi ý chính |
+| 14 | 情報検索 | Tra cứu thông tin (quảng cáo, hướng dẫn, bảng biểu) |
 
-App hiện tại phủ được mondai 1–6 (dạng choice 4 đáp án). **Thiếu**: mondai 7 (xếp sao ★), mondai 8 (đục lỗ đoạn văn — cần thêm field `passage`).
+Tổng 24 câu. Schema đã có: `passage` + `mondai` (短文/中文/統合理解/主張理解/情報検索).
 
-## 3. Section 1 — Đọc hiểu (~20 câu, ước lượng)
-
-| Dạng | Mô tả | Ước lượng |
-|---|---|---|
-| 短文 | Đoạn ngắn ~200 chữ, 1 câu hỏi | ~5 |
-| 中文 | Đoạn vừa ~500 chữ, 3 câu hỏi/đoạn | ~9 (3 đoạn) |
-| 統合理解 | 2 văn bản đối chiếu (vd: thư + tờ rơi) | ~2 |
-| 主張理解 | Đoạn dài ~900 chữ (essay/bình luận), hỏi ý chính | ~3 |
-| 情報検索 | Tra cứu thông tin (quảng cáo, hướng dẫn) | ~2 |
-
-App hiện tại **chưa có gì** cho đọc hiểu. Schema cần thêm: `passage` (đoạn văn), `qtype: order` đã có trong plan nhưng chưa dùng cho mondai 7.
-
-## 4. Section 2 — Nghe hiểu (~28–32 câu, 50 phút, ước lượng)
+## 4. Phần 2 — Nghe hiểu: 32 câu, 50 phút
 
 | Mondai | Dạng | Nghe | Đáp án in sẵn? |
 |---|---|---|---|

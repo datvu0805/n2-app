@@ -1,5 +1,5 @@
 import { it, expect } from "vitest";
-import { N2_EXAM, buildExamPaper, gradeExam } from "../lib/exam";
+import { N2_EXAM, N2_FULL, buildExamPaper, buildFullPaper, gradeExam } from "../lib/exam";
 import type { Question } from "../lib/questions";
 
 const q = (id: string, section: "vocab" | "grammar", answer: 0 | 1 | 2 | 3 = 0): Question => ({
@@ -83,4 +83,30 @@ it("điểm liệt một phần đánh trượt cả bài dù tổng đủ (khun
   expect(r.parts.reading.scaled).toBe(0);
   expect(r.failedParts).toEqual(["reading"]);
   expect(r.pass).toBe(false);
+});
+
+it("N2_FULL chốt cấu trúc chuẩn: 30/21/24/32, S1 105' S2 50'", () => {
+  expect(N2_FULL).toMatchObject({ vocab: 30, grammar: 21, reading: 24, listening: 32, s1Sec: 6300, s2Sec: 3000 });
+});
+
+it("buildFullPaper cắt theo quota từng khối + báo coverage thiếu", () => {
+  const vs = Array.from({ length: 40 }, (_, i) => q(`v${i}`, "vocab"));
+  const gs = Array.from({ length: 40 }, (_, i) => q(`g${i}`, "grammar"));
+  const rs = Array.from({ length: 12 }, (_, i) => ({ ...q(`r${i}`, "vocab"), section: "reading" as const, passage: "本文", mondai: "短文" }));
+  const ls = Array.from({ length: 6 }, (_, i) => ({ ...q(`l${i}`, "vocab"), section: "listening" as const, transcript: "本文" }));
+  const paper = buildFullPaper([...ls, ...rs, ...gs, ...vs]);
+  const s1 = paper.sections.find((s) => s.key === "s1")!;
+  const s2 = paper.sections.find((s) => s.key === "s2")!;
+  expect(s1.questions.length).toBe(30 + 21 + 12);
+  expect(s2.questions.length).toBe(6);
+  expect(s1.durationSec).toBe(6300);
+  expect(s2.durationSec).toBe(3000);
+  expect(paper.coverage.reading).toEqual({ need: 24, have: 12 });
+  expect(paper.coverage.listening).toEqual({ need: 32, have: 6 });
+  expect(paper.coverage.vocab).toEqual({ need: 30, have: 30 });
+  expect(paper.coverage.grammar).toEqual({ need: 21, have: 21 });
+  const secs = s1.questions.map((x) => x.section);
+  expect(secs.slice(0, 30).every((s) => s === "vocab")).toBe(true);
+  expect(secs.slice(30, 51).every((s) => s === "grammar")).toBe(true);
+  expect(secs.slice(51).every((s) => s === "reading")).toBe(true);
 });

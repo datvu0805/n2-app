@@ -23,6 +23,59 @@ export const N2_EXAM: ExamConfig = {
   scaleMax: 60,
 };
 
+// Cấu trúc đề thật (chủ dự án chốt 2026-11-29, theo đề mẫu các năm):
+// P1 75 câu/105' (từ vựng 30 + ngữ pháp 21 + đọc 24), P2 32 câu nghe/50'.
+export interface FullQuota {
+  vocab: number;
+  grammar: number;
+  reading: number;
+  listening: number;
+  s1Sec: number;
+  s2Sec: number;
+}
+
+export const N2_FULL: FullQuota = {
+  vocab: 30,
+  grammar: 21,
+  reading: 24,
+  listening: 32,
+  s1Sec: 6300,
+  s2Sec: 3000,
+};
+
+export interface FullPaper {
+  sections: { key: "s1" | "s2"; durationSec: number; questions: Question[] }[];
+  parts: ExamPaperPart[];
+  coverage: Record<"vocab" | "grammar" | "reading" | "listening", { need: number; have: number }>;
+}
+
+export function buildFullPaper(all: Question[], quota: FullQuota = N2_FULL): FullPaper {
+  const pool = {
+    vocab: all.filter((q) => q.section === "vocab"),
+    grammar: all.filter((q) => q.section === "grammar"),
+    reading: all.filter((q) => partOfQuestion(q) === "reading"),
+    listening: all.filter((q) => partOfQuestion(q) === "listening"),
+  } as const;
+  const take = (k: keyof typeof pool) => pool[k].slice(0, quota[k]);
+  const s1 = [...take("vocab"), ...take("grammar"), ...take("reading")];
+  const s2 = [...take("listening")];
+  const ids = new Set([...s1, ...s2].map((q) => q.id));
+  const inPaper = (qs: Question[]) => qs.filter((q) => ids.has(q.id)).map((q) => q.id);
+  const coverage = (k: keyof typeof pool) => ({ need: quota[k], have: Math.min(pool[k].length, quota[k]) });
+  return {
+    sections: [
+      { key: "s1", durationSec: quota.s1Sec, questions: s1 },
+      { key: "s2", durationSec: quota.s2Sec, questions: s2 },
+    ],
+    parts: [
+      { part: "lang", questionIds: [...inPaper(pool.vocab), ...inPaper(pool.grammar)] },
+      { part: "reading", questionIds: inPaper(pool.reading) },
+      { part: "listening", questionIds: inPaper(pool.listening) },
+    ],
+    coverage: { vocab: coverage("vocab"), grammar: coverage("grammar"), reading: coverage("reading"), listening: coverage("listening") },
+  };
+}
+
 export interface ExamPaperPart {
   part: ExamPart;
   questionIds: string[];
