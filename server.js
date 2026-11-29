@@ -180,7 +180,10 @@ const server = http.createServer(async (req, res) => {
       let pool = section === "all" ? quizBase : quizBase.filter((q) => q.section === section);
       const fresh = pool.filter((q) => !skip.has(q.id));
       if (fresh.length >= n) pool = fresh; // hết câu mới thì dùng lại câu cũ
-      const arr = [...pool].sort(() => Math.random() - 0.5).slice(0, n);
+      const { pickMixed } = await import("./lib/quiz.ts");
+      const arr = section === "all"
+        ? pickMixed(pool, n) // chia đều 4 kỹ năng, không rút ngẫu nhiên thuần
+        : [...pool].sort(() => Math.random() - 0.5).slice(0, n);
       send(res, 200, arr);
       return;
     }

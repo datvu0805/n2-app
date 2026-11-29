@@ -42,11 +42,9 @@ it("luyện nghe trả câu listening có transcript", async () => {
   expect(qs.every((q) => typeof q.transcript === "string" && q.transcript.length > 0)).toBe(true);
 });
 
-it("luyện tất cả bao đủ 4 kỹ năng", async () => {
-  // Rút ngẫu nhiên nên gộp 3 lần rút cho chắc (xác suất hụt cả 3 lần ~ 2e-5)
-  const secs = new Set<string>();
-  for (let i = 0; i < 3; i++) {
-    for (const q of await quiz("all", 50)) secs.add(q.section);
-  }
-  expect([...secs].sort()).toEqual(["grammar", "listening", "reading", "vocab"]);
+it("luyện tất cả chia đều 4 kỹ năng (xác định, không rút ngẫu nhiên)", async () => {
+  const qs = await quiz("all", 10);
+  const c = (s: string) => qs.filter((q) => q.section === s).length;
+  expect(qs).toHaveLength(10);
+  expect([c("vocab"), c("grammar"), c("reading"), c("listening")]).toEqual([3, 3, 2, 2]);
 });
