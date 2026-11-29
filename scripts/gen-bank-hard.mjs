@@ -26,14 +26,31 @@ for (const w of vocab) {
   usable.push({ keb, reading: w.reading, meaning: w.gloss_en, band: w.band });
 }
 console.log(`usable: ${usable.length}/${vocab.length}`);
+
+// Bỏ từ đã có trong bank chính (đọc từ phase1 — chắc chắn nhất vì
+// file staging bị ghi đè mỗi mẻ, còn bank chính giữ mọi câu đã nhập)
+const usedKebHard = new Set();
+try {
+  for (const q of JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"))) {
+    const ex = q.explanation_vi || "";
+    let m = /「([^」]+)」の読み方は？/.exec(q.stem || "") || /「([^」]+)」と読む/.exec(q.stem || "");
+    if (m) { usedKebHard.add(m[1]); continue; }
+    m = /「([^」]+)」/.exec(ex); // cloze: ...「keb」... ở giữa câu
+    if (m) { usedKebHard.add(m[1]); continue; }
+    m = /^([^＝=（(]+?)\s*[＝=]\s*/.exec(ex); // keb = reading
+    if (m) usedKebHard.add(m[1].trim());
+  }
+} catch { /* chưa có bank */ }
+const usableFresh = usable.filter((w) => !usedKebHard.has(w.keb));
+console.log(`tu moi cho me kho: ${usableFresh.length}/${usable.length}`);
 const readings = usable.map((w) => w.reading);
 
 // 1. 文脈規定: khoét keb trong câu Tanaka
-const sameBand = (band, len) => usable
+const sameBand = (band, len) => usableFresh
   .filter((w) => w.band === band && Math.abs(w.keb.length - len) <= 2)
   .sort(() => Math.random() - 0.5);
 const cloze = [];
-for (const w of [...usable].sort(() => Math.random() - 0.5)) {
+for (const w of [...usableFresh].sort(() => Math.random() - 0.5)) {
   if (cloze.length >= N_CLOZE) break;
   if (!/[一-鿿]/.test(w.keb)) continue; // chỉ khoét chữ Hán cho chắc
   const hit = pairs.find((p) => p.jp.includes(w.keb) && p.jp.length >= 10 && p.jp.length <= 80);
@@ -65,10 +82,14 @@ let easyStems = new Set();
 try {
   easyStems = new Set(JSON.parse(fs.readFileSync("data/seed-n2-jmdict.json", "utf8")).map((q) => q.stem));
 } catch { /* đợt đầu chưa có file dễ */ }
-const fresh = usable.filter((w) =>
+const fresh = usableFresh.filter((w) =>
   ![`「${w.keb}」の読み方は？ (${w.meaning})`, `「${w.reading}」と読む漢字はどれ？ (${w.meaning})`].some((s) => easyStems.has(s)));
 console.log(`tu moi (chua co cau de): ${fresh.length}/${usable.length}`);
-const hardR = fresh.slice(0, N_HARD).map((w, i) => {
+const targetStems = new Set();
+try {
+  for (const q of JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"))) targetStems.add(q.stem);
+} catch { /* chưa có bank */ }
+const hardR = fresh.filter((w) => !targetStems.has(`「${w.keb}」の読み方は？ (${w.meaning})`)).slice(0, N_HARD).map((w, i) => {
   const d = padRandom(nearestReadings(w.reading, readings, 3), readings, 3);
   const choices = [...d, w.reading].sort(() => Math.random() - 0.5);
   return {
@@ -80,7 +101,7 @@ const hardR = fresh.slice(0, N_HARD).map((w, i) => {
     tags: ["kanji-reading", "bank:jmdict", "gloss:en", "diff:hard"],
   };
 });
-const hardH = [...fresh].sort(() => Math.random() - 0.5).slice(0, N_HARD).map((w, i) => {
+const hardH = [...fresh].sort(() => Math.random() - 0.5).filter((w) => !targetStems.has(`「${w.reading}」と読む漢字はどれ？ (${w.meaning})`)).slice(0, N_HARD).map((w, i) => {
   const homo = homophones(w.reading, usable).filter((k) => k !== w.keb);
   const sameKanji = usable.map((x) => x.keb).filter((k) => k !== w.keb && k[0] === w.keb[0]);
   const d = padRandom([...homo, ...sameKanji], usable.map((x) => x.keb), 3);

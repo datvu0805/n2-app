@@ -25,6 +25,30 @@ for (const w of bank) {
 }
 console.log(`kha dung sau kuromoji: ${usable.length}/${bank.length}`);
 
+// Bỏ từ đã có trong bank chính (đọc từ phase1 — file staging bị ghi đè mỗi mẻ)
+const usedKeb = new Set();
+try {
+  for (const q of JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"))) {
+    const ex = q.explanation_vi || "";
+    let m = /「([^」]+)」の読み方は？/.exec(q.stem || "") || /「([^」]+)」と読む/.exec(q.stem || "");
+    if (m) { usedKeb.add(m[1]); continue; }
+    m = /「([^」]+)」/.exec(ex); // cloze: ...「keb」... ở giữa câu
+    if (m) { usedKeb.add(m[1]); continue; }
+    m = /^([^＝=（(]+?)\s*[＝=]\s*/.exec(ex); // keb = reading
+    if (m) usedKeb.add(m[1].trim());
+  }
+} catch { /* chưa có bank */ }
+const fresh = usable.filter((w) => !usedKeb.has(w.keb));
+console.log(`tu moi: ${fresh.length}/${usable.length}`);
+const targetStems = new Set();
+try {
+  for (const q of JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"))) targetStems.add(q.stem);
+} catch { /* chưa có bank */ }
+const pool = fresh.filter((w) =>
+  !targetStems.has(`「${w.keb}」の読み方は？ (${w.meaning})`) &&
+  !targetStems.has(`「${w.reading}」と読む漢字はどれ？ (${w.meaning})`));
+console.log(`pool sau loai stem trung bank: ${pool.length}`);
+
 const pickDistract = (arr, key, val, n = 3) => {
   const sameLen = arr.filter((x) => x[key] !== val && x[key].length === val.length);
   const rest = arr.filter((x) => x[key] !== val && !sameLen.includes(x));
@@ -32,7 +56,7 @@ const pickDistract = (arr, key, val, n = 3) => {
 };
 
 const out = [];
-const mkReading = usable.slice(0, N).map((w, i) => {
+const mkReading = pool.slice(0, N).map((w, i) => {
   const d = pickDistract(usable, "reading", w.reading);
   const choices = [...d, w.reading].sort(() => Math.random() - 0.5);
   return {
@@ -43,7 +67,7 @@ const mkReading = usable.slice(0, N).map((w, i) => {
     tags: ["kanji-reading", "bank:jmdict", "gloss:en"],
   };
 });
-const mkHyouki = [...usable].sort(() => Math.random() - 0.5).slice(0, N).map((w, i) => {
+const mkHyouki = [...pool].sort(() => Math.random() - 0.5).slice(0, N).map((w, i) => {
   const d = pickDistract(usable, "keb", w.keb);
   const choices = [...d, w.keb].sort(() => Math.random() - 0.5);
   return {
