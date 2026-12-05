@@ -2,7 +2,7 @@ export type QuestionSection = "vocab" | "grammar" | "reading" | "listening";
 export type QuestionType = "choice" | "order";
 export interface Question {
   id: string;
-  level: "N2";
+  level: "N1";
   section: QuestionSection;
   qtype: QuestionType;
   stem: string;
@@ -25,7 +25,7 @@ export interface Question {
 export function validateQuestion(q: unknown): Question {
   const o = q as Record<string, unknown>;
   if (!o || typeof o !== "object") throw new Error("not an object");
-  if (o.level !== "N2") throw new Error("level must be N2");
+  if (o.level !== "N1") throw new Error("level must be N1");
   if (o.section !== "vocab" && o.section !== "grammar" && o.section !== "reading" && o.section !== "listening") throw new Error("bad section");
   if (o.qtype !== "choice" && o.qtype !== "order") throw new Error("bad qtype");
   if (typeof o.stem !== "string" || !o.stem) throw new Error("bad stem");

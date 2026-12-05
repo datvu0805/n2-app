@@ -4,13 +4,13 @@ import fs from "node:fs";
 import { stemHash } from "../lib/dedup.ts";
 
 const SECTIONS = ["vocab", "grammar", "reading", "listening"];
-const NEED = { vocab: 30, grammar: 21, reading: 24, listening: 32 };
+const NEED = { vocab: 40, grammar: 40, reading: 26, listening: 30 };
 
 function problems(q, i) {
   const p = [];
   if (!q || typeof q !== "object") return ["not an object"];
   if (typeof q.id !== "string" || !q.id) p.push("thiếu id");
-  if (q.level !== "N2") p.push("level phải là N2");
+  if (q.level !== "N1") p.push("level phải là N1");
   if (!SECTIONS.includes(q.section)) p.push("section lạ: " + q.section);
   if (q.qtype !== "choice" && q.qtype !== "order") p.push("qtype lạ");
   if (typeof q.stem !== "string" || !q.stem.trim()) p.push("thiếu stem");
