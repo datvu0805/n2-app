@@ -4,7 +4,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「如何にも」の読み方は？ (indeed / really)",
+  "stem": "「如何にも」の読み方は？",
   "choices": [
    "いかにも",
    "あいかん",
@@ -24,7 +24,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「お握り」の読み方は？ (onigiri / rice ball (often triangular, sometimes with a filling and wrapped in nori))",
+  "stem": "「お握り」の読み方は？",
   "choices": [
    "おおもり",
    "おにぎり",
@@ -44,7 +44,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「お絞り」の読み方は？ (wet towel (supplied at table) / hot, moistened hand towel)",
+  "stem": "「お絞り」の読み方は？",
   "choices": [
    "おおもり",
    "おしぼり",
@@ -64,7 +64,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「お辞儀」の読み方は？ (bow / bowing)",
+  "stem": "「お辞儀」の読み方は？",
   "choices": [
    "おうぎ",
    "いちぎ",
@@ -84,7 +84,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「お手盛り」の読み方は？ (making arbitrary decisions which benefit oneself / self-approved plan)",
+  "stem": "「お手盛り」の読み方は？",
   "choices": [
    "あまもり",
    "おおもり",
@@ -104,7 +104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「お巡りさん」の読み方は？ (police officer)",
+  "stem": "「お巡りさん」の読み方は？",
   "choices": [
    "おばあさん",
    "おじょうさん",
@@ -124,7 +124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「お嬢さん」の読み方は？ ((another's) daughter / young lady)",
+  "stem": "「お嬢さん」の読み方は？",
   "choices": [
    "しょうさん",
    "おじょうさん",
@@ -144,7 +144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「お祖母さん」の読み方は？ (grandmother / old woman)",
+  "stem": "「お祖母さん」の読み方は？",
   "choices": [
    "おばあさん",
    "あえん",
@@ -164,7 +164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「お墨付き」の読み方は？ (certificate / certified document)",
+  "stem": "「お墨付き」の読み方は？",
   "choices": [
    "おんみつ",
    "うそつき",
@@ -184,7 +184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悉く」の読み方は？ (altogether / entirely)",
+  "stem": "「悉く」の読み方は？",
   "choices": [
    "あくとく",
    "ことごとく",
@@ -204,7 +204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ゴミ箱」の読み方は？ (trash can / garbage can)",
+  "stem": "「ゴミ箱」の読み方は？",
   "choices": [
    "すばこ",
    "ごばん",
@@ -224,7 +224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「颯と」の読み方は？ (quickly (esp. actions) / suddenly (esp. wind, rain, etc.))",
+  "stem": "「颯と」の読み方は？",
   "choices": [
    "いっく",
    "いっこ",
@@ -244,7 +244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「頻りに」の読み方は？ (frequently / repeatedly)",
+  "stem": "「頻りに」の読み方は？",
   "choices": [
    "きりつ",
    "きり",
@@ -264,7 +264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゃが芋」の読み方は？ (potato (Solanum tuberosum))",
+  "stem": "「じゃが芋」の読み方は？",
   "choices": [
    "じゃがいも",
    "いも",
@@ -284,7 +284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゃん拳」の読み方は？ (rock-paper-scissors (game) / janken)",
+  "stem": "「じゃん拳」の読み方は？",
   "choices": [
    "じゃけん",
    "じゃっかん",
@@ -304,7 +304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「焦らす」の読み方は？ (to tease / to irritate)",
+  "stem": "「焦らす」の読み方は？",
   "choices": [
    "こらす",
    "たらす",
@@ -324,7 +324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「擦れ擦れ」の読み方は？ (grazing / skimming)",
+  "stem": "「擦れ擦れ」の読み方は？",
   "choices": [
    "あらすじ",
    "すれすれ",
@@ -344,7 +344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「抑」の読み方は？ (in the first place / to begin with)",
+  "stem": "「抑」の読み方は？",
   "choices": [
    "そもそも",
    "いかにも",
@@ -364,7 +364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そよ風」の読み方は？ (gentle breeze / soft wind)",
+  "stem": "「そよ風」の読み方は？",
   "choices": [
    "そよかぜ",
    "そうかい",
@@ -384,7 +384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「忠実」の読み方は？ (faithful / devoted)",
+  "stem": "「忠実」の読み方は？",
   "choices": [
    "じゅうじつ",
    "ちゅうじつ",
@@ -404,7 +404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「軈て」の読み方は？ (before long / soon)",
+  "stem": "「軈て」の読み方は？",
   "choices": [
    "あがり",
    "あえて",
@@ -424,7 +424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「やり繰り」の読み方は？ (making do / getting by (somehow))",
+  "stem": "「やり繰り」の読み方は？",
   "choices": [
    "きりもり",
    "やりくり",
@@ -444,7 +444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「やり取り」の読み方は？ (giving and taking / exchange (of letters))",
+  "stem": "「やり取り」の読み方は？",
   "choices": [
    "やりくり",
    "うけとり",
@@ -464,7 +464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「やり方」の読み方は？ (way (of doing) / manner)",
+  "stem": "「やり方」の読み方は？",
   "choices": [
    "やりとり",
    "やりくり",
@@ -484,7 +484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遣る」の読み方は？ (to do / to undertake)",
+  "stem": "「遣る」の読み方は？",
   "choices": [
    "かる",
    "おる",
@@ -504,7 +504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「寄越す」の読み方は？ (to send / to forward)",
+  "stem": "「寄越す」の読み方は？",
   "choices": [
    "おこす",
    "いこい",
@@ -524,7 +524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「亜鉛」の読み方は？ (zinc (Zn))",
+  "stem": "「亜鉛」の読み方は？",
   "choices": [
    "あえて",
    "いえん",
@@ -544,7 +544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「亜熱帯」の読み方は？ (subtropics)",
+  "stem": "「亜熱帯」の読み方は？",
   "choices": [
    "あんたい",
    "あらっぽい",
@@ -564,7 +564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「亜流」の読み方は？ ((inferior) imitator / epigone)",
+  "stem": "「亜流」の読み方は？",
   "choices": [
    "あいとう",
    "いりゅう",
@@ -584,7 +584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「阿弥陀」の読み方は？ (Amitabha (Buddha) / Amida)",
+  "stem": "「阿弥陀」の読み方は？",
   "choices": [
    "あえて",
    "あえん",
@@ -604,7 +604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「哀れ」の読み方は？ (pity / sorrow)",
+  "stem": "「哀れ」の読み方は？",
   "choices": [
    "あいご",
    "あわれ",
@@ -624,7 +624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「哀れむ」の読み方は？ (to pity / to feel sympathy for)",
+  "stem": "「哀れむ」の読み方は？",
   "choices": [
    "あわてる",
    "あわせる",
@@ -644,7 +644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「哀感」の読み方は？ (pathos / melancholy)",
+  "stem": "「哀感」の読み方は？",
   "choices": [
    "あいかん",
    "がいかん",
@@ -664,7 +664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「哀歓」の読み方は？ (joys and sorrows / happiness and sadness)",
+  "stem": "「哀歓」の読み方は？",
   "choices": [
    "あいかん",
    "えいかん",
@@ -684,7 +684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「哀愁」の読み方は？ (pathos / sorrow)",
+  "stem": "「哀愁」の読み方は？",
   "choices": [
    "かいしゅう",
    "あくしゅう",
@@ -704,7 +704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「哀切」の読み方は？ (pathetic / plaintive)",
+  "stem": "「哀切」の読み方は？",
   "choices": [
    "あいせつ",
    "あいうち",
@@ -724,7 +724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「哀悼」の読み方は？ (condolence / regret)",
+  "stem": "「哀悼」の読み方は？",
   "choices": [
    "かいとう",
    "あいとう",
@@ -744,7 +744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「愛護」の読み方は？ (protection / tender care)",
+  "stem": "「愛護」の読み方は？",
   "choices": [
    "けいご",
    "かいご",
@@ -764,7 +764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「愛唱」の読み方は？ (loving to sing (a song) / singing with great fondness)",
+  "stem": "「愛唱」の読み方は？",
   "choices": [
    "かいしょう",
    "あんしょう",
@@ -784,7 +784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「愛称」の読み方は？ (pet name / nickname)",
+  "stem": "「愛称」の読み方は？",
   "choices": [
    "あいしゅう",
    "あいしょう",
@@ -804,7 +804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「茜」の読み方は？ (madder (esp. Japanese madder, Rubia argyi) / madder (red color))",
+  "stem": "「茜」の読み方は？",
   "choices": [
    "あかね",
    "あかし",
@@ -824,7 +824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悪影響」の読み方は？ (bad influence / negative influence)",
+  "stem": "「悪影響」の読み方は？",
   "choices": [
    "あいしょう",
    "えいきょう",
@@ -844,7 +844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悪戯」の読み方は？ (mischief / prank)",
+  "stem": "「悪戯」の読み方は？",
   "choices": [
    "いたずら",
    "いえがら",
@@ -864,7 +864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悪臭」の読み方は？ (bad smell / foul smell)",
+  "stem": "「悪臭」の読み方は？",
   "choices": [
    "あいしょう",
    "あっしゅく",
@@ -884,7 +884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悪循環」の読み方は？ (vicious circle / vicious cycle)",
+  "stem": "「悪循環」の読み方は？",
   "choices": [
    "あくじゅんかん",
    "しゅんかん",
@@ -904,7 +904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悪戦苦闘」の読み方は？ (hard fighting / hard struggle)",
+  "stem": "「悪戦苦闘」の読み方は？",
   "choices": [
    "かくだんとう",
    "あくせんくとう",
@@ -924,7 +924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悪態」の読み方は？ (abusive language)",
+  "stem": "「悪態」の読み方は？",
   "choices": [
    "あんたい",
    "あくへい",
@@ -944,7 +944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悪徳」の読み方は？ (vice / immorality)",
+  "stem": "「悪徳」の読み方は？",
   "choices": [
    "あくとく",
    "かくとく",
@@ -964,7 +964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悪弊」の読み方は？ (corrupt practice / evil practice)",
+  "stem": "「悪弊」の読み方は？",
   "choices": [
    "あくしゅ",
    "あくたい",
@@ -984,7 +984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悪魔」の読み方は？ (devil / demon)",
+  "stem": "「悪魔」の読み方は？",
   "choices": [
    "あくま",
    "あえて",
@@ -1004,7 +1004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「悪ふざけ」の読み方は？ (prank / practical joke)",
+  "stem": "「悪ふざけ」の読み方は？",
   "choices": [
    "わざと",
    "わるふざけ",
@@ -1024,7 +1024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「握り」の読み方は？ (grasping / gripping)",
+  "stem": "「握り」の読み方は？",
   "choices": [
    "くぎり",
    "にぎる",
@@ -1044,7 +1044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「握り締める」の読み方は？ (to grasp tightly)",
+  "stem": "「握り締める」の読み方は？",
   "choices": [
    "とりしまる",
    "しめる",
@@ -1064,7 +1064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「握る」の読み方は？ (to clasp / to grasp)",
+  "stem": "「握る」の読み方は？",
   "choices": [
    "にえる",
    "にぎり",
@@ -1084,7 +1084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「握手」の読み方は？ (handshake / reconciliation)",
+  "stem": "「握手」の読み方は？",
   "choices": [
    "あかしお",
    "さくしゅ",
@@ -1104,7 +1104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「握力」の読み方は？ (grip (of hand) / grip strength)",
+  "stem": "「握力」の読み方は？",
   "choices": [
    "きんりょく",
    "かくりょう",
@@ -1124,7 +1124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「旭日」の読み方は？ (rising sun)",
+  "stem": "「旭日」の読み方は？",
   "choices": [
    "きょうじゅ",
    "きょうかつ",
@@ -1144,7 +1144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「梓」の読み方は？ (Japanese cherry birch (Betula grossa) / yellow catalpa (Catalpa ovata))",
+  "stem": "「梓」の読み方は？",
   "choices": [
    "あずき",
    "あえて",
@@ -1164,7 +1164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「圧縮」の読み方は？ (compression / condensing)",
+  "stem": "「圧縮」の読み方は？",
   "choices": [
    "あくしゅう",
    "あっしゅく",
@@ -1184,7 +1184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「圧迫」の読み方は？ (pressure / oppression)",
+  "stem": "「圧迫」の読み方は？",
   "choices": [
    "せっぱく",
    "あっぱく",
@@ -1204,7 +1204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「斡旋」の読み方は？ (good offices / kind offices)",
+  "stem": "「斡旋」の読み方は？",
   "choices": [
    "ぜっせん",
    "あっせん",
@@ -1224,7 +1224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「扱い」の読み方は？ (treatment / service)",
+  "stem": "「扱い」の読み方は？",
   "choices": [
    "あいかん",
    "あつかう",
@@ -1244,7 +1244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「扱う」の読み方は？ (to deal with (a person) / to treat)",
+  "stem": "「扱う」の読み方は？",
   "choices": [
    "あいとう",
    "あいかん",
@@ -1264,7 +1264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「絢爛」の読み方は？ (gorgeous / brilliant)",
+  "stem": "「絢爛」の読み方は？",
   "choices": [
    "けいらん",
    "けんらん",
@@ -1284,7 +1284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「安い」の読み方は？ (cheap / inexpensive)",
+  "stem": "「安い」の読み方は？",
   "choices": [
    "やすい",
    "じすい",
@@ -1304,7 +1304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「安穏」の読み方は？ (peace / quiet)",
+  "stem": "「安穏」の読み方は？",
   "choices": [
    "あんのん",
    "あいかん",
@@ -1324,7 +1324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「安泰」の読み方は？ (security / stability)",
+  "stem": "「安泰」の読み方は？",
   "choices": [
    "えんたい",
    "あくたい",
@@ -1344,7 +1344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あん摩」の読み方は？ (massage (esp. anma, a traditional form of Japanese massage) / masseur)",
+  "stem": "「あん摩」の読み方は？",
   "choices": [
    "あんま",
    "あいご",
@@ -1364,7 +1364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「暗礁」の読み方は？ (reef / sunken rock)",
+  "stem": "「暗礁」の読み方は？",
   "choices": [
    "あんしょう",
    "えんしょう",
@@ -1384,7 +1384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「暗闘」の読み方は？ (secret feud / wordless pantomime performed in the dark)",
+  "stem": "「暗闘」の読み方は？",
   "choices": [
    "おんとう",
    "あいとう",
@@ -1404,7 +1404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「暗黙」の読み方は？ (tacit / unspoken)",
+  "stem": "「暗黙」の読み方は？",
   "choices": [
    "あんやく",
    "がんもく",
@@ -1424,7 +1424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「暗躍」の読み方は？ (secret manoeuvres (maneuvers) / operating behind the scenes)",
+  "stem": "「暗躍」の読み方は？",
   "choices": [
    "かんやく",
    "あんもく",
@@ -1444,7 +1444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「杏林」の読み方は？ (apricot grove / doctor)",
+  "stem": "「杏林」の読み方は？",
   "choices": [
    "きょうえん",
    "きょうきん",
@@ -1464,7 +1464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「伊達」の読み方は？ (elegance / dandyism)",
+  "stem": "「伊達」の読み方は？",
   "choices": [
    "だし",
    "たて",
@@ -1484,7 +1484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「伊呂波」の読み方は？ (traditional ordering of the Japanese syllabary / fundamentals)",
+  "stem": "「伊呂波」の読み方は？",
   "choices": [
    "いろは",
    "いあつ",
@@ -1504,7 +1504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「依拠」の読み方は？ (dependence)",
+  "stem": "「依拠」の読み方は？",
   "choices": [
    "いきょ",
    "いき",
@@ -1524,7 +1524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「偉い」の読み方は？ (great / excellent)",
+  "stem": "「偉い」の読み方は？",
   "choices": [
    "えらい",
    "あらい",
@@ -1544,7 +1544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「囲碁」の読み方は？ (go (board game))",
+  "stem": "「囲碁」の読み方は？",
   "choices": [
    "いご",
    "いぎ",
@@ -1564,7 +1564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「委託」の読み方は？ (entrusting (something to a person) / consignment (of goods))",
+  "stem": "「委託」の読み方は？",
   "choices": [
    "いかく",
    "いぞく",
@@ -1584,7 +1584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「威圧」の読み方は？ (coercion / overpowering)",
+  "stem": "「威圧」の読み方は？",
   "choices": [
    "いくつ",
    "いあつ",
@@ -1604,7 +1604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「威嚇」の読み方は？ (threat / intimidation)",
+  "stem": "「威嚇」の読み方は？",
   "choices": [
    "いかく",
    "いぞく",
@@ -1624,7 +1624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「威厳」の読み方は？ (dignity / majesty)",
+  "stem": "「威厳」の読み方は？",
   "choices": [
    "いかん",
    "いあん",
@@ -1644,7 +1644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「威光」の読み方は？ (quyền lực/quyền lực)",
+  "stem": "「威光」の読み方は？",
   "choices": [
    "いこう",
    "いこん",
@@ -1664,7 +1664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「威信」の読み方は？ (prestige / dignity)",
+  "stem": "「威信」の読み方は？",
   "choices": [
    "いあん",
    "いしん",
@@ -1684,7 +1684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「威勢」の読み方は？ (power / might)",
+  "stem": "「威勢」の読み方は？",
   "choices": [
    "いせい",
    "いさい",
@@ -1704,7 +1704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「威張る」の読み方は？ (to put on airs / to throw one's weight about)",
+  "stem": "「威張る」の読み方は？",
   "choices": [
    "いたる",
    "いばる",
@@ -1724,7 +1724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「威風」の読み方は？ (majesty / dignity)",
+  "stem": "「威風」の読み方は？",
   "choices": [
    "いろう",
    "いわう",
@@ -1744,7 +1744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「意義」の読み方は？ (meaning / significance)",
+  "stem": "「意義」の読み方は？",
   "choices": [
    "いき",
    "いご",
@@ -1764,7 +1764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「意匠」の読み方は？ (design / idea)",
+  "stem": "「意匠」の読み方は？",
   "choices": [
    "いきょう",
    "いしゅう",
@@ -1784,7 +1784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「慰める」の読み方は？ (to comfort / to console)",
+  "stem": "「慰める」の読み方は？",
   "choices": [
    "なぐる",
    "なぐさめる",
@@ -1804,7 +1804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「慰安」の読み方は？ (solace / relaxation)",
+  "stem": "「慰安」の読み方は？",
   "choices": [
    "いえん",
    "いかん",
@@ -1824,7 +1824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「慰問」の読み方は？ (visit to console someone / giving comfort (to the sick, injured, etc.))",
+  "stem": "「慰問」の読み方は？",
   "choices": [
    "いあん",
    "いもん",
@@ -1844,7 +1844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「慰留」の読み方は？ (dissuasion (from resigning, leaving, etc.) / persuading (to stay))",
+  "stem": "「慰留」の読み方は？",
   "choices": [
    "いしゅう",
    "ありゅう",
@@ -1864,7 +1864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「慰労」の読み方は？ (recognition of services)",
+  "stem": "「慰労」の読み方は？",
   "choices": [
    "いふう",
    "いろう",
@@ -1884,7 +1884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「為」の読み方は？ (good / advantage)",
+  "stem": "「為」の読み方は？",
   "choices": [
    "たか",
    "せめ",
@@ -1904,7 +1904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「為さる」の読み方は？ (to do)",
+  "stem": "「為さる」の読み方は？",
   "choices": [
    "あがる",
    "なさる",
@@ -1924,7 +1924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「為政者」の読み方は？ (statesman / administrator)",
+  "stem": "「為政者」の読み方は？",
   "choices": [
    "けいしゃ",
    "いせいしゃ",
@@ -1944,7 +1944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「為替」の読み方は？ (money order / draft)",
+  "stem": "「為替」の読み方は？",
   "choices": [
    "あさせ",
    "かわき",
@@ -1964,7 +1964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「異郷」の読み方は？ (foreign country / foreign land)",
+  "stem": "「異郷」の読み方は？",
   "choices": [
    "いちょう",
    "いしょう",
@@ -1984,7 +1984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「異口同音」の読み方は？ ((saying) with one voice / unanimously)",
+  "stem": "「異口同音」の読み方は？",
   "choices": [
    "いくどうおん",
    "いくぶん",
@@ -2004,7 +2004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「異彩」の読み方は？ (conspicuousness (usu. color) / prominence)",
+  "stem": "「異彩」の読み方は？",
   "choices": [
    "いこい",
    "いえい",
@@ -2024,7 +2024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「異臭」の読み方は？ (offensive smell / bad smell)",
+  "stem": "「異臭」の読み方は？",
   "choices": [
    "いしょう",
    "いりゅう",
@@ -2044,7 +2044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「異端」の読み方は？ (heresy / nonconformism)",
+  "stem": "「異端」の読み方は？",
   "choices": [
    "いあん",
    "いえん",
@@ -2064,7 +2064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「移す」の読み方は？ (to transfer (to a different place, group, etc.) / to change)",
+  "stem": "「移す」の読み方は？",
   "choices": [
    "あつい",
    "うつす",
@@ -2084,7 +2084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「移る」の読み方は？ (to move (to another place or state) / to change (e.g. of state, affiliation, scenery, etc.))",
+  "stem": "「移る」の読み方は？",
   "choices": [
    "うつす",
    "うえる",
@@ -2104,7 +2104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「移植」の読み方は？ (transplanting (a plant) / transplant)",
+  "stem": "「移植」の読み方は？",
   "choices": [
    "いしょ",
    "いしょく",
@@ -2124,7 +2124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「移籍」の読み方は？ (transfer (of one's name into another family register) / transfer (to another team, company, etc.))",
+  "stem": "「移籍」の読み方は？",
   "choices": [
    "いっき",
    "いせき",
@@ -2144,7 +2144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「維持」の読み方は？ (maintenance / preservation)",
+  "stem": "「維持」の読み方は？",
   "choices": [
    "いき",
    "いく",
@@ -2164,7 +2164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「維新」の読み方は？ (reformation / revolution)",
+  "stem": "「維新」の読み方は？",
   "choices": [
    "いえん",
    "いかん",
@@ -2184,7 +2184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「緯度」の読み方は？ (latitude)",
+  "stem": "「緯度」の読み方は？",
   "choices": [
    "いど",
    "いき",
@@ -2204,7 +2204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「胃炎」の読み方は？ (gastritis / gastric catarrh)",
+  "stem": "「胃炎」の読み方は？",
   "choices": [
    "いえん",
    "いあん",
@@ -2224,7 +2224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「胃腸」の読み方は？ (stomach and intestines / gastrointestinal tract)",
+  "stem": "「胃腸」の読み方は？",
   "choices": [
    "いちょう",
    "いきょう",
@@ -2244,7 +2244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「違憲」の読み方は？ (unconstitutionality)",
+  "stem": "「違憲」の読み方は？",
   "choices": [
    "いえん",
    "いけん",
@@ -2264,7 +2264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺影」の読み方は？ (portrait of a deceased person)",
+  "stem": "「遺影」の読み方は？",
   "choices": [
    "いこい",
    "いえん",
@@ -2284,7 +2284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺憾」の読み方は？ (regrettable / unsatisfactory)",
+  "stem": "「遺憾」の読み方は？",
   "choices": [
    "いえん",
    "いかん",
@@ -2304,7 +2304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺訓」の読み方は？ (teachings left by a deceased person / last instructions)",
+  "stem": "「遺訓」の読み方は？",
   "choices": [
    "いあん",
    "いくん",
@@ -2324,7 +2324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺言」の読み方は？ (will / testament)",
+  "stem": "「遺言」の読み方は？",
   "choices": [
    "ゆいごん",
    "いあん",
@@ -2344,7 +2344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺構」の読み方は？ ((archaeological) remains / remnants (of ancient structures))",
+  "stem": "「遺構」の読み方は？",
   "choices": [
    "いこん",
    "いこつ",
@@ -2364,7 +2364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺稿」の読み方は？ (posthumous manuscripts)",
+  "stem": "「遺稿」の読み方は？",
   "choices": [
    "いこう",
    "いこい",
@@ -2384,7 +2384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺骨」の読み方は？ (cremated remains (esp. the bones) / ashes)",
+  "stem": "「遺骨」の読み方は？",
   "choices": [
    "いこつ",
    "いあつ",
@@ -2404,7 +2404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺恨」の読み方は？ (grudge / ill will)",
+  "stem": "「遺恨」の読み方は？",
   "choices": [
    "いあん",
    "いえん",
@@ -2424,7 +2424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺作」の読み方は？ (posthumous works)",
+  "stem": "「遺作」の読み方は？",
   "choices": [
    "いかく",
    "いさく",
@@ -2444,7 +2444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺産」の読み方は？ (inheritance / bequest)",
+  "stem": "「遺産」の読み方は？",
   "choices": [
    "いえん",
    "いあん",
@@ -2464,7 +2464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺志」の読み方は？ (wishes of a deceased person / dying wish)",
+  "stem": "「遺志」の読み方は？",
   "choices": [
    "いき",
    "いぎ",
@@ -2484,7 +2484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺児」の読み方は？ (orphan / child left by the deceased)",
+  "stem": "「遺児」の読み方は？",
   "choices": [
    "いき",
    "いく",
@@ -2504,7 +2504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺失」の読み方は？ (loss)",
+  "stem": "「遺失」の読み方は？",
   "choices": [
    "いあつ",
    "いしつ",
@@ -2524,7 +2524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺書」の読み方は？ (note left by a dead person / suicide note)",
+  "stem": "「遺書」の読み方は？",
   "choices": [
    "いきょ",
    "いしつ",
@@ -2544,7 +2544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺跡」の読み方は？ ((archeological) remains / ruins)",
+  "stem": "「遺跡」の読み方は？",
   "choices": [
    "いせき",
    "いせい",
@@ -2564,7 +2564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺族」の読み方は？ (bereaved family / surviving family)",
+  "stem": "「遺族」の読み方は？",
   "choices": [
    "いさく",
    "いたく",
@@ -2584,7 +2584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺体」の読み方は？ ((dead) body / corpse)",
+  "stem": "「遺体」の読み方は？",
   "choices": [
    "いえい",
    "いこい",
@@ -2604,7 +2604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺伝」の読み方は？ (heredity / (genetic) inheritance)",
+  "stem": "「遺伝」の読み方は？",
   "choices": [
    "いかん",
    "いあん",
@@ -2624,7 +2624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺伝子」の読み方は？ (gene)",
+  "stem": "「遺伝子」の読み方は？",
   "choices": [
    "いでん",
    "いあん",
@@ -2644,7 +2644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺品」の読み方は？ (things left (to one) by the deceased / inherited item)",
+  "stem": "「遺品」の読み方は？",
   "choices": [
    "いあん",
    "いえん",
@@ -2664,7 +2664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺物」の読み方は？ (artifact / relic (of a past civilization))",
+  "stem": "「遺物」の読み方は？",
   "choices": [
    "いぶつ",
    "いくつ",
@@ -2684,7 +2684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遺留」の読み方は？ (leaving behind (after death) / bequest)",
+  "stem": "「遺留」の読み方は？",
   "choices": [
    "いしゅう",
    "がりゅう",
@@ -2704,7 +2704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「井戸」の読み方は？ (water well)",
+  "stem": "「井戸」の読み方は？",
   "choices": [
    "いき",
    "いぎ",
@@ -2724,7 +2724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「井戸水」の読み方は？ (well water)",
+  "stem": "「井戸水」の読み方は？",
   "choices": [
    "いど",
    "あまず",
@@ -2744,7 +2744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「井筒」の読み方は？ (well curb / well kerb)",
+  "stem": "「井筒」の読み方は？",
   "choices": [
    "いづつ",
    "いくつ",
@@ -2764,7 +2764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「育苗」の読み方は？ (raising seedlings)",
+  "stem": "「育苗」の読み方は？",
   "choices": [
    "いきょう",
    "いっきょう",
@@ -2784,7 +2784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「磯辺」の読み方は？ (seashore / beach)",
+  "stem": "「磯辺」の読み方は？",
   "choices": [
    "いあん",
    "いそべ",
@@ -2804,7 +2804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一」の読み方は？ (one / 1)",
+  "stem": "「一」の読み方は？",
   "choices": [
    "いち",
    "いき",
@@ -2824,7 +2824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一応」の読み方は？ (more or less / though not quite satisfactorily)",
+  "stem": "「一応」の読み方は？",
   "choices": [
    "いきょう",
    "いしゅう",
@@ -2844,7 +2844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一概に」の読み方は？ (unconditionally / as a rule)",
+  "stem": "「一概に」の読み方は？",
   "choices": [
    "いちるい",
    "いきがい",
@@ -2864,7 +2864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一喝」の読み方は？ (sharp, loud rebuke / bark)",
+  "stem": "「一喝」の読み方は？",
   "choices": [
    "いってつ",
    "いあつ",
@@ -2884,7 +2884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一括」の読み方は？ (lumping together / summing up)",
+  "stem": "「一括」の読み方は？",
   "choices": [
    "いっかん",
    "いってつ",
@@ -2904,7 +2904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一貫」の読み方は？ (consistency / coherence)",
+  "stem": "「一貫」の読み方は？",
   "choices": [
    "いっかつ",
    "いっすん",
@@ -2924,7 +2924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一喜一憂」の読み方は？ (alternating between happiness and anxiety / swinging between joy and sorrow)",
+  "stem": "「一喜一憂」の読み方は？",
   "choices": [
    "いきょう",
    "いっちょう",
@@ -2944,7 +2944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一義」の読み方は？ (one meaning / primary importance)",
+  "stem": "「一義」の読み方は？",
   "choices": [
    "いえい",
    "いちぎ",
@@ -2964,7 +2964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一挙」の読み方は？ (one effort / one action)",
+  "stem": "「一挙」の読み方は？",
   "choices": [
    "いっきょ",
    "いっき",
@@ -2984,7 +2984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一挙手一投足」の読み方は？ (one's every action / every single move)",
+  "stem": "「一挙手一投足」の読み方は？",
   "choices": [
    "いっきいちゆう",
    "いっきょしゅいっとうそく",
@@ -3004,7 +3004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一興」の読み方は？ (amusement / fun)",
+  "stem": "「一興」の読み方は？",
   "choices": [
    "いっちょう",
    "いっきょう",
@@ -3024,7 +3024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一筋縄」の読み方は？ ((piece of) rope / ordinary method)",
+  "stem": "「一筋縄」の読み方は？",
   "choices": [
    "いえすじ",
    "あらすじ",
@@ -3044,7 +3044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一句」の読み方は？ (phrase (verse, line) / one haiku-poem)",
+  "stem": "「一句」の読み方は？",
   "choices": [
    "いっく",
    "いかく",
@@ -3064,7 +3064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一撃」の読み方は？ (one blow / one hit)",
+  "stem": "「一撃」の読み方は？",
   "choices": [
    "いしがき",
    "いちげき",
@@ -3084,7 +3084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一顧」の読み方は？ (slightest notice / slightest consideration)",
+  "stem": "「一顧」の読み方は？",
   "choices": [
    "いっく",
    "いっき",
@@ -3104,7 +3104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一刻」の読み方は？ (a moment / a minute)",
+  "stem": "「一刻」の読み方は？",
   "choices": [
    "そっこく",
    "いっこく",
@@ -3124,7 +3124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一策」の読み方は？ (ý tưởng/kế hoạch)",
+  "stem": "「一策」の読み方は？",
   "choices": [
    "いなさく",
    "いっさく",
@@ -3144,7 +3144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一瞬」の読み方は？ (instant / moment)",
+  "stem": "「一瞬」の読み方は？",
   "choices": [
    "いしゅう",
    "いちじゅん",
@@ -3164,7 +3164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一巡」の読み方は？ (one round / one tour)",
+  "stem": "「一巡」の読み方は？",
   "choices": [
    "いっしゅん",
    "いちじゅん",
@@ -3184,7 +3184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一触即発」の読み方は？ (critical (touch and go) situation / explosive situation)",
+  "stem": "「一触即発」の読み方は？",
   "choices": [
    "いっしょくそくはつ",
    "いしょく",
@@ -3204,7 +3204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一人称」の読み方は？ (first person / self-reference term)",
+  "stem": "「一人称」の読み方は？",
   "choices": [
    "いちにんしょう",
    "あんしょう",
@@ -3224,7 +3224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一寸」の読み方は？ (one sun (approx. 3 cm) / little bit (of time, distance, etc.))",
+  "stem": "「一寸」の読み方は？",
   "choices": [
    "いったん",
    "いっすん",
@@ -3244,7 +3244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一生懸命」の読み方は？ (very hard / with utmost effort)",
+  "stem": "「一生懸命」の読み方は？",
   "choices": [
    "しょうけい",
    "がっしょうれんこう",
@@ -3264,7 +3264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一斉」の読み方は？ (simultaneous / all at once)",
+  "stem": "「一斉」の読み方は？",
   "choices": [
    "あっせん",
    "いっすい",
@@ -3284,7 +3284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一足飛び」の読み方は？ (one leap (i.e. skipping intermediate stages) / one jump)",
+  "stem": "「一足飛び」の読み方は？",
   "choices": [
    "いっく",
    "いっさく",
@@ -3304,7 +3304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一旦」の読み方は？ (once / for a short time)",
+  "stem": "「一旦」の読み方は？",
   "choices": [
    "いったん",
    "いっすん",
@@ -3324,7 +3324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一端」の読み方は？ (one end / an end)",
+  "stem": "「一端」の読み方は？",
   "choices": [
    "いったん",
    "いっすん",
@@ -3344,7 +3344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一致」の読み方は？ (agreement / accord)",
+  "stem": "「一致」の読み方は？",
   "choices": [
    "いっこ",
    "いっき",
@@ -3364,7 +3364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一丁」の読み方は？ (one leaf (of a book bound in Japanese style) / one block of tofu)",
+  "stem": "「一丁」の読み方は？",
   "choices": [
    "いっきょう",
    "けっちょう",
@@ -3384,7 +3384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「丁」の読み方は？ (counter for long and narrow things (e.g. guns, spades, hoes, oars, ink sticks, candles, abacuses, kitchen knives, scissors, shamisen, violins) / counter for palanquins, rickshaws, and similar vehicles)",
+  "stem": "「丁」の読み方は？",
   "choices": [
    "ちょう",
    "きょう",
@@ -3404,7 +3404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一徹」の読み方は？ (obstinate / stubborn)",
+  "stem": "「一徹」の読み方は？",
   "choices": [
    "いってつ",
    "いっかつ",
@@ -3424,7 +3424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一刀」の読み方は？ (sword / blade)",
+  "stem": "「一刀」の読み方は？",
   "choices": [
    "けっとう",
    "かっとう",
@@ -3444,7 +3444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一刀両断」の読み方は？ (cutting in two with a single stroke / taking decisive action)",
+  "stem": "「一刀両断」の読み方は？",
   "choices": [
    "いっきょう",
    "だいとうりょう",
@@ -3464,7 +3464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一派」の読み方は？ (one school / one sect)",
+  "stem": "「一派」の読み方は？",
   "choices": [
    "いっぱ",
    "いっき",
@@ -3484,7 +3484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一遍」の読み方は？ (once / one time)",
+  "stem": "「一遍」の読み方は？",
   "choices": [
    "いっすん",
    "いったん",
@@ -3504,7 +3504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一本釣り」の読み方は？ (fishing with a pole)",
+  "stem": "「一本釣り」の読み方は？",
   "choices": [
    "いったん",
    "いっぽんづり",
@@ -3524,7 +3524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一幕」の読み方は？ (one act (of a play) / scene)",
+  "stem": "「一幕」の読み方は？",
   "choices": [
    "うずまく",
    "かいまく",
@@ -3544,7 +3544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一抹」の読み方は？ (a touch (of sadness, unease, etc.) / a tinge (of))",
+  "stem": "「一抹」の読み方は？",
   "choices": [
    "いくつ",
    "いちまつ",
@@ -3564,7 +3564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一脈」の読み方は？ ((a) vein / (a) thread (of connection))",
+  "stem": "「一脈」の読み方は？",
   "choices": [
    "いちみゃく",
    "きんみゃく",
@@ -3584,7 +3584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一睡」の読み方は？ (wink of sleep / snooze)",
+  "stem": "「一睡」の読み方は？",
   "choices": [
    "いっせい",
    "いっすい",
@@ -3604,7 +3604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一矢」の読み方は？ (one arrow / retort)",
+  "stem": "「一矢」の読み方は？",
   "choices": [
    "いっく",
    "いっこ",
@@ -3624,7 +3624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一躍」の読み方は？ (suddenly (rising to fame, etc.) / instantly)",
+  "stem": "「一躍」の読み方は？",
   "choices": [
    "いちよく",
    "いちやく",
@@ -3644,7 +3644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一翼」の読み方は？ (one wing / (a) role)",
+  "stem": "「一翼」の読み方は？",
   "choices": [
    "いちよく",
    "いちやく",
@@ -3664,7 +3664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一覧」の読み方は？ (look / glance)",
+  "stem": "「一覧」の読み方は？",
   "choices": [
    "いくぶん",
    "いあん",
@@ -3684,7 +3684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一里塚」の読み方は？ (milestone (1 ri apart))",
+  "stem": "「一里塚」の読み方は？",
   "choices": [
    "いちがいに",
    "いちおう",
@@ -3704,7 +3704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「一塁」の読み方は？ (first base / first baseman)",
+  "stem": "「一塁」の読み方は？",
   "choices": [
    "いきがい",
    "いえい",
@@ -3724,7 +3724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「逸らす」の読み方は？ (to turn away (one's eyes, face, etc.) / to avert)",
+  "stem": "「逸らす」の読み方は？",
   "choices": [
    "そらす",
    "じらす",
@@ -3744,7 +3744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「逸機」の読み方は？ (missing a chance)",
+  "stem": "「逸機」の読み方は？",
   "choices": [
    "いっき",
    "いせき",
@@ -3764,7 +3764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「逸材」の読み方は？ (outstanding talent / person of exceptional talent)",
+  "stem": "「逸材」の読み方は？",
   "choices": [
    "いきがい",
    "いつざい",
@@ -3784,7 +3784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いち早く」の読み方は？ (promptly / quickly)",
+  "stem": "「いち早く」の読み方は？",
   "choices": [
    "いちはやく",
    "いちやく",
@@ -3804,7 +3804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「逸脱」の読み方は？ (deviation / departure)",
+  "stem": "「逸脱」の読み方は？",
   "choices": [
    "いつだつ",
    "いつつ",
@@ -3824,7 +3824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「逸品」の読み方は？ (excellent article / fine item)",
+  "stem": "「逸品」の読み方は？",
   "choices": [
    "いっぴん",
    "いっすん",
@@ -3844,7 +3844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「逸話」の読み方は？ (anecdote / story)",
+  "stem": "「逸話」の読み方は？",
   "choices": [
    "いつわ",
    "いつつ",
@@ -3864,7 +3864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「稲」の読み方は？ (rice plant (Oryza sativa))",
+  "stem": "「稲」の読み方は？",
   "choices": [
    "いぎ",
    "いき",
@@ -3884,7 +3884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「稲刈り」の読み方は？ (rice reaping / rice harvesting)",
+  "stem": "「稲刈り」の読み方は？",
   "choices": [
    "いねかり",
    "いねむり",
@@ -3904,7 +3904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「稲作」の読み方は？ (rice cultivation / rice crop)",
+  "stem": "「稲作」の読み方は？",
   "choices": [
    "いさく",
    "いなさく",
@@ -3924,7 +3924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「稲穂」の読み方は？ (ear (head) of rice)",
+  "stem": "「稲穂」の読み方は？",
   "choices": [
    "いあつ",
    "あなた",
@@ -3944,7 +3944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「芋」の読み方は？ (tuber / taro)",
+  "stem": "「芋」の読み方は？",
   "choices": [
    "いき",
    "いも",
@@ -3964,7 +3964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「印」の読み方は？ (mark / sign)",
+  "stem": "「印」の読み方は？",
   "choices": [
    "うるし",
    "しゅし",
@@ -3984,7 +3984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「印鑑」の読み方は？ (tem/con dấu)",
+  "stem": "「印鑑」の読み方は？",
   "choices": [
    "ぐんかん",
    "いっかん",
@@ -4004,7 +4004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「印象派」の読み方は？ (Impressionists)",
+  "stem": "「印象派」の読み方は？",
   "choices": [
    "あんしょう",
    "いしょう",
@@ -4024,7 +4024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「依る」の読み方は？ (to be due to / to be caused by)",
+  "stem": "「依る」の読み方は？",
   "choices": [
    "おる",
    "かる",
@@ -4044,7 +4044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「因縁」の読み方は？ (số phận/số phận)",
+  "stem": "「因縁」の読み方は？",
   "choices": [
    "あんのん",
    "いあん",
@@ -4064,7 +4064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「引き継ぐ」の読み方は？ (to take over (someone's duties, business, etc.) / to inherit)",
+  "stem": "「引き継ぐ」の読み方は？",
   "choices": [
    "ひきつぐ",
    "げきつい",
@@ -4084,7 +4084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「引き締まる」の読み方は？ (to become tense / to be tightened)",
+  "stem": "「引き締まる」の読み方は？",
   "choices": [
    "あとしまつ",
    "とりしまる",
@@ -4104,7 +4104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「引き離す」の読み方は？ (to pull apart / to separate)",
+  "stem": "「引き離す」の読み方は？",
   "choices": [
    "おきなわ",
    "かきうつす",
@@ -4124,7 +4124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「引き裂く」の読み方は？ (to tear up / to tear off)",
+  "stem": "「引き裂く」の読み方は？",
   "choices": [
    "いっさく",
    "いなさく",
@@ -4144,7 +4144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ひっくり返る」の読み方は？ (to be overturned / to be reversed)",
+  "stem": "「ひっくり返る」の読み方は？",
   "choices": [
    "くりかえす",
    "ひっくりかえる",
@@ -4164,7 +4164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「引っかかる」の読み方は？ (to be caught in / to be stuck in)",
+  "stem": "「引っかかる」の読み方は？",
   "choices": [
    "ひっかける",
    "さしかかる",
@@ -4184,7 +4184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「引っ掛ける」の読み方は？ (to hang (something) on (something) / to throw on (clothes))",
+  "stem": "「引っ掛ける」の読み方は？",
   "choices": [
    "ひっかかる",
    "おしかける",
@@ -4204,7 +4204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「陰気」の読み方は？ (gloomy / dismal)",
+  "stem": "「陰気」の読み方は？",
   "choices": [
    "いせき",
    "いっき",
@@ -4224,7 +4224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「陰口」の読み方は？ (malicious gossip / backbiting)",
+  "stem": "「陰口」の読み方は？",
   "choices": [
    "かげき",
    "かげえ",
@@ -4244,7 +4244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「陰湿」の読み方は？ (malicious / spiteful)",
+  "stem": "「陰湿」の読み方は？",
   "choices": [
    "いんめつ",
    "いんりつ",
@@ -4264,7 +4264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「陰性」の読み方は？ (negative (result) / gloomy)",
+  "stem": "「陰性」の読み方は？",
   "choices": [
    "えんせい",
    "かんせい",
@@ -4284,7 +4284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「陰謀」の読み方は？ (plot / intrigue)",
+  "stem": "「陰謀」の読み方は？",
   "choices": [
    "さんぼう",
    "かんぼう",
@@ -4304,7 +4304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「隠す」の読み方は？ (to hide / to conceal)",
+  "stem": "「隠す」の読み方は？",
   "choices": [
    "かくぎ",
    "かくう",
@@ -4324,7 +4324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「隠れる」の読み方は？ (to hide / to conceal oneself)",
+  "stem": "「隠れる」の読み方は？",
   "choices": [
    "かくれる",
    "かかげる",
@@ -4344,7 +4344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「隠居」の読み方は？ (retirement (from work) / leading a quiet life (after retirement))",
+  "stem": "「隠居」の読み方は？",
   "choices": [
    "けんきょ",
    "いっきょ",
@@ -4364,7 +4364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「隠語」の読み方は？ (secret language / jargon)",
+  "stem": "「隠語」の読み方は？",
   "choices": [
    "かんご",
    "いんき",
@@ -4384,7 +4384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「隠匿」の読み方は？ (concealment (esp. of wrongdoings or criminals) / sheltering)",
+  "stem": "「隠匿」の読み方は？",
   "choices": [
    "いんとく",
    "かんとく",
@@ -4404,7 +4404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「隠密」の読み方は？ (secret / clandestine)",
+  "stem": "「隠密」の読み方は？",
   "choices": [
    "いんしつ",
    "おんみつ",
@@ -4424,7 +4424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「隠滅」の読み方は？ (destruction (esp. of evidence) / spoliation)",
+  "stem": "「隠滅」の読み方は？",
   "choices": [
    "いんりつ",
    "げんめつ",
@@ -4444,7 +4444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「韻」の読み方は？ (rhyme / rhyme (of a Chinese character))",
+  "stem": "「韻」の読み方は？",
   "choices": [
    "いき",
    "いあん",
@@ -4464,7 +4464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「韻律」の読み方は？ (metre (of a poem) / meter)",
+  "stem": "「韻律」の読み方は？",
   "choices": [
    "いんりつ",
    "いんしつ",
@@ -4484,7 +4484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「右往左往」の読み方は？ (moving about in confusion / going every which way)",
+  "stem": "「右往左往」の読み方は？",
   "choices": [
    "うけおう",
    "うるおう",
@@ -4504,7 +4504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「右足」の読み方は？ (right foot / right leg)",
+  "stem": "「右足」の読み方は？",
   "choices": [
    "あし",
    "みずあげ",
@@ -4524,7 +4524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「右派」の読み方は？ (right wing)",
+  "stem": "「右派」の読み方は？",
   "choices": [
    "うえ",
    "うず",
@@ -4544,7 +4544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「右翼」の読み方は？ (right wing / right wing (of a bird or aircraft))",
+  "stem": "「右翼」の読み方は？",
   "choices": [
    "いかく",
    "いさく",
@@ -4564,7 +4564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「羽ばたく」の読み方は？ (to flap (wings) / to spread one's wings)",
+  "stem": "「羽ばたく」の読み方は？",
   "choices": [
    "えんたく",
    "かいたく",
@@ -4584,7 +4584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「羽織」の読み方は？ (haori (Japanese formal coat))",
+  "stem": "「羽織」の読み方は？",
   "choices": [
    "はおり",
    "あおい",
@@ -4604,7 +4604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「羽振り」の読み方は？ (influence / power)",
+  "stem": "「羽振り」の読み方は？",
   "choices": [
    "はぶり",
    "てぶり",
@@ -4624,7 +4624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「雨漏り」の読み方は？ (roof leak)",
+  "stem": "「雨漏り」の読み方は？",
   "choices": [
    "あしどり",
    "あまもり",
@@ -4644,7 +4644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「丑」の読み方は？ (the Ox (second sign of the Chinese zodiac) / hour of the Ox (around 2am, 1-3am, or 2-4am))",
+  "stem": "「丑」の読み方は？",
   "choices": [
    "うえ",
    "いし",
@@ -4664,7 +4664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「渦」の読み方は？ (whirlpool / swirl)",
+  "stem": "「渦」の読み方は？",
   "choices": [
    "うず",
    "うえ",
@@ -4684,7 +4684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「渦巻き」の読み方は？ (whirlpool / maelstrom)",
+  "stem": "「渦巻き」の読み方は？",
   "choices": [
    "うそつき",
    "うずまき",
@@ -4704,7 +4704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「渦巻く」の読み方は？ (to whirl / to eddy)",
+  "stem": "「渦巻く」の読み方は？",
   "choices": [
    "うず",
    "うずまき",
@@ -4724,7 +4724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「渦中」の読み方は？ (vortex / maelstrom)",
+  "stem": "「渦中」の読み方は？",
   "choices": [
    "かじゅう",
    "ありゅう",
@@ -4744,7 +4744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「嘘つき」の読み方は？ (liar / fibber)",
+  "stem": "「嘘つき」の読み方は？",
   "choices": [
    "あかつき",
    "うけつぐ",
@@ -4764,7 +4764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「厩」の読み方は？ (stable / barn)",
+  "stem": "「厩」の読み方は？",
   "choices": [
    "うえる",
    "うまい",
@@ -4784,7 +4784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「浦」の読み方は？ (inlet / seashore)",
+  "stem": "「浦」の読み方は？",
   "choices": [
    "うず",
    "うえ",
@@ -4804,7 +4804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「運搬」の読み方は？ (transport / transportation)",
+  "stem": "「運搬」の読み方は？",
   "choices": [
    "しんぱん",
    "あんのん",
@@ -4824,7 +4824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「雲散霧消」の読み方は？ (vanishing like mist)",
+  "stem": "「雲散霧消」の読み方は？",
   "choices": [
    "かんがいむりょう",
    "うんさんむしょう",
@@ -4844,7 +4844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「雲泥の差」の読み方は？ (wide difference / a world of difference)",
+  "stem": "「雲泥の差」の読み方は？",
   "choices": [
    "うけおいにん",
    "うんでいのさ",
@@ -4864,7 +4864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「営繕」の読み方は？ (maintenance and repair / upkeep (of equipment))",
+  "stem": "「営繕」の読み方は？",
   "choices": [
    "えいかん",
    "せいぜん",
@@ -4884,7 +4884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「営巣」の読み方は？ (building a nest)",
+  "stem": "「営巣」の読み方は？",
   "choices": [
    "えいそう",
    "えいよう",
@@ -4904,7 +4904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「影絵」の読み方は？ (shadow picture / silhouette)",
+  "stem": "「影絵」の読み方は？",
   "choices": [
    "かげえ",
    "かげき",
@@ -4924,7 +4924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「影響」の読み方は？ (influence / effect)",
+  "stem": "「影響」の読み方は？",
   "choices": [
    "えいきょう",
    "かいきょう",
@@ -4944,7 +4944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「栄華」の読み方は？ (prosperity / glory)",
+  "stem": "「栄華」の読み方は？",
   "choices": [
    "あいご",
    "えいよ",
@@ -4964,7 +4964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「栄冠」の読み方は？ (crown of victory / laurels)",
+  "stem": "「栄冠」の読み方は？",
   "choices": [
    "えいびん",
    "えいかん",
@@ -4984,7 +4984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「栄誉」の読み方は？ (danh dự/danh dự)",
+  "stem": "「栄誉」の読み方は？",
   "choices": [
    "えいよ",
    "えいが",
@@ -5004,7 +5004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「栄養」の読み方は？ (nutrition / nourishment)",
+  "stem": "「栄養」の読み方は？",
   "choices": [
    "えいよう",
    "えいゆう",
@@ -5024,7 +5024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「栄養士」の読み方は？ (dietitian / (licensed) nutritionist)",
+  "stem": "「栄養士」の読み方は？",
   "choices": [
    "えいようそ",
    "えいよう",
@@ -5044,7 +5044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「栄養失調」の読み方は？ (malnutrition)",
+  "stem": "「栄養失調」の読み方は？",
   "choices": [
    "いっちょう",
    "えいようし",
@@ -5064,7 +5064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「栄養素」の読み方は？ (nutrient)",
+  "stem": "「栄養素」の読み方は？",
   "choices": [
    "えいようし",
    "えいよう",
@@ -5084,7 +5084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「英訳」の読み方は？ (English translation)",
+  "stem": "「英訳」の読み方は？",
   "choices": [
    "せいやく",
    "たいやく",
@@ -5104,7 +5104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「英雄」の読み方は？ (hero / heroine)",
+  "stem": "「英雄」の読み方は？",
   "choices": [
    "えいゆう",
    "えいよう",
@@ -5124,7 +5124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「英霊」の読み方は？ (spirit of the dead (esp. of those killed in war) / soul of a fallen soldier)",
+  "stem": "「英霊」の読み方は？",
   "choices": [
    "えいれい",
    "えいへい",
@@ -5144,7 +5144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「衛視」の読み方は？ (guards at parliament)",
+  "stem": "「衛視」の読み方は？",
   "choices": [
    "けいし",
    "えいよ",
@@ -5164,7 +5164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「衛星」の読み方は？ ((natural) satellite / moon)",
+  "stem": "「衛星」の読み方は？",
   "choices": [
    "えいせい",
    "えいれい",
@@ -5184,7 +5184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「衛生」の読み方は？ (hygiene / sanitation)",
+  "stem": "「衛生」の読み方は？",
   "choices": [
    "えいへい",
    "えいれい",
@@ -5204,7 +5204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「衛兵」の読み方は？ (guard / sentinel)",
+  "stem": "「衛兵」の読み方は？",
   "choices": [
    "えいれい",
    "あくへい",
@@ -5224,7 +5224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「詠む」の読み方は？ (to compose (a Japanese poem) / to write)",
+  "stem": "「詠む」の読み方は？",
   "choices": [
    "よむ",
    "すむ",
@@ -5244,7 +5244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「鋭敏」の読み方は？ (sharp (eyes, ears, etc.) / keen)",
+  "stem": "「鋭敏」の読み方は？",
   "choices": [
    "あいかん",
    "えいびん",
@@ -5264,7 +5264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「液晶」の読み方は？ (liquid crystal)",
+  "stem": "「液晶」の読み方は？",
   "choices": [
    "げきしょう",
    "えきしょう",
@@ -5284,7 +5284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「益金」の読み方は？ (profit)",
+  "stem": "「益金」の読み方は？",
   "choices": [
    "えいかん",
    "えききん",
@@ -5304,7 +5304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「駅舎」の読み方は？ (station building)",
+  "stem": "「駅舎」の読み方は？",
   "choices": [
    "えきべん",
    "えきしゃ",
@@ -5324,7 +5324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「駅弁」の読み方は？ (boxed lunch bought at a station (often a local specialty) / sexual position in which one person stands supporting the other)",
+  "stem": "「駅弁」の読み方は？",
   "choices": [
    "えききん",
    "あきかん",
@@ -5344,7 +5344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「閲覧」の読み方は？ (inspection / reading)",
+  "stem": "「閲覧」の読み方は？",
   "choices": [
    "えつらん",
    "えいかん",
@@ -5364,7 +5364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「円弧」の読み方は？ (circular arc)",
+  "stem": "「円弧」の読み方は？",
   "choices": [
    "えんか",
    "えんそ",
@@ -5384,7 +5384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「円熟」の読み方は？ (ripeness / mellowness)",
+  "stem": "「円熟」の読み方は？",
   "choices": [
    "えんじゅく",
    "かんじゅく",
@@ -5404,7 +5404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「円陣」の読み方は？ ((forming a) circle / huddle)",
+  "stem": "「円陣」の読み方は？",
   "choices": [
    "えんじん",
    "えんぐん",
@@ -5424,7 +5424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「円卓」の読み方は？ (round table)",
+  "stem": "「円卓」の読み方は？",
   "choices": [
    "えんたく",
    "えんまく",
@@ -5444,7 +5444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「円盤」の読み方は？ (disk / discus)",
+  "stem": "「円盤」の読み方は？",
   "choices": [
    "えんばん",
    "えんがん",
@@ -5464,7 +5464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「円盤投げ」の読み方は？ (discus throw)",
+  "stem": "「円盤投げ」の読み方は？",
   "choices": [
    "えんばん",
    "えんがん",
@@ -5484,7 +5484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「宴」の読み方は？ (party / banquet)",
+  "stem": "「宴」の読み方は？",
   "choices": [
    "いたく",
    "うたげ",
@@ -5504,7 +5504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「宴会」の読み方は？ (party / banquet)",
+  "stem": "「宴会」の読み方は？",
   "choices": [
    "えんたい",
    "えんかく",
@@ -5524,7 +5524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「宴席」の読み方は？ (banquet / dinner party)",
+  "stem": "「宴席」の読み方は？",
   "choices": [
    "えんせい",
    "えんせん",
@@ -5544,7 +5544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「延滞」の読み方は？ (arrears / (being) overdue)",
+  "stem": "「延滞」の読み方は？",
   "choices": [
    "えんかい",
    "えんたい",
@@ -5564,7 +5564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「延納」の読み方は？ (trả chậm)",
+  "stem": "「延納」の読み方は？",
   "choices": [
    "たんのう",
    "えんのう",
@@ -5584,7 +5584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「怨霊」の読み方は？ (vengeful ghost / avenging spirit)",
+  "stem": "「怨霊」の読み方は？",
   "choices": [
    "おんきょう",
    "おんりょう",
@@ -5604,7 +5604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「援軍」の読み方は？ (reinforcement)",
+  "stem": "「援軍」の読み方は？",
   "choices": [
    "えんさん",
    "えんがん",
@@ -5624,7 +5624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「援助」の読み方は？ (assistance / aid)",
+  "stem": "「援助」の読み方は？",
   "choices": [
    "えんしょ",
    "えんじゃ",
@@ -5644,7 +5644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「援用」の読み方は？ (quotation (to support one's argument) / citation (e.g. of a precedent))",
+  "stem": "「援用」の読み方は？",
   "choices": [
    "えんどう",
    "えいよう",
@@ -5664,7 +5664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「沿う」の読み方は？ (to run along / to run beside)",
+  "stem": "「沿う」の読み方は？",
   "choices": [
    "あう",
    "こう",
@@ -5684,7 +5684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「沿海」の読み方は？ (sea along the coast / coastal waters)",
+  "stem": "「沿海」の読み方は？",
   "choices": [
    "えんせい",
    "えんかく",
@@ -5704,7 +5704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「沿革」の読み方は？ (history / development)",
+  "stem": "「沿革」の読み方は？",
   "choices": [
    "えんまく",
    "えんかい",
@@ -5724,7 +5724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「沿岸」の読み方は？ (coast / shore)",
+  "stem": "「沿岸」の読み方は？",
   "choices": [
    "えんぐん",
    "えんがわ",
@@ -5744,7 +5744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「沿線」の読み方は？ (places alongside a railway line, bus route, major thoroughfare, etc.)",
+  "stem": "「沿線」の読み方は？",
   "choices": [
    "えんせん",
    "えんがん",
@@ -5764,7 +5764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「沿道」の読み方は？ (roadside / wayside)",
+  "stem": "「沿道」の読み方は？",
   "choices": [
    "えんよう",
    "えんのう",
@@ -5784,7 +5784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「演歌」の読み方は？ (enka / traditional-style Japanese popular ballad)",
+  "stem": "「演歌」の読み方は？",
   "choices": [
    "えんか",
    "えんぎ",
@@ -5804,7 +5804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「演説」の読み方は？ (speech / address)",
+  "stem": "「演説」の読み方は？",
   "choices": [
    "えんぴつ",
    "えんねつ",
@@ -5824,7 +5824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「演壇」の読み方は？ (rostrum / platform)",
+  "stem": "「演壇」の読み方は？",
   "choices": [
    "えんだん",
    "えんがん",
@@ -5844,7 +5844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「炎」の読み方は？ (flame / blaze)",
+  "stem": "「炎」の読み方は？",
   "choices": [
    "おのれ",
    "けんお",
@@ -5864,7 +5864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「炎暑」の読み方は？ (heat wave / intense heat)",
+  "stem": "「炎暑」の読み方は？",
   "choices": [
    "えんしょ",
    "えんじょ",
@@ -5884,7 +5884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「炎症」の読み方は？ (inflammation / irritation)",
+  "stem": "「炎症」の読み方は？",
   "choices": [
    "あんしょう",
    "えきしょう",
@@ -5904,7 +5904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「炎上」の読み方は？ (going up in flames / destruction by fire (esp. of a large building))",
+  "stem": "「炎上」の読み方は？",
   "choices": [
    "えんしょう",
    "かんじょう",
@@ -5924,7 +5924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「炎天」の読み方は？ (blazing heat / scorching sun)",
+  "stem": "「炎天」の読み方は？",
   "choices": [
    "えんさん",
    "えんぐん",
@@ -5944,7 +5944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「炎熱」の読み方は？ (sweltering heat)",
+  "stem": "「炎熱」の読み方は？",
   "choices": [
    "えんぴつ",
    "えんぜつ",
@@ -5964,7 +5964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「煙幕」の読み方は？ (smokescreen)",
+  "stem": "「煙幕」の読み方は？",
   "choices": [
    "えんかく",
    "ぎんまく",
@@ -5984,7 +5984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「猿」の読み方は？ (monkey (esp. the Japanese macaque, Macaca fuscata) / ape)",
+  "stem": "「猿」の読み方は？",
   "choices": [
    "おる",
    "いる",
@@ -6004,7 +6004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「縁遠い」の読み方は？ (unconnected / weakly related)",
+  "stem": "「縁遠い」の読み方は？",
   "choices": [
    "えんせい",
    "えんかい",
@@ -6024,7 +6024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「縁起」の読み方は？ (omen / sign of luck)",
+  "stem": "「縁起」の読み方は？",
   "choices": [
    "えんこ",
    "えんぎ",
@@ -6044,7 +6044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「縁結び」の読み方は？ (marriage / marriage tie)",
+  "stem": "「縁結び」の読み方は？",
   "choices": [
    "えびす",
    "えんか",
@@ -6064,7 +6064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「縁故」の読み方は？ (mối quan hệ/kết nối)",
+  "stem": "「縁故」の読み方は？",
   "choices": [
    "えんぎ",
    "えんそ",
@@ -6084,7 +6084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「縁者」の読み方は？ (relative / relation)",
+  "stem": "「縁者」の読み方は？",
   "choices": [
    "えんじん",
    "えんじゃ",
@@ -6104,7 +6104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「縁切り」の読み方は？ (separation / divorce)",
+  "stem": "「縁切り」の読み方は？",
   "choices": [
    "えんきり",
    "えききん",
@@ -6124,7 +6124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「縁側」の読み方は？ (engawa / bone at the base of a fin (esp. of a flatfish))",
+  "stem": "「縁側」の読み方は？",
   "choices": [
    "えんかい",
    "えいが",
@@ -6144,7 +6144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「縁台」の読み方は？ (bench)",
+  "stem": "「縁台」の読み方は？",
   "choices": [
    "えんだい",
    "えんせい",
@@ -6164,7 +6164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「縁談」の読み方は？ (marriage proposal / marriage talks)",
+  "stem": "「縁談」の読み方は？",
   "choices": [
    "えんさん",
    "えんがん",
@@ -6184,7 +6184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「縁日」の読み方は？ (temple festival / fair)",
+  "stem": "「縁日」の読み方は？",
   "choices": [
    "えんにち",
    "えんかい",
@@ -6204,7 +6204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「艶」の読み方は？ (gloss / luster)",
+  "stem": "「艶」の読み方は？",
   "choices": [
    "かや",
    "つや",
@@ -6224,7 +6224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遠縁」の読み方は？ (distant relative)",
+  "stem": "「遠縁」の読み方は？",
   "choices": [
    "あえん",
    "おうえん",
@@ -6244,7 +6244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遠隔」の読み方は？ (distant / remote)",
+  "stem": "「遠隔」の読み方は？",
   "choices": [
    "えんまく",
    "えんかい",
@@ -6264,7 +6264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遠距離」の読み方は？ (long distance / long range)",
+  "stem": "「遠距離」の読み方は？",
   "choices": [
    "きんきょり",
    "えんきり",
@@ -6284,7 +6284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遠征」の読み方は？ ((military) expedition / campaign)",
+  "stem": "「遠征」の読み方は？",
   "choices": [
    "えんせい",
    "いんせい",
@@ -6304,7 +6304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遠目」の読み方は？ (distant view / looking from a distance)",
+  "stem": "「遠目」の読み方は？",
   "choices": [
    "あおい",
    "とおめ",
@@ -6324,7 +6324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遠慮」の読み方は？ (reserve / constraint)",
+  "stem": "「遠慮」の読み方は？",
   "choices": [
    "えんしょ",
    "えんじょ",
@@ -6344,7 +6344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「遠慮なく」の読み方は？ (without reservation / freely)",
+  "stem": "「遠慮なく」の読み方は？",
   "choices": [
    "えんりょなく",
    "じんりょく",
@@ -6364,7 +6364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「鉛」の読み方は？ (lead (Pb))",
+  "stem": "「鉛」の読み方は？",
   "choices": [
    "あがり",
    "あまず",
@@ -6384,7 +6384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「鉛筆」の読み方は？ ((wooden) pencil)",
+  "stem": "「鉛筆」の読み方は？",
   "choices": [
    "えんぜつ",
    "えんぴつ",
@@ -6404,7 +6404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「塩酸」の読み方は？ (hydrochloric acid)",
+  "stem": "「塩酸」の読み方は？",
   "choices": [
    "えんじん",
    "えんさん",
@@ -6424,7 +6424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「塩素」の読み方は？ (chlorine (Cl))",
+  "stem": "「塩素」の読み方は？",
   "choices": [
    "えんぎ",
    "えんか",
@@ -6444,7 +6444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「汚染」の読み方は？ (pollution / contamination)",
+  "stem": "「汚染」の読み方は？",
   "choices": [
    "させん",
    "おせん",
@@ -6464,7 +6464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「汚濁」の読み方は？ (pollution / contamination)",
+  "stem": "「汚濁」の読み方は？",
   "choices": [
    "いかく",
    "くだく",
@@ -6484,7 +6484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「凹む」の読み方は？ (to be dented / to be indented)",
+  "stem": "「凹む」の読み方は？",
   "choices": [
    "いこい",
    "へこむ",
@@ -6504,7 +6504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「凹凸」の読み方は？ (unevenness / bumpiness)",
+  "stem": "「凹凸」の読み方は？",
   "choices": [
    "おうなつ",
    "おうえん",
@@ -6524,7 +6524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「奥義」の読み方は？ (secret techniques (of an art or skill) / inner mysteries)",
+  "stem": "「奥義」の読み方は？",
   "choices": [
    "おうひ",
    "おうぎ",
@@ -6544,7 +6544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「往還」の読み方は？ (traffic / coming and going)",
+  "stem": "「往還」の読み方は？",
   "choices": [
    "おうしん",
    "おうねん",
@@ -6564,7 +6564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「往時」の読み方は？ (the past / old times)",
+  "stem": "「往時」の読み方は？",
   "choices": [
    "おうだ",
    "おうひ",
@@ -6584,7 +6584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「往診」の読み方は？ (doctor's visit / house call)",
+  "stem": "「往診」の読み方は？",
   "choices": [
    "おうかん",
    "おうえん",
@@ -6604,7 +6604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「往生」の読み方は？ (passing on to the next life / death)",
+  "stem": "「往生」の読み方は？",
   "choices": [
    "こうじょう",
    "えんじょう",
@@ -6624,7 +6624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「往年」の読み方は？ (years gone by / earlier years)",
+  "stem": "「往年」の読み方は？",
   "choices": [
    "おうねん",
    "おうえん",
@@ -6644,7 +6644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「往復」の読み方は？ (making a round trip / going and returning)",
+  "stem": "「往復」の読み方は？",
   "choices": [
    "おうだく",
    "おうえん",
@@ -6664,7 +6664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「往来」の読み方は？ (coming and going / traffic)",
+  "stem": "「往来」の読み方は？",
   "choices": [
    "おうへい",
    "あらい",
@@ -6684,7 +6684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「往路」の読み方は？ (outward journey)",
+  "stem": "「往路」の読み方は？",
   "choices": [
    "おうじ",
    "おうぎ",
@@ -6704,7 +6704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「応える」の読み方は？ (đáp lại/trả lời)",
+  "stem": "「応える」の読み方は？",
   "choices": [
    "おこたる",
    "いたる",
@@ -6724,7 +6724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「応援」の読み方は？ (aid / assistance)",
+  "stem": "「応援」の読み方は？",
   "choices": [
    "おうしん",
    "おうえん",
@@ -6744,7 +6744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「応酬」の読み方は？ (exchange (of words, views, punches, cups, etc.) / give-and-take)",
+  "stem": "「応酬」の読み方は？",
   "choices": [
    "こうしゅう",
    "くうしゅう",
@@ -6764,7 +6764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「応諾」の読み方は？ (consent / compliance)",
+  "stem": "「応諾」の読み方は？",
   "choices": [
    "おうだく",
    "おうふく",
@@ -6784,7 +6784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「押さえ込む」の読み方は？ (to pin (someone) down / to hold down)",
+  "stem": "「押さえ込む」の読み方は？",
   "choices": [
    "おさえこむ",
    "おりこむ",
@@ -6804,7 +6804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「押しかける」の読み方は？ (to go uninvited / to call on without an invitation)",
+  "stem": "「押しかける」の読み方は？",
   "choices": [
    "こしかける",
    "おしかける",
@@ -6824,7 +6824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「押し黙る」の読み方は？ (to keep silent)",
+  "stem": "「押し黙る」の読み方は？",
   "choices": [
    "おいしげる",
    "おしかける",
@@ -6844,7 +6844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「押す」の読み方は？ (to push / to thrust)",
+  "stem": "「押す」の読み方は？",
   "choices": [
    "おき",
    "おす",
@@ -6864,7 +6864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「押捺」の読み方は？ (stamping / impressing)",
+  "stem": "「押捺」の読み方は？",
   "choices": [
    "おうなつ",
    "おうとつ",
@@ -6884,7 +6884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「旺盛」の読み方は？ (lively / vigorous)",
+  "stem": "「旺盛」の読み方は？",
   "choices": [
    "おうへい",
    "こうせい",
@@ -6904,7 +6904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「横穴」の読み方は？ (cave / tunnel)",
+  "stem": "「横穴」の読み方は？",
   "choices": [
    "あな",
    "よこしま",
@@ -6924,7 +6924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「横綱」の読み方は？ (yokozuna (highest rank in sumo) / grand champion)",
+  "stem": "「横綱」の読み方は？",
   "choices": [
    "たづな",
    "よこしま",
@@ -6944,7 +6944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「横柄」の読み方は？ (arrogant / haughty)",
+  "stem": "「横柄」の読み方は？",
   "choices": [
    "おうせい",
    "おうらい",
@@ -6964,7 +6964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「欧州」の読み方は？ (Europe)",
+  "stem": "「欧州」の読み方は？",
   "choices": [
    "くうしゅう",
    "おうしゅう",
@@ -6984,7 +6984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「殴り合い」の読み方は？ (fist fight)",
+  "stem": "「殴り合い」の読み方は？",
   "choices": [
    "かねあい",
    "なぐりあい",
@@ -7004,7 +7004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「殴り込み」の読み方は？ (raid / attack)",
+  "stem": "「殴り込み」の読み方は？",
   "choices": [
    "なぐりこみ",
    "なぐりあい",
@@ -7024,7 +7024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「殴る」の読み方は？ (to strike / to hit)",
+  "stem": "「殴る」の読み方は？",
   "choices": [
    "めぐる",
    "なさる",
@@ -7044,7 +7044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「殴打」の読み方は？ (hit / strike)",
+  "stem": "「殴打」の読み方は？",
   "choices": [
    "おうじ",
    "おうだ",
@@ -7064,7 +7064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「王冠」の読み方は？ (crown / diadem)",
+  "stem": "「王冠」の読み方は？",
   "choices": [
    "おうしん",
    "おうえん",
@@ -7084,7 +7084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「王宮」の読み方は？ (royal palace)",
+  "stem": "「王宮」の読み方は？",
   "choices": [
    "おうきゅう",
    "おうしゅう",
@@ -7104,7 +7104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「王妃」の読み方は？ (queen (consort) / empress (consort))",
+  "stem": "「王妃」の読み方は？",
   "choices": [
    "おうだ",
    "おうひ",
@@ -7124,7 +7124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「沖」の読み方は？ (open sea / Okinawa)",
+  "stem": "「沖」の読み方は？",
   "choices": [
    "おつ",
    "おす",
@@ -7144,7 +7144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「沖縄」の読み方は？ (Okinawa (city, prefecture))",
+  "stem": "「沖縄」の読み方は？",
   "choices": [
    "おきなわ",
    "たきがわ",
@@ -7164,7 +7164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「臆病」の読み方は？ (cowardly / timid)",
+  "stem": "「臆病」の読み方は？",
   "choices": [
    "おくびょう",
    "おうじょう",
@@ -7184,7 +7184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「牡丹」の読み方は？ (tree peony (Paeonia suffruticosa) / moutan)",
+  "stem": "「牡丹」の読み方は？",
   "choices": [
    "ぼたん",
    "いあん",
@@ -7204,7 +7204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「乙」の読み方は？ ((the) second (party, rank, etc.) / B (grade))",
+  "stem": "「乙」の読み方は？",
   "choices": [
    "うつ",
    "おす",
@@ -7224,7 +7224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「卸す」の読み方は？ (to sell wholesale / to grate (e.g. vegetables))",
+  "stem": "「卸す」の読み方は？",
   "choices": [
    "おどす",
    "おこす",
@@ -7244,7 +7244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「恩」の読み方は？ (favour / favor)",
+  "stem": "「恩」の読み方は？",
   "choices": [
    "いん",
    "おす",
@@ -7264,7 +7264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「恩給」の読み方は？ (pension (esp. public servant's) / a lord giving a land holding to a vassal)",
+  "stem": "「恩給」の読み方は？",
   "choices": [
    "かんきゅう",
    "おうきゅう",
@@ -7284,7 +7284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「恩恵」の読み方は？ (grace / favor)",
+  "stem": "「恩恵」の読み方は？",
   "choices": [
    "げんけい",
    "おんけん",
@@ -7304,7 +7304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「恩師」の読み方は？ (teacher (to whom one owes a debt of gratitude) / mentor)",
+  "stem": "「恩師」の読み方は？",
   "choices": [
    "おんし",
    "かんし",
@@ -7324,7 +7324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「恩賜」の読み方は？ (Imperial gift)",
+  "stem": "「恩賜」の読み方は？",
   "choices": [
    "おんし",
    "けんし",
@@ -7344,7 +7344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「恩赦」の読み方は？ (amnesty / pardon)",
+  "stem": "「恩赦」の読み方は？",
   "choices": [
    "おんしゃ",
    "いんしつ",
@@ -7364,7 +7364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「恩人」の読み方は？ (benefactor / patron)",
+  "stem": "「恩人」の読み方は？",
   "choices": [
    "えんじん",
    "おんけん",
@@ -7384,7 +7384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「恩知らず」の読み方は？ (ungrateful)",
+  "stem": "「恩知らず」の読み方は？",
   "choices": [
    "おんし",
    "あんしょう",
@@ -7404,7 +7404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「恩典」の読み方は？ (favour / favor)",
+  "stem": "「恩典」の読み方は？",
   "choices": [
    "おんじん",
    "えんてん",
@@ -7424,7 +7424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「恩返し」の読み方は？ (paying back a favour / repayment (of an obligation, kindness, etc.))",
+  "stem": "「恩返し」の読み方は？",
   "choices": [
    "かんがえる",
    "おんし",
@@ -7444,7 +7444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「穏やか」の読み方は？ (calm / quiet)",
+  "stem": "「穏やか」の読み方は？",
   "choices": [
    "おだやか",
    "あざやか",
@@ -7464,7 +7464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「穏健」の読み方は？ (moderate (view, politics, etc.) / temperate)",
+  "stem": "「穏健」の読み方は？",
   "choices": [
    "おんじん",
    "おんけん",
@@ -7484,7 +7484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「穏当」の読み方は？ (proper / reasonable)",
+  "stem": "「穏当」の読み方は？",
   "choices": [
    "かんとう",
    "けんとう",
@@ -7504,7 +7504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「穏便」の読み方は？ (gentle / peaceable)",
+  "stem": "「穏便」の読み方は？",
   "choices": [
    "おんじん",
    "おんびん",
@@ -7524,7 +7524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「音響」の読み方は？ (sound / noise)",
+  "stem": "「音響」の読み方は？",
   "choices": [
    "おんきょう",
    "おんきゅう",
@@ -7544,7 +7544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「音盤」の読み方は？ (phonograph record / gramophone record)",
+  "stem": "「音盤」の読み方は？",
   "choices": [
    "おんじん",
    "おんばん",
@@ -7564,7 +7564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「下士官」の読み方は？ (non-commissioned officer / petty officer)",
+  "stem": "「下士官」の読み方は？",
   "choices": [
    "あきかん",
    "かかん",
@@ -7584,7 +7584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「下肢」の読み方は？ (lower limbs / legs)",
+  "stem": "「下肢」の読み方は？",
   "choices": [
    "いし",
    "かし",
@@ -7604,7 +7604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「下旬」の読み方は？ (last third of a month / 21st to the last day of a month)",
+  "stem": "「下旬」の読み方は？",
   "choices": [
    "きじゅつ",
    "かじゅう",
@@ -7624,7 +7624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「下駄」の読み方は？ (geta / turn (in set-type proofing))",
+  "stem": "「下駄」の読み方は？",
   "choices": [
    "うた",
    "かた",
@@ -7644,7 +7644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「下敷き」の読み方は？ (desk pad / sheet of plastic (or cardboard, felt, etc.) placed under writing paper)",
+  "stem": "「下敷き」の読み方は？",
   "choices": [
    "しき",
    "しじん",
@@ -7664,7 +7664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「下痢」の読み方は？ (diarrhea / diarrhoea)",
+  "stem": "「下痢」の読み方は？",
   "choices": [
    "かり",
    "ぎり",
@@ -7684,7 +7684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「化繊」の読み方は？ (synthetic fiber / synthetic fibre)",
+  "stem": "「化繊」の読み方は？",
   "choices": [
    "かかん",
    "かせん",
@@ -7704,7 +7704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「仮称」の読み方は？ (temporary name / provisional name)",
+  "stem": "「仮称」の読み方は？",
   "choices": [
    "かぎょう",
    "かしょう",
@@ -7724,7 +7724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「仮名遣い」の読み方は？ (kana orthography / syllabary spelling)",
+  "stem": "「仮名遣い」の読み方は？",
   "choices": [
    "かなづかい",
    "かんだかい",
@@ -7744,7 +7744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「伽藍」の読み方は？ (temple (esp. large one) / monastery)",
+  "stem": "「伽藍」の読み方は？",
   "choices": [
    "がらん",
    "がまん",
@@ -7764,7 +7764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「佳境」の読み方は？ (most interesting part (of a story) / climax)",
+  "stem": "「佳境」の読み方は？",
   "choices": [
    "かしょう",
    "かきょう",
@@ -7784,7 +7784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「佳作」の読み方は？ (fine (piece of) work / excellent work)",
+  "stem": "「佳作」の読み方は？",
   "choices": [
    "いさく",
    "かく",
@@ -7804,7 +7804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「加護」の読み方は？ (divine protection)",
+  "stem": "「加護」の読み方は？",
   "choices": [
    "かい",
    "いご",
@@ -7824,7 +7824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「加盟」の読み方は？ (joining (an association, agreement, etc.) / participation)",
+  "stem": "「加盟」の読み方は？",
   "choices": [
    "かさい",
    "かたい",
@@ -7844,7 +7844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「可及的」の読み方は？ (as ... as possible)",
+  "stem": "「可及的」の読み方は？",
   "choices": [
    "かきゅうてき",
    "きゅうてい",
@@ -7864,7 +7864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「可視」の読み方は？ (visibility)",
+  "stem": "「可視」の読み方は？",
   "choices": [
    "かし",
    "いし",
@@ -7884,7 +7884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「可笑しい」の読み方は？ (funny / amusing)",
+  "stem": "「可笑しい」の読み方は？",
   "choices": [
    "おかしい",
    "うれしい",
@@ -7904,7 +7904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「夏至」の読み方は？ (summer solstice)",
+  "stem": "「夏至」の読み方は？",
   "choices": [
    "いし",
    "うし",
@@ -7924,7 +7924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「嫁」の読み方は？ (bride / (one's) daughter-in-law)",
+  "stem": "「嫁」の読み方は？",
   "choices": [
    "よめ",
    "かめ",
@@ -7944,7 +7944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「嫁ぐ」の読み方は？ (to marry (of a woman) / to get married (to))",
+  "stem": "「嫁ぐ」の読み方は？",
   "choices": [
    "とつぐ",
    "あおぐ",
@@ -7964,7 +7964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「嫁入り」の読み方は？ (marriage (of a woman) / marrying into a husband's family)",
+  "stem": "「嫁入り」の読み方は？",
   "choices": [
    "よめいり",
    "しめい",
@@ -7984,7 +7984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「家筋」の読み方は？ (lineage / pedigree)",
+  "stem": "「家筋」の読み方は？",
   "choices": [
    "あらすじ",
    "いえすじ",
@@ -8004,7 +8004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんせん」と読む漢字はどれ？ (warships and other vessels / naval vessels)",
+  "stem": "「かんせん」と読む漢字はどれ？",
   "choices": [
    "勘弁",
    "艦船",
@@ -8024,7 +8024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「やりとり」と読む漢字はどれ？ (giving and taking / exchange (of letters))",
+  "stem": "「やりとり」と読む漢字はどれ？",
   "choices": [
    "やり取り",
    "切り盛り",
@@ -8044,7 +8044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きづかい」と読む漢字はどれ？ (consideration / concern)",
+  "stem": "「きづかい」と読む漢字はどれ？",
   "choices": [
    "気遣い",
    "厳しい",
@@ -8064,7 +8064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おしかける」と読む漢字はどれ？ (to go uninvited / to call on without an invitation)",
+  "stem": "「おしかける」と読む漢字はどれ？",
   "choices": [
    "差し掛かる",
    "押しかける",
@@ -8084,7 +8084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こうたいし」と読む漢字はどれ？ (crown prince)",
+  "stem": "「こうたいし」と読む漢字はどれ？",
   "choices": [
    "会計士",
    "皇太子",
@@ -8104,7 +8104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くりだす」と読む漢字はどれ？ (to draw (a thread) / to let out (e.g. a rope))",
+  "stem": "「くりだす」と読む漢字はどれ？",
   "choices": [
    "繰り出す",
    "振り出す",
@@ -8124,7 +8124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうせい」と読む漢字はどれ？ (correction (of a fault, defect, flaw, etc.) / remedy)",
+  "stem": "「きょうせい」と読む漢字はどれ？",
   "choices": [
    "共催",
    "急逝",
@@ -8144,7 +8144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いちにんしょう」と読む漢字はどれ？ (first person / self-reference term)",
+  "stem": "「いちにんしょう」と読む漢字はどれ？",
   "choices": [
    "印象派",
    "七面鳥",
@@ -8164,7 +8164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ひっかける」と読む漢字はどれ？ (to hang (something) on (something) / to throw on (clothes))",
+  "stem": "「ひっかける」と読む漢字はどれ？",
   "choices": [
    "押しかける",
    "引っかかる",
@@ -8184,7 +8184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せいへき」と読む漢字はどれ？ (disposition / inclination)",
+  "stem": "「せいへき」と読む漢字はどれ？",
   "choices": [
    "政敵",
    "世紀",
@@ -8204,7 +8204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じっし」と読む漢字はどれ？ (enforcement / implementation)",
+  "stem": "「じっし」と読む漢字はどれ？",
   "choices": [
    "一矢",
    "実施",
@@ -8224,7 +8224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しるし」と読む漢字はどれ？ (mark / sign)",
+  "stem": "「しるし」と読む漢字はどれ？",
   "choices": [
    "漆",
    "汁",
@@ -8244,7 +8244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きんかい」と読む漢字はどれ？ (gold nugget / gold bullion)",
+  "stem": "「きんかい」と読む漢字はどれ？",
   "choices": [
    "全壊",
    "厳戒",
@@ -8264,7 +8264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こうい」と読む漢字はどれ？ (act / deed)",
+  "stem": "「こうい」と読む漢字はどれ？",
   "choices": [
    "皇位",
    "行為",
@@ -8284,7 +8284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゃくし」と読む漢字はどれ？ (amblyopia / weak sight)",
+  "stem": "「じゃくし」と読む漢字はどれ？",
   "choices": [
    "叙勲",
    "作詩",
@@ -8304,7 +8304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゃどう」と読む漢字はどれ？ (improper way (of doing) / wrong way)",
+  "stem": "「じゃどう」と読む漢字はどれ？",
   "choices": [
    "侍従",
    "事項",
@@ -8324,7 +8324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じくうけ」と読む漢字はどれ？ (bearing / shaft bearing)",
+  "stem": "「じくうけ」と読む漢字はどれ？",
   "choices": [
    "巣食う",
    "仰向け",
@@ -8344,7 +8344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゃり」と読む漢字はどれ？ (bones left after cremation (esp. those of a Buddha or Boddhisatva) / grain of rice)",
+  "stem": "「しゃり」と読む漢字はどれ？",
   "choices": [
    "審理",
    "絞り",
@@ -8364,7 +8364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「にる」と読む漢字はどれ？ (to boil / to simmer)",
+  "stem": "「にる」と読む漢字はどれ？",
   "choices": [
    "依る",
    "煮る",
@@ -8384,7 +8384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうだん」と読む漢字はどれ？ ((teacher's) platform / podium)",
+  "stem": "「きょうだん」と読む漢字はどれ？",
   "choices": [
    "教壇",
    "享年",
@@ -8404,7 +8404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こうもく」と読む漢字はどれ？ (item / heading)",
+  "stem": "「こうもく」と読む漢字はどれ？",
   "choices": [
    "光沢",
    "交錯",
@@ -8424,7 +8424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうだい」と読む漢字はどれ？ (dresser / dressing table)",
+  "stem": "「きょうだい」と読む漢字はどれ？",
   "choices": [
    "教壇",
    "及第",
@@ -8444,7 +8444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いでんし」と読む漢字はどれ？ (gene)",
+  "stem": "「いでんし」と読む漢字はどれ？",
   "choices": [
    "あん摩",
    "井戸水",
@@ -8464,7 +8464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「すいぼつ」と読む漢字はどれ？ (submergence / immersion)",
+  "stem": "「すいぼつ」と読む漢字はどれ？",
   "choices": [
    "水没",
    "五つ",
@@ -8484,7 +8484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いっすん」と読む漢字はどれ？ (one sun (approx. 3 cm) / little bit (of time, distance, etc.))",
+  "stem": "「いっすん」と読む漢字はどれ？",
   "choices": [
    "一寸",
    "一端",
@@ -8504,7 +8504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いっちょう」と読む漢字はどれ？ (one leaf (of a book bound in Japanese style) / one block of tofu)",
+  "stem": "「いっちょう」と読む漢字はどれ？",
   "choices": [
    "吉兆",
    "一興",
@@ -8524,7 +8524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうしゅく」と読む漢字はどれ？ (feeling (much) obliged / being (very) grateful)",
+  "stem": "「きょうしゅく」と読む漢字はどれ？",
   "choices": [
    "享受",
    "郷愁",
@@ -8544,7 +8544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おっしゃる」と読む漢字はどれ？ (to say / to speak)",
+  "stem": "「おっしゃる」と読む漢字はどれ？",
   "choices": [
    "月謝",
    "恩赦",
@@ -8564,7 +8564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いね」と読む漢字はどれ？ (rice plant (Oryza sativa))",
+  "stem": "「いね」と読む漢字はどれ？",
   "choices": [
    "岩",
    "幾",
@@ -8584,7 +8584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じめつ」と読む漢字はどれ？ (self-destruction / ruining oneself)",
+  "stem": "「じめつ」と読む漢字はどれ？",
   "choices": [
    "且つ",
    "ヶ月",
@@ -8604,7 +8604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いそべ」と読む漢字はどれ？ (seashore / beach)",
+  "stem": "「いそべ」と読む漢字はどれ？",
   "choices": [
    "一句",
    "磯辺",
@@ -8624,7 +8624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「やすい」と読む漢字はどれ？ (cheap / inexpensive)",
+  "stem": "「やすい」と読む漢字はどれ？",
   "choices": [
    "一睡",
    "自炊",
@@ -8644,7 +8644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かはん」と読む漢字はどれ？ (riverside)",
+  "stem": "「かはん」と読む漢字はどれ？",
   "choices": [
    "寡占",
    "化繊",
@@ -8664,7 +8664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いちはやく」と読む漢字はどれ？ (promptly / quickly)",
+  "stem": "「いちはやく」と読む漢字はどれ？",
   "choices": [
    "口ずさむ",
    "いち早く",
@@ -8684,7 +8684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゃれい」と読む漢字はどれ？ (reward / honorarium)",
+  "stem": "「しゃれい」と読む漢字はどれ？",
   "choices": [
    "射精",
    "謝礼",
@@ -8704,7 +8704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おん」と読む漢字はどれ？ (favour / favor)",
+  "stem": "「おん」と読む漢字はどれ？",
   "choices": [
    "乙",
    "恩",
@@ -8724,7 +8724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しんぎ」と読む漢字はどれ？ (truth or falsehood / genuineness)",
+  "stem": "「しんぎ」と読む漢字はどれ？",
   "choices": [
    "審議",
    "信義",
@@ -8744,7 +8744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こうふん」と読む漢字はどれ？ (excitement / stimulation)",
+  "stem": "「こうふん」と読む漢字はどれ？",
   "choices": [
    "交歓",
    "興奮",
@@ -8764,7 +8764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「だしん」と読む漢字はどれ？ (percussion / tapping)",
+  "stem": "「だしん」と読む漢字はどれ？",
   "choices": [
    "打診",
    "出し",
@@ -8784,7 +8784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゃじく」と読む漢字はどれ？ (axle)",
+  "stem": "「しゃじく」と読む漢字はどれ？",
   "choices": [
    "謝辞",
    "主軸",
@@ -8804,7 +8804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「げた」と読む漢字はどれ？ (geta / turn (in set-type proofing))",
+  "stem": "「げた」と読む漢字はどれ？",
   "choices": [
    "夏至",
    "下駄",
@@ -8824,7 +8824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くし」と読む漢字はどれ？ (using freely / making full use of)",
+  "stem": "「くし」と読む漢字はどれ？",
   "choices": [
    "作詩",
    "出し",
@@ -8844,7 +8844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いえすじ」と読む漢字はどれ？ (lineage / pedigree)",
+  "stem": "「いえすじ」と読む漢字はどれ？",
   "choices": [
    "大筋",
    "一寸",
@@ -8864,7 +8864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おんきゅう」と読む漢字はどれ？ (pension (esp. public servant's) / a lord giving a land holding to a vassal)",
+  "stem": "「おんきゅう」と読む漢字はどれ？",
   "choices": [
    "困窮",
    "王宮",
@@ -8884,7 +8884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かさい」と読む漢字はどれ？ (conflagration / fire)",
+  "stem": "「かさい」と読む漢字はどれ？",
   "choices": [
    "加盟",
    "火災",
@@ -8904,7 +8904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょくたん」と読む漢字はどれ？ (extreme / extremity)",
+  "stem": "「きょくたん」と読む漢字はどれ？",
   "choices": [
    "驚嘆",
    "極端",
@@ -8924,7 +8924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゃくめい」と読む漢字はどれ？ (explanation / vindication)",
+  "stem": "「しゃくめい」と読む漢字はどれ？",
   "choices": [
    "克明",
    "釈明",
@@ -8944,7 +8944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かかん」と読む漢字はどれ？ (resolute / determined)",
+  "stem": "「かかん」と読む漢字はどれ？",
   "choices": [
    "図鑑",
    "果敢",
@@ -8964,7 +8964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ふりむく」と読む漢字はどれ？ (to turn one's face / to turn around)",
+  "stem": "「ふりむく」と読む漢字はどれ？",
   "choices": [
    "振り出す",
    "振り向く",
@@ -8984,7 +8984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「たかぶる」と読む漢字はどれ？ (to become aroused (of emotions, nerves, etc.) / to become excited)",
+  "stem": "「たかぶる」と読む漢字はどれ？",
   "choices": [
    "高ぶる",
    "兼ねる",
@@ -9004,7 +9004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くどう」と読む漢字はどれ？ (drive / driving (force))",
+  "stem": "「くどう」と読む漢字はどれ？",
   "choices": [
    "駆動",
    "供養",
@@ -9024,7 +9024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しんさ」と読む漢字はどれ？ (judging / inspection)",
+  "stem": "「しんさ」と読む漢字はどれ？",
   "choices": [
    "審査",
    "審理",
@@ -9044,7 +9044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あみだ」と読む漢字はどれ？ (Amitabha (Buddha) / Amida)",
+  "stem": "「あみだ」と読む漢字はどれ？",
   "choices": [
    "上がり",
    "あん摩",
@@ -9064,7 +9064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しっせき」と読む漢字はどれ？ (absconding / disappearance)",
+  "stem": "「しっせき」と読む漢字はどれ？",
   "choices": [
    "漆器",
    "失跡",
@@ -9084,7 +9084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「つなひき」と読む漢字はどれ？ (tug of war / forward puller (of a rickshaw))",
+  "stem": "「つなひき」と読む漢字はどれ？",
   "choices": [
    "綱引き",
    "切ない",
@@ -9104,7 +9104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「からて」と読む漢字はどれ？ (karate / being empty-handed)",
+  "stem": "「からて」と読む漢字はどれ？",
   "choices": [
    "ヶ月",
    "下肢",
@@ -9124,7 +9124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いんき」と読む漢字はどれ？ (gloomy / dismal)",
+  "stem": "「いんき」と読む漢字はどれ？",
   "choices": [
    "勲記",
    "陰気",
@@ -9144,7 +9144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くさく」と読む漢字はどれ？ (composing haiku poems)",
+  "stem": "「くさく」と読む漢字はどれ？",
   "choices": [
    "国策",
    "佳作",
@@ -9164,7 +9164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうにゅうどう」と読む漢字はどれ？ (limestone cave / limestone cavern)",
+  "stem": "「しょうにゅうどう」と読む漢字はどれ？",
   "choices": [
    "三重奏",
    "四重奏",
@@ -9184,7 +9184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しっかん」と読む漢字はどれ？ (disease / illness)",
+  "stem": "「しっかん」と読む漢字はどれ？",
   "choices": [
    "借款",
    "疾患",
@@ -9204,7 +9204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「やめる」と読む漢字はどれ？ (to resign / to retire)",
+  "stem": "「やめる」と読む漢字はどれ？",
   "choices": [
    "染める",
    "辞める",
@@ -9224,7 +9224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「みずびたし」と読む漢字はどれ？ (submersion / inundation)",
+  "stem": "「みずびたし」と読む漢字はどれ？",
   "choices": [
    "削り節",
    "及び腰",
@@ -9244,7 +9244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「つくす」と読む漢字はどれ？ (to use up / to exhaust)",
+  "stem": "「つくす」と読む漢字はどれ？",
   "choices": [
    "垂らす",
    "凝らす",
@@ -9264,7 +9264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうい」と読む漢字はどれ？ (threat / menace)",
+  "stem": "「きょうい」と読む漢字はどれ？",
   "choices": [
    "驚異",
    "脅威",
@@ -9284,7 +9284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あらっぽい」と読む漢字はどれ？ (wild / violent)",
+  "stem": "「あらっぽい」と読む漢字はどれ？",
   "choices": [
    "酸っぱい",
    "荒っぽい",
@@ -9304,7 +9304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぎんまく」と読む漢字はどれ？ ((projection) screen / the silver screen)",
+  "stem": "「ぎんまく」と読む漢字はどれ？",
   "choices": [
    "銀幕",
    "信託",
@@ -9324,7 +9324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しきてん」と読む漢字はどれ？ (ceremony / rites)",
+  "stem": "「しきてん」と読む漢字はどれ？",
   "choices": [
    "主審",
    "式典",
@@ -9364,7 +9364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おだやか」と読む漢字はどれ？ (calm / quiet)",
+  "stem": "「おだやか」と読む漢字はどれ？",
   "choices": [
    "淑やか",
    "穏やか",
@@ -9384,7 +9384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「すいしょう」と読む漢字はどれ？ ((rock) crystal / high purity quartz)",
+  "stem": "「すいしょう」と読む漢字はどれ？",
   "choices": [
    "外傷",
    "水晶",
@@ -9404,7 +9404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「わさび」と読む漢字はどれ？ (wasabi (Wasabia japonica) / Japanese horseradish)",
+  "stem": "「わさび」と読む漢字はどれ？",
   "choices": [
    "交尾",
    "冴え",
@@ -9424,7 +9424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうぎ」と読む漢字はどれ？ (narrow sense (e.g. of a word))",
+  "stem": "「きょうぎ」と読む漢字はどれ？",
   "choices": [
    "教義",
    "狭義",
@@ -9444,7 +9444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せいじゅく」と読む漢字はどれ？ (maturity / ripeness)",
+  "stem": "「せいじゅく」と読む漢字はどれ？",
   "choices": [
    "静粛",
    "成熟",
@@ -9464,7 +9464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いりゅう」と読む漢字はどれ？ (leaving behind (after death) / bequest)",
+  "stem": "「いりゅう」と読む漢字はどれ？",
   "choices": [
    "亜流",
    "遺留",
@@ -9484,7 +9484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さんか」と読む漢字はどれ？ (affiliated with / under jurisdiction of)",
+  "stem": "「さんか」と読む漢字はどれ？",
   "choices": [
    "参賀",
    "傘下",
@@ -9504,7 +9504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いちりづか」と読む漢字はどれ？ (milestone (1 ri apart))",
+  "stem": "「いちりづか」と読む漢字はどれ？",
   "choices": [
    "一里塚",
    "一概に",
@@ -9524,7 +9524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いし」と読む漢字はどれ？ (wishes of a deceased person / dying wish)",
+  "stem": "「いし」と読む漢字はどれ？",
   "choices": [
    "井戸",
    "遺志",
@@ -9544,7 +9544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「たかまる」と読む漢字はどれ？ (to rise / to swell)",
+  "stem": "「たかまる」と読む漢字はどれ？",
   "choices": [
    "兼ねる",
    "高ぶる",
@@ -9564,7 +9564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かけまわる」と読む漢字はどれ？ (to run around / to bustle about)",
+  "stem": "「かけまわる」と読む漢字はどれ？",
   "choices": [
    "駆け回る",
    "垣間見る",
@@ -9584,7 +9584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しきさい」と読む漢字はどれ？ (colour / color)",
+  "stem": "「しきさい」と読む漢字はどれ？",
   "choices": [
    "主宰",
    "主催",
@@ -9604,7 +9604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おろす」と読む漢字はどれ？ (to sell wholesale / to grate (e.g. vegetables))",
+  "stem": "「おろす」と読む漢字はどれ？",
   "choices": [
    "愚か",
    "卸す",
@@ -9624,7 +9624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くろまく」と読む漢字はどれ？ (black curtain / wirepuller)",
+  "stem": "「くろまく」と読む漢字はどれ？",
   "choices": [
    "黒幕",
    "黒松",
@@ -9644,7 +9644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「すいり」と読む漢字はどれ？ (reasoning / inference)",
+  "stem": "「すいり」と読む漢字はどれ？",
   "choices": [
    "推理",
    "推移",
@@ -9664,7 +9664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さんみゃく」と読む漢字はどれ？ (mountain range / mountain belt)",
+  "stem": "「さんみゃく」と読む漢字はどれ？",
   "choices": [
    "金脈",
    "人脈",
@@ -9684,7 +9684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さくぼう」と読む漢字はどれ？ (strategy / artifice)",
+  "stem": "「さくぼう」と読む漢字はどれ？",
   "choices": [
    "参謀",
    "錯綜",
@@ -9704,7 +9704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さんだん」と読む漢字はどれ？ (shot / buckshot)",
+  "stem": "「さんだん」と読む漢字はどれ？",
   "choices": [
    "懇談",
    "寸断",
@@ -9724,7 +9724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「すじ」と読む漢字はどれ？ (muscle / tendon)",
+  "stem": "「すじ」と読む漢字はどれ？",
   "choices": [
    "砂",
    "巣",
@@ -9744,7 +9744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きんみつ」と読む漢字はどれ？ (rigour / rigor)",
+  "stem": "「きんみつ」と読む漢字はどれ？",
   "choices": [
    "機密",
    "親密",
@@ -9764,7 +9764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゅうき」と読む漢字はどれ？ (small arms)",
+  "stem": "「じゅうき」と読む漢字はどれ？",
   "choices": [
    "獣医",
    "常軌",
@@ -9784,7 +9784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さんばし」と読む漢字はどれ？ (wharf / bridge)",
+  "stem": "「さんばし」と読む漢字はどれ？",
   "choices": [
    "三振",
    "蚕糸",
@@ -9804,7 +9804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かじゅう」と読む漢字はどれ？ (fruit juice)",
+  "stem": "「かじゅう」と読む漢字はどれ？",
   "choices": [
    "懐柔",
    "怪獣",
@@ -9824,7 +9824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おうぎ」と読む漢字はどれ？ (secret techniques (of an art or skill) / inner mysteries)",
+  "stem": "「おうぎ」と読む漢字はどれ？",
   "choices": [
    "広義",
    "往時",
@@ -9844,7 +9844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きんきゅう」と読む漢字はどれ？ (urgency / emergency)",
+  "stem": "「きんきゅう」と読む漢字はどれ？",
   "choices": [
    "恩給",
    "眼球",
@@ -9864,7 +9864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぬま」と読む漢字はどれ？ (marsh / swamp)",
+  "stem": "「ぬま」と読む漢字はどれ？",
   "choices": [
    "熊",
    "玉",
@@ -9884,7 +9884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かえんびん」と読む漢字はどれ？ (Molotov cocktail / petrol bomb)",
+  "stem": "「かえんびん」と読む漢字はどれ？",
   "choices": [
    "義援金",
    "却って",
@@ -9904,7 +9904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「たらす」と読む漢字はどれ？ (to dribble / to spill)",
+  "stem": "「たらす」と読む漢字はどれ？",
   "choices": [
    "凝らす",
    "焦らす",
@@ -9924,7 +9924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こげる」と読む漢字はどれ？ (to burn / to scorch)",
+  "stem": "「こげる」と読む漢字はどれ？",
   "choices": [
    "焦げる",
    "上げる",
@@ -9944,7 +9944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうどう」と読む漢字はどれ？ (impulse / urge)",
+  "stem": "「しょうどう」と読む漢字はどれ？",
   "choices": [
    "衝動",
    "焦燥",
@@ -9964,7 +9964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうがく」と読む漢字はどれ？ (astonishment / amazement)",
+  "stem": "「きょうがく」と読む漢字はどれ？",
   "choices": [
    "驚愕",
    "峡谷",
@@ -9984,7 +9984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぐちょく」と読む漢字はどれ？ (simple honesty / tactless frankness)",
+  "stem": "「ぐちょく」と読む漢字はどれ？",
   "choices": [
    "一翼",
    "一躍",
@@ -10004,7 +10004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さくいん」と読む漢字はどれ？ (index (in a book))",
+  "stem": "「さくいん」と読む漢字はどれ？",
   "choices": [
    "作戦",
    "作為",
@@ -10024,7 +10024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きんきょり」と読む漢字はどれ？ (short distance / close range)",
+  "stem": "「きんきょり」と読む漢字はどれ？",
   "choices": [
    "近距離",
    "縁切り",
@@ -10044,7 +10044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「やる」と読む漢字はどれ？ (to do / to undertake)",
+  "stem": "「やる」と読む漢字はどれ？",
   "choices": [
    "遣る",
    "凝る",
@@ -10064,7 +10064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こる」と読む漢字はどれ？ (to become stiff (of muscles) / to get absorbed in)",
+  "stem": "「こる」と読む漢字はどれ？",
   "choices": [
    "刈る",
    "依る",
@@ -10084,7 +10084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「がっぺいしょう」と読む漢字はどれ？ (complication)",
+  "stem": "「がっぺいしょう」と読む漢字はどれ？",
   "choices": [
    "自閉症",
    "後遺症",
@@ -10104,7 +10104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゅうい」と読む漢字はどれ？ (veterinarian / veterinary surgeon)",
+  "stem": "「じゅうい」と読む漢字はどれ？",
   "choices": [
    "受刑",
    "獣医",
@@ -10124,7 +10124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おしむ」と読む漢字はどれ？ (to spare / to grudge)",
+  "stem": "「おしむ」と読む漢字はどれ？",
   "choices": [
    "お絞り",
    "お辞儀",
@@ -10144,7 +10144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「むなしい」と読む漢字はどれ？ (empty / void)",
+  "stem": "「むなしい」と読む漢字はどれ？",
   "choices": [
    "厳しい",
    "虚しい",
@@ -10164,7 +10164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こらす」と読む漢字はどれ？ (to concentrate / to focus on)",
+  "stem": "「こらす」と読む漢字はどれ？",
   "choices": [
    "凝らす",
    "焦がす",
@@ -10184,7 +10184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かせん」と読む漢字はどれ？ (overhead power line / aerial wiring)",
+  "stem": "「かせん」と読む漢字はどれ？",
   "choices": [
    "家紋",
    "架線",
@@ -10204,7 +10204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いっそくとび」と読む漢字はどれ？ (one leap (i.e. skipping intermediate stages) / one jump)",
+  "stem": "「いっそくとび」と読む漢字はどれ？",
   "choices": [
    "一本釣り",
    "いち早く",
@@ -10224,7 +10224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せんぱく」と読む漢字はどれ？ (vessel / ship)",
+  "stem": "「せんぱく」と読む漢字はどれ？",
   "choices": [
    "先駆",
    "先輩",
@@ -10244,7 +10244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かりたてる」と読む漢字はどれ？ (to flush out (a hare, fox, etc.) / to drive out)",
+  "stem": "「かりたてる」と読む漢字はどれ？",
   "choices": [
    "取り掛かる",
    "取り入れる",
@@ -10264,7 +10264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おつ」と読む漢字はどれ？ ((the) second (party, rank, etc.) / B (grade))",
+  "stem": "「おつ」と読む漢字はどれ？",
   "choices": [
    "恩",
    "松",
@@ -10284,7 +10284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せっし」と読む漢字はどれ？ (Celsius / centigrade)",
+  "stem": "「せっし」と読む漢字はどれ？",
   "choices": [
    "一矢",
    "実施",
@@ -10304,7 +10304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じつじゅ」と読む漢字はどれ？ (actual demand / user demand)",
+  "stem": "「じつじゅ」と読む漢字はどれ？",
   "choices": [
    "叙述",
    "侍従",
@@ -10344,7 +10344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おしだまる」と読む漢字はどれ？ (to keep silent)",
+  "stem": "「おしだまる」と読む漢字はどれ？",
   "choices": [
    "仕留める",
    "押し黙る",
@@ -10364,7 +10364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いちおう」と読む漢字はどれ？ (more or less / though not quite satisfactorily)",
+  "stem": "「いちおう」と読む漢字はどれ？",
   "choices": [
    "一丁",
    "胃腸",
@@ -10384,7 +10384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「うまい」と読む漢字はどれ？ (khéo léo/khéo léo)",
+  "stem": "「うまい」と読む漢字はどれ？",
   "choices": [
    "受ける",
    "出会い",
@@ -10404,7 +10404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いなさく」と読む漢字はどれ？ (rice cultivation / rice crop)",
+  "stem": "「いなさく」と読む漢字はどれ？",
   "choices": [
    "一策",
    "遺作",
@@ -10424,7 +10424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「よこす」と読む漢字はどれ？ (to send / to forward)",
+  "stem": "「よこす」と読む漢字はどれ？",
   "choices": [
    "及ぼす",
    "垂らす",
@@ -10444,7 +10444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゅくず」と読む漢字はどれ？ (reduced drawing / miniature copy)",
+  "stem": "「しゅくず」と読む漢字はどれ？",
   "choices": [
    "縮図",
    "祝賀",
@@ -10464,7 +10464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かざる」と読む漢字はどれ？ (to decorate / to ornament)",
+  "stem": "「かざる」と読む漢字はどれ？",
   "choices": [
    "帰る",
    "刈る",
@@ -10484,7 +10484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かけあし」と読む漢字はどれ？ (running fast / double time)",
+  "stem": "「かけあし」と読む漢字はどれ？",
   "choices": [
    "掛ける",
    "会計士",
@@ -10504,7 +10504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぜせい」と読む漢字はどれ？ (sửa đổi/sửa đổi)",
+  "stem": "「ぜせい」と読む漢字はどれ？",
   "choices": [
    "姿勢",
    "全盛",
@@ -10524,7 +10524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「うぬぼれる」と読む漢字はどれ？ (to be conceited)",
+  "stem": "「うぬぼれる」と読む漢字はどれ？",
   "choices": [
    "奪い取る",
    "自惚れる",
@@ -10544,7 +10544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいこく」と読む漢字はどれ？ (valley (with a river running through it) / gorge)",
+  "stem": "「けいこく」と読む漢字はどれ？",
   "choices": [
    "契約",
    "戒告",
@@ -10564,7 +10564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あかし」と読む漢字はどれ？ (proof / evidence)",
+  "stem": "「あかし」と読む漢字はどれ？",
   "choices": [
    "茜",
    "足",
@@ -10584,7 +10584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゅほう」と読む漢字はどれ？ (main battery / main armament)",
+  "stem": "「しゅほう」と読む漢字はどれ？",
   "choices": [
    "種痘",
    "至宝",
@@ -10604,7 +10604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せいきゅう」と読む漢字はどれ？ (claim / demand)",
+  "stem": "「せいきゅう」と読む漢字はどれ？",
   "choices": [
    "盛況",
    "耐久",
@@ -10624,7 +10624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「にこみ」と読む漢字はどれ？ (stew / hodgepodge)",
+  "stem": "「にこみ」と読む漢字はどれ？",
   "choices": [
    "我が身",
    "寄越す",
@@ -10644,7 +10644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「すいげん」と読む漢字はどれ？ (source of river / fountainhead)",
+  "stem": "「すいげん」と読む漢字はどれ？",
   "choices": [
    "水源",
    "推薦",
@@ -10664,7 +10664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しばくさ」と読む漢字はどれ？ (lawn / sod)",
+  "stem": "「しばくさ」と読む漢字はどれ？",
   "choices": [
    "少佐",
    "審査",
@@ -10684,7 +10684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「うるおう」と読む漢字はどれ？ (to become moist / to be moistened)",
+  "stem": "「うるおう」と読む漢字はどれ？",
   "choices": [
    "潤す",
    "一応",
@@ -10704,7 +10704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くり」と読む漢字はどれ？ (Japanese chestnut (Castanea crenata))",
+  "stem": "「くり」と読む漢字はどれ？",
   "choices": [
    "栗",
    "句",
@@ -10724,7 +10724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しんせい」と読む漢字はどれ？ (holiness / sacredness)",
+  "stem": "「しんせい」と読む漢字はどれ？",
   "choices": [
    "申請",
    "侵害",
@@ -10744,7 +10744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おきなわ」と読む漢字はどれ？ (Okinawa (city, prefecture))",
+  "stem": "「おきなわ」と読む漢字はどれ？",
   "choices": [
    "押捺",
    "滝川",
@@ -10764,7 +10764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くりょ」と読む漢字はどれ？ (racking one's brains / worrying oneself)",
+  "stem": "「くりょ」と読む漢字はどれ？",
   "choices": [
    "苦慮",
    "思慮",
@@ -10784,7 +10784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おうだく」と読む漢字はどれ？ (consent / compliance)",
+  "stem": "「おうだく」と読む漢字はどれ？",
   "choices": [
    "応諾",
    "汚濁",
@@ -10804,7 +10804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さいほう」と読む漢字はどれ？ (sewing / needlework)",
+  "stem": "「さいほう」と読む漢字はどれ？",
   "choices": [
    "再興",
    "刑法",
@@ -10824,7 +10824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゅうけん」と読む漢字はどれ？ (bayonet / guns and swords)",
+  "stem": "「じゅうけん」と読む漢字はどれ？",
   "choices": [
    "銃剣",
    "充填",
@@ -10844,7 +10844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しんすい」と読む漢字はどれ？ (adoration / admiration)",
+  "stem": "「しんすい」と読む漢字はどれ？",
   "choices": [
    "侵害",
    "浸水",
@@ -10864,7 +10864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あかね」と読む漢字はどれ？ (madder (esp. Japanese madder, Rubia argyi) / madder (red color))",
+  "stem": "「あかね」と読む漢字はどれ？",
   "choices": [
    "鐘",
    "茜",
@@ -10884,7 +10884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せんざい」と読む漢字はどれ？ (potentiality / dormancy)",
+  "stem": "「せんざい」と読む漢字はどれ？",
   "choices": [
    "洗剤",
    "潜在",
@@ -10904,7 +10904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いちげき」と読む漢字はどれ？ (one blow / one hit)",
+  "stem": "「いちげき」と読む漢字はどれ？",
   "choices": [
    "一抹",
    "一撃",
@@ -10924,7 +10924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「がくたい」と読む漢字はどれ？ (band / orchestra)",
+  "stem": "「がくたい」と読む漢字はどれ？",
   "choices": [
    "悪態",
    "楽隊",
@@ -10944,7 +10944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「もと」と読む漢字はどれ？ (origin / source)",
+  "stem": "「もと」と読む漢字はどれ？",
   "choices": [
    "藻",
    "元",
@@ -10964,7 +10964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かわばた」と読む漢字はどれ？ (riverside / riverbank)",
+  "stem": "「かわばた」と読む漢字はどれ？",
   "choices": [
    "桑畑",
    "渇く",
@@ -10984,7 +10984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゅうじつ」と読む漢字はどれ？ (fullness / completeness)",
+  "stem": "「じゅうじつ」と読む漢字はどれ？",
   "choices": [
    "従事",
    "充実",
@@ -11004,7 +11004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「みおとり」と読む漢字はどれ？ (unfavourable comparison / unfavorable comparison)",
+  "stem": "「みおとり」と読む漢字はどれ？",
   "choices": [
    "お釣り",
    "大盛り",
@@ -11024,7 +11024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゃがいも」と読む漢字はどれ？ (potato (Solanum tuberosum))",
+  "stem": "「じゃがいも」と読む漢字はどれ？",
   "choices": [
    "生きがい",
    "さつま芋",
@@ -11044,7 +11044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうよう」と読む漢字はどれ？ ((understanding or appreciation of) culture / (one's) education)",
+  "stem": "「きょうよう」と読む漢字はどれ？",
   "choices": [
    "共闘",
    "共謀",
@@ -11064,7 +11064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ようやく」と読む漢字はどれ？ (finally / at last)",
+  "stem": "「ようやく」と読む漢字はどれ？",
   "choices": [
    "交錯",
    "一躍",
@@ -11084,7 +11084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「すれすれ」と読む漢字はどれ？ (grazing / skimming)",
+  "stem": "「すれすれ」と読む漢字はどれ？",
   "choices": [
    "擦れ擦れ",
    "澄み切る",
@@ -11104,7 +11104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゅんなん」と読む漢字はどれ？ (martyrdom)",
+  "stem": "「じゅんなん」と読む漢字はどれ？",
   "choices": [
    "殉難",
    "循環",
@@ -11124,7 +11124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きふく」と読む漢字はどれ？ (undulation / ups and downs)",
+  "stem": "「きふく」と読む漢字はどれ？",
   "choices": [
    "起伏",
    "危篤",
@@ -11144,7 +11144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かがやかす」と読む漢字はどれ？ (to light up / to brighten)",
+  "stem": "「かがやかす」と読む漢字はどれ？",
   "choices": [
    "輝かす",
    "掛かる",
@@ -11164,7 +11164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゅうぎいん」と読む漢字はどれ？ (House of Representatives (lower house of the National Diet of Japan))",
+  "stem": "「しゅうぎいん」と読む漢字はどれ？",
   "choices": [
    "上手い",
    "衆議院",
@@ -11184,7 +11184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「がいさい」と読む漢字はどれ？ (foreign loan / foreign debt)",
+  "stem": "「がいさい」と読む漢字はどれ？",
   "choices": [
    "外債",
    "制裁",
@@ -11204,7 +11204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうちくばい」と読む漢字はどれ？ (pine, bamboo and plum (an auspicious grouping) / high, middle and low (ranking))",
+  "stem": "「しょうちくばい」と読む漢字はどれ？",
   "choices": [
    "松竹梅",
    "消息筋",
@@ -11224,7 +11224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おそう」と読む漢字はどれ？ (to attack / to assail)",
+  "stem": "「おそう」と読む漢字はどれ？",
   "choices": [
    "沿う",
    "襲う",
@@ -11244,7 +11244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いつだつ」と読む漢字はどれ？ (deviation / departure)",
+  "stem": "「いつだつ」と読む漢字はどれ？",
   "choices": [
    "一徹",
    "一喝",
@@ -11264,7 +11264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おす」と読む漢字はどれ？ (to push / to thrust)",
+  "stem": "「おす」と読む漢字はどれ？",
   "choices": [
    "卸す",
    "押す",
@@ -11284,7 +11284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうげん」と読む漢字はどれ？ (testimony / (verbal) evidence)",
+  "stem": "「しょうげん」と読む漢字はどれ？",
   "choices": [
    "傷心",
    "証言",
@@ -11304,7 +11304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゃくほう」と読む漢字はどれ？ (release / liberation)",
+  "stem": "「しゃくほう」と読む漢字はどれ？",
   "choices": [
    "釈放",
    "主砲",
@@ -11324,7 +11324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かへい」と読む漢字はどれ？ (money / currency)",
+  "stem": "「かへい」と読む漢字はどれ？",
   "choices": [
    "家系",
    "貨幣",
@@ -11344,7 +11344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいばつ」と読む漢字はどれ？ ((criminal) punishment / penalty)",
+  "stem": "「けいばつ」と読む漢字はどれ？",
   "choices": [
    "刑罰",
    "体罰",
@@ -11364,7 +11364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゃっかん」と読む漢字はどれ？ (loan (esp. between governments))",
+  "stem": "「しゃっかん」と読む漢字はどれ？",
   "choices": [
    "借款",
    "疾患",
@@ -11384,7 +11384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ざひょうじく」と読む漢字はどれ？ (coordinate axis)",
+  "stem": "「ざひょうじく」と読む漢字はどれ？",
   "choices": [
    "座標軸",
    "十字架",
@@ -11404,7 +11404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「うるおい」と読む漢字はどれ？ (moisture / damp)",
+  "stem": "「うるおい」と読む漢字はどれ？",
   "choices": [
    "潤い",
    "潤す",
@@ -11424,7 +11424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「すばこ」と読む漢字はどれ？ (birdhouse / nest box)",
+  "stem": "「すばこ」と読む漢字はどれ？",
   "choices": [
    "巣箱",
    "一顧",
@@ -11444,7 +11444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぜんじ」と読む漢字はどれ？ (gradually / slowly)",
+  "stem": "「ぜんじ」と読む漢字はどれ？",
   "choices": [
    "全裸",
    "前駆",
@@ -11464,7 +11464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぎゃくたい」と読む漢字はどれ？ (abuse / ill-treatment)",
+  "stem": "「ぎゃくたい」と読む漢字はどれ？",
   "choices": [
    "悪態",
    "虐待",
@@ -11484,7 +11484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「まつばやし」と読む漢字はどれ？ (pine forest)",
+  "stem": "「まつばやし」と読む漢字はどれ？",
   "choices": [
    "松林",
    "桟橋",
@@ -11524,7 +11524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょくりょう」と読む漢字はどれ？ (food (esp. staple food such as rice or wheat) / provisions)",
+  "stem": "「しょくりょう」と読む漢字はどれ？",
   "choices": [
    "食糧",
    "嘱望",
@@ -11544,7 +11544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぜんえい」と読む漢字はどれ？ (advance guard / vanguard)",
+  "stem": "「ぜんえい」と読む漢字はどれ？",
   "choices": [
    "全廃",
    "前衛",
@@ -11564,7 +11564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいご」と読む漢字はどれ？ (bodyguard / escort)",
+  "stem": "「けいご」と読む漢字はどれ？",
   "choices": [
    "刑事",
    "介護",
@@ -11584,7 +11584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けわしい」と読む漢字はどれ？ (precipitous / rugged)",
+  "stem": "「けわしい」と読む漢字はどれ？",
   "choices": [
    "厳しい",
    "嬉しい",
@@ -11604,7 +11604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かりとる」と読む漢字はどれ？ (to mow / to reap)",
+  "stem": "「かりとる」と読む漢字はどれ？",
   "choices": [
    "やり取り",
    "刈り込む",
@@ -11624,7 +11624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいじばん」と読む漢字はどれ？ (bulletin board / display board)",
+  "stem": "「けいじばん」と読む漢字はどれ？",
   "choices": [
    "けが人",
    "太鼓判",
@@ -11644,7 +11644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いっとうりょうだん」と読む漢字はどれ？ (cutting in two with a single stroke / taking decisive action)",
+  "stem": "「いっとうりょうだん」と読む漢字はどれ？",
   "choices": [
    "一喜一憂",
    "一刀両断",
@@ -11664,7 +11664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「がいかん」と読む漢字はどれ？ (general view / outline)",
+  "stem": "「がいかん」と読む漢字はどれ？",
   "choices": [
    "概観",
    "凱旋",
@@ -11684,7 +11684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いる」と読む漢字はどれ？ (to shoot (an arrow, bolt, dart, etc.) / to hit (a target))",
+  "stem": "「いる」と読む漢字はどれ？",
   "choices": [
    "凝る",
    "射る",
@@ -11704,7 +11704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さしかかる」と読む漢字はどれ？ (to come near (to) / to approach)",
+  "stem": "「さしかかる」と読む漢字はどれ？",
   "choices": [
    "差し控える",
    "取り掛かる",
@@ -11724,7 +11724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おさまる」と読む漢字はどれ？ (to fit into (a box, frame, category, etc.) / to be contained within)",
+  "stem": "「おさまる」と読む漢字はどれ？",
   "choices": [
    "収まる",
    "冴える",
@@ -11744,7 +11744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しのぶ」と読む漢字はどれ？ (to recollect / to remember)",
+  "stem": "「しのぶ」と読む漢字はどれ？",
   "choices": [
    "主義",
    "偲ぶ",
@@ -11764,7 +11764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おうとつ」と読む漢字はどれ？ (unevenness / bumpiness)",
+  "stem": "「おうとつ」と読む漢字はどれ？",
   "choices": [
    "争奪",
    "押捺",
@@ -11784,7 +11784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そつい」と読む漢字はどれ？ (prosecution / indictment)",
+  "stem": "「そつい」と読む漢字はどれ？",
   "choices": [
    "訴追",
    "創意",
@@ -11804,7 +11804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くりかえし」と読む漢字はどれ？ (repetition / repeat)",
+  "stem": "「くりかえし」と読む漢字はどれ？",
   "choices": [
    "盛り返す",
    "繰り返す",
@@ -11824,7 +11824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かや」と読む漢字はどれ？ (grass used for thatching / sedge used for thatching)",
+  "stem": "「かや」と読む漢字はどれ？",
   "choices": [
    "亀",
    "傘",
@@ -11844,7 +11844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かくぎ」と読む漢字はどれ？ (cabinet meeting)",
+  "stem": "「かくぎ」と読む漢字はどれ？",
   "choices": [
    "稼ぎ",
    "架空",
@@ -11864,7 +11864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じんえい」と読む漢字はどれ？ (camp (supporters of a doctrine, party, etc.) / faction (of a party))",
+  "stem": "「じんえい」と読む漢字はどれ？",
   "choices": [
    "陣営",
    "人災",
@@ -11884,7 +11884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きんこう」と読む漢字はどれ？ (balance / equilibrium)",
+  "stem": "「きんこう」と読む漢字はどれ？",
   "choices": [
    "先攻",
    "亀甲",
@@ -11904,7 +11904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「へこむ」と読む漢字はどれ？ (to be dented / to be indented)",
+  "stem": "「へこむ」と読む漢字はどれ？",
   "choices": [
    "凹む",
    "事項",
@@ -11924,7 +11924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「もとちょう」と読む漢字はどれ？ (ledger)",
+  "stem": "「もとちょう」と読む漢字はどれ？",
   "choices": [
    "傾聴",
    "一丁",
@@ -11944,7 +11944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しっぽ」と読む漢字はどれ？ (tail (of an animal) / tail end)",
+  "stem": "「しっぽ」と読む漢字はどれ？",
   "choices": [
    "漆器",
    "質素",
@@ -11964,7 +11964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おうなつ」と読む漢字はどれ？ (stamping / impressing)",
+  "stem": "「おうなつ」と読む漢字はどれ？",
   "choices": [
    "凹凸",
    "押捺",
@@ -11984,7 +11984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいぞく」と読む漢字はどれ？ (continuation / continuance)",
+  "stem": "「けいぞく」と読む漢字はどれ？",
   "choices": [
    "海賊",
    "渓谷",
@@ -12004,7 +12004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいろ」と読む漢字はどれ？ (course / route)",
+  "stem": "「けいろ」と読む漢字はどれ？",
   "choices": [
    "啓示",
    "刑事",
@@ -12024,7 +12024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぜんく」と読む漢字はどれ？ (outrider (person riding horseback in the lead position of a cavalcade) / outriding)",
+  "stem": "「ぜんく」と読む漢字はどれ？",
   "choices": [
    "前駆",
    "全裸",
@@ -12044,7 +12044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せったい」と読む漢字はどれ？ (entertainment (of guests; esp. in the corporate world) / treating (to food and drinks))",
+  "stem": "「せったい」と読む漢字はどれ？",
   "choices": [
    "実態",
    "接待",
@@ -12064,7 +12064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいきちょう」と読む漢字はどれ？ (Economic Planning Agency (1955-2001))",
+  "stem": "「けいきちょう」と読む漢字はどれ？",
   "choices": [
    "宮内庁",
    "経企庁",
@@ -12084,7 +12084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きりはなす」と読む漢字はどれ？ (to cut off (from) / to separate)",
+  "stem": "「きりはなす」と読む漢字はどれ？",
   "choices": [
    "切り盛り",
    "引き離す",
@@ -12104,7 +12104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ゆいごん」と読む漢字はどれ？ (will / testament)",
+  "stem": "「ゆいごん」と読む漢字はどれ？",
   "choices": [
    "介護",
    "代弁",
@@ -12124,7 +12124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あいとう」と読む漢字はどれ？ (condolence / regret)",
+  "stem": "「あいとう」と読む漢字はどれ？",
   "choices": [
    "出納",
    "哀悼",
@@ -12144,7 +12144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せっそく」と読む漢字はどれ？ (rough-and-ready / knocked-up)",
+  "stem": "「せっそく」と読む漢字はどれ？",
   "choices": [
    "一刻",
    "切迫",
@@ -12164,7 +12164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「およぶ」と読む漢字はどれ？ (to reach / to amount to)",
+  "stem": "「およぶ」と読む漢字はどれ？",
   "choices": [
    "及ぶ",
    "今宵",
@@ -12184,7 +12184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゅうしん」と読む漢字はどれ？ (going to bed / retiring (for the night))",
+  "stem": "「しゅうしん」と読む漢字はどれ？",
   "choices": [
    "休診",
    "就寝",
@@ -12204,7 +12204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんすい」と読む漢字はどれ？ (successful execution / accomplishment)",
+  "stem": "「かんすい」と読む漢字はどれ？",
   "choices": [
    "冠水",
    "元帥",
@@ -12224,7 +12224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「げきたい」と読む漢字はどれ？ (repulse / repelling (e.g. the enemy))",
+  "stem": "「げきたい」と読む漢字はどれ？",
   "choices": [
    "激励",
    "撃墜",
@@ -12244,7 +12244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あいご」と読む漢字はどれ？ (protection / tender care)",
+  "stem": "「あいご」と読む漢字はどれ？",
   "choices": [
    "囲碁",
    "最後",
@@ -12264,7 +12264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「げんきん」と読む漢字はどれ？ (strict prohibition / ban)",
+  "stem": "「げんきん」と読む漢字はどれ？",
   "choices": [
    "厳禁",
    "原審",
@@ -12284,7 +12284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あねったい」と読む漢字はどれ？ (subtropics)",
+  "stem": "「あねったい」と読む漢字はどれ？",
   "choices": [
    "愚連隊",
    "亜熱帯",
@@ -12304,7 +12304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょみん」と読む漢字はどれ？ (common people / ordinary people)",
+  "stem": "「しょみん」と読む漢字はどれ？",
   "choices": [
    "主審",
    "植民",
@@ -12324,7 +12324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいよう」と読む漢字はどれ？ (hoisting (e.g. a flag) / raising)",
+  "stem": "「けいよう」と読む漢字はどれ？",
   "choices": [
    "掲揚",
    "兼用",
@@ -12344,7 +12344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けんそん」と読む漢字はどれ？ (modesty / humility)",
+  "stem": "「けんそん」と読む漢字はどれ？",
   "choices": [
    "謙遜",
    "兼任",
@@ -12364,7 +12364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かいてい」と読む漢字はどれ？ (court session / trial)",
+  "stem": "「かいてい」と読む漢字はどれ？",
   "choices": [
    "開廷",
    "大抵",
@@ -12384,7 +12384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「げんぎ」と読む漢字はどれ？ (original meaning)",
+  "stem": "「げんぎ」と読む漢字はどれ？",
   "choices": [
    "原簿",
    "信義",
@@ -12404,7 +12404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そち」と読む漢字はどれ？ (measure / step)",
+  "stem": "「そち」と読む漢字はどれ？",
   "choices": [
    "愚痴",
    "沿う",
@@ -12424,7 +12424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんぶ」と読む漢字はどれ？ (management / (executive) staff)",
+  "stem": "「かんぶ」と読む漢字はどれ？",
   "choices": [
    "幹部",
    "喚起",
@@ -12444,7 +12444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうそくすじ」と読む漢字はどれ？ (informed circles)",
+  "stem": "「しょうそくすじ」と読む漢字はどれ？",
   "choices": [
    "消息筋",
    "松竹梅",
@@ -12464,7 +12464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かめ」と読む漢字はどれ？ (tortoise / turtle)",
+  "stem": "「かめ」と読む漢字はどれ？",
   "choices": [
    "垣",
    "亀",
@@ -12484,7 +12484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いっち」と読む漢字はどれ？ (agreement / accord)",
+  "stem": "「いっち」と読む漢字はどれ？",
   "choices": [
    "一致",
    "一矢",
@@ -12504,7 +12504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょちょう」と読む漢字はどれ？ (menarche / first menstruation)",
+  "stem": "「しょちょう」と読む漢字はどれ？",
   "choices": [
    "初潮",
    "慎重",
@@ -12524,7 +12524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おんし」と読む漢字はどれ？ (teacher (to whom one owes a debt of gratitude) / mentor)",
+  "stem": "「おんし」と読む漢字はどれ？",
   "choices": [
    "恩師",
    "恩赦",
@@ -12544,7 +12544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぐち」と読む漢字はどれ？ (idle complaint / grumble)",
+  "stem": "「ぐち」と読む漢字はどれ？",
   "choices": [
    "措置",
    "太刀",
@@ -12564,7 +12564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゅうそ」と読む漢字はどれ？ (bromine (Br))",
+  "stem": "「しゅうそ」と読む漢字はどれ？",
   "choices": [
    "臭素",
    "宗祖",
@@ -12584,7 +12584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そじょう」と読む漢字はどれ？ (petition / complaint)",
+  "stem": "「そじょう」と読む漢字はどれ？",
   "choices": [
    "訴状",
    "施錠",
@@ -12604,7 +12604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いっしゅん」と読む漢字はどれ？ (instant / moment)",
+  "stem": "「いっしゅん」と読む漢字はどれ？",
   "choices": [
    "一瞬",
    "一寸",
@@ -12624,7 +12624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゅうらい」と読む漢字はどれ？ (up to now / so far)",
+  "stem": "「じゅうらい」と読む漢字はどれ？",
   "choices": [
    "従来",
    "渋滞",
@@ -12644,7 +12644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「がっち」と読む漢字はどれ？ (agreement / concurrence)",
+  "stem": "「がっち」と読む漢字はどれ？",
   "choices": [
    "合致",
    "雅致",
@@ -12664,7 +12664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょくばい」と読む漢字はどれ？ (catalyst)",
+  "stem": "「しょくばい」と読む漢字はどれ？",
   "choices": [
    "処刑",
    "傷兵",
@@ -12684,7 +12684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうさく」と読む漢字はどれ？ (bad harvest / poor crop)",
+  "stem": "「きょうさく」と読む漢字はどれ？",
   "choices": [
    "供託",
    "共催",
@@ -12704,7 +12704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゅうてん」と読む漢字はどれ？ (filling (up) / replenishing)",
+  "stem": "「じゅうてん」と読む漢字はどれ？",
   "choices": [
    "充電",
    "従軍",
@@ -12724,7 +12724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かそ」と読む漢字はどれ？ (underpopulation / low population density)",
+  "stem": "「かそ」と読む漢字はどれ？",
   "choices": [
    "下肢",
    "且つ",
@@ -12744,7 +12744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あくじゅんかん」と読む漢字はどれ？ (vicious circle / vicious cycle)",
+  "stem": "「あくじゅんかん」と読む漢字はどれ？",
   "choices": [
    "悪循環",
    "準じる",
@@ -12764,7 +12764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あらすじ」と読む漢字はどれ？ (outline / summary)",
+  "stem": "「あらすじ」と読む漢字はどれ？",
   "choices": [
    "粗筋",
    "家筋",
@@ -12784,7 +12784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いっきょ」と読む漢字はどれ？ (one effort / one action)",
+  "stem": "「いっきょ」と読む漢字はどれ？",
   "choices": [
    "依拠",
    "一挙",
@@ -12804,7 +12804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうべん」と読む漢字はどれ？ (insisting (unreasonably) / obstinate insistence)",
+  "stem": "「きょうべん」と読む漢字はどれ？",
   "choices": [
    "杏林",
    "強弁",
@@ -12824,7 +12824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そうさく」と読む漢字はどれ？ (search (esp. for someone or something missing) / manhunt)",
+  "stem": "「そうさく」と読む漢字はどれ？",
   "choices": [
    "捜索",
    "総督",
@@ -12844,7 +12844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうちゅう」と読む漢字はどれ？ (in the hand / (something) easily manipulated)",
+  "stem": "「しょうちゅう」と読む漢字はどれ？",
   "choices": [
    "傷病",
    "象徴",
@@ -12864,7 +12864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あかい」と読む漢字はどれ？ (red / crimson)",
+  "stem": "「あかい」と読む漢字はどれ？",
   "choices": [
    "赤い",
    "厚い",
@@ -12884,7 +12884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さきゅう」と読む漢字はどれ？ (sand dune / sand hill)",
+  "stem": "「さきゅう」と読む漢字はどれ？",
   "choices": [
    "子宮",
    "砂丘",
@@ -12904,7 +12904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しか」と読む漢字はどれ？ (deer (esp. the sika deer, Cervus nippon) / cervid)",
+  "stem": "「しか」と読む漢字はどれ？",
   "choices": [
    "汁",
    "鹿",
@@ -12924,7 +12924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいてき」と読む漢字はどれ？ (horn / alarm)",
+  "stem": "「けいてき」と読む漢字はどれ？",
   "choices": [
    "警笛",
    "大敵",
@@ -12944,7 +12944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しぶがき」と読む漢字はどれ？ (astringent persimmon)",
+  "stem": "「しぶがき」と読む漢字はどれ？",
   "choices": [
    "渋柿",
    "人垣",
@@ -12964,7 +12964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かいこ」と読む漢字はどれ？ (recollecting / reminiscing)",
+  "stem": "「かいこ」と読む漢字はどれ？",
   "choices": [
    "懐古",
    "回顧",
@@ -12984,7 +12984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんぎょう」と読む漢字はどれ？ ((encouragement of) industry)",
+  "stem": "「かんぎょう」と読む漢字はどれ？",
   "choices": [
    "勘定",
    "冠状",
@@ -13004,7 +13004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「えしゃく」と読む漢字はどれ？ (slight bow (as a greeting or sign of gratitude) / nod)",
+  "stem": "「えしゃく」と読む漢字はどれ？",
   "choices": [
    "侯爵",
    "会釈",
@@ -13024,7 +13024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こがい」と読む漢字はどれ？ (rearing from infancy / training from an early age (e.g. an apprentice))",
+  "stem": "「こがい」と読む漢字はどれ？",
   "choices": [
    "子飼い",
    "焦がす",
@@ -13044,7 +13044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せいたん」と読む漢字はどれ？ (birth (esp. of a famous person) / nativity)",
+  "stem": "「せいたん」と読む漢字はどれ？",
   "choices": [
    "生誕",
    "先端",
@@ -13064,7 +13064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうほん」と読む漢字はどれ？ (excerpt / abridgment)",
+  "stem": "「しょうほん」と読む漢字はどれ？",
   "choices": [
    "抄本",
    "傷心",
@@ -13084,7 +13084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「げんしかく」と読む漢字はどれ？ (nucleus / atomic nucleus)",
+  "stem": "「げんしかく」と読む漢字はどれ？",
   "choices": [
    "原子核",
    "宜しく",
@@ -13104,7 +13104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「げんしゅく」と読む漢字はどれ？ (grave / solemn)",
+  "stem": "「げんしゅく」と読む漢字はどれ？",
   "choices": [
    "伸縮",
    "厳守",
@@ -13124,7 +13124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ゆきどけ」と読む漢字はどれ？ (thawing of snow / thaw)",
+  "stem": "「ゆきどけ」と読む漢字はどれ？",
   "choices": [
    "尽きる",
    "戸惑い",
@@ -13144,7 +13144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ごうぞく」と読む漢字はどれ？ (powerful family / powerful clan)",
+  "stem": "「ごうぞく」と読む漢字はどれ？",
   "choices": [
    "交錯",
    "世俗",
@@ -13164,7 +13164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょくみん」と読む漢字はどれ？ (colonization / colonisation)",
+  "stem": "「しょくみん」と読む漢字はどれ？",
   "choices": [
    "償還",
    "庶民",
@@ -13184,7 +13184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぜつみょう」と読む漢字はどれ？ (exquisite / superb)",
+  "stem": "「ぜつみょう」と読む漢字はどれ？",
   "choices": [
    "絶妙",
    "功名",
@@ -13204,7 +13204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「すいてい」と読む漢字はどれ？ (presumption / assumption)",
+  "stem": "「すいてい」と読む漢字はどれ？",
   "choices": [
    "大抵",
    "推定",
@@ -13224,7 +13224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かぶと」と読む漢字はどれ？ (helmet (of a warrior) / headpiece)",
+  "stem": "「かぶと」と読む漢字はどれ？",
   "choices": [
    "兜",
    "亀",
@@ -13244,7 +13244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ほどこす」と読む漢字はどれ？ (to give (time, money, goods) / to donate)",
+  "stem": "「ほどこす」と読む漢字はどれ？",
   "choices": [
    "脅す",
    "施し",
@@ -13264,7 +13264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かしかん」と読む漢字はどれ？ (non-commissioned officer / petty officer)",
+  "stem": "「かしかん」と読む漢字はどれ？",
   "choices": [
    "下士官",
    "掛かる",
@@ -13284,7 +13284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ごうせつ」と読む漢字はどれ？ (tremendous snowfall / heavy snow)",
+  "stem": "「ごうせつ」と読む漢字はどれ？",
   "choices": [
    "強奪",
    "創設",
@@ -13304,7 +13304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいざいきかくちょう」と読む漢字はどれ？ (Economic Planning Agency (1955-2001))",
+  "stem": "「けいざいきかくちょう」と読む漢字はどれ？",
   "choices": [
    "泣き崩れる",
    "経済企画庁",
@@ -13324,7 +13324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「たずねる」と読む漢字はどれ？ (to ask / to enquire)",
+  "stem": "「たずねる」と読む漢字はどれ？",
   "choices": [
    "助ける",
    "垂れる",
@@ -13344,7 +13344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「にわとり」と読む漢字はどれ？ (chicken (Gallus gallus domesticus) / domestic chicken)",
+  "stem": "「にわとり」と読む漢字はどれ？",
   "choices": [
    "兜",
    "鶏",
@@ -13364,7 +13364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「げんかん」と読む漢字はどれ？ (entrance / front door)",
+  "stem": "「げんかん」と読む漢字はどれ？",
   "choices": [
    "印鑑",
    "厳寒",
@@ -13384,7 +13384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こじ」と読む漢字はどれ？ (orphan / person without friends)",
+  "stem": "「こじ」と読む漢字はどれ？",
   "choices": [
    "誇示",
    "孤児",
@@ -13404,7 +13404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんそう」と読む漢字はどれ？ (hearty send-off)",
+  "stem": "「かんそう」と読む漢字はどれ？",
   "choices": [
    "歓送",
    "喧騒",
@@ -13424,7 +13424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぎそく」と読む漢字はどれ？ (artificial leg)",
+  "stem": "「ぎそく」と読む漢字はどれ？",
   "choices": [
    "義足",
    "疑惑",
@@ -13444,7 +13444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けいきんぞく」と読む漢字はどれ？ (light metal)",
+  "stem": "「けいきんぞく」と読む漢字はどれ？",
   "choices": [
    "重金属",
    "経企庁",
@@ -13464,7 +13464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「すばらしい」と読む漢字はどれ？ (wonderful / splendid)",
+  "stem": "「すばらしい」と読む漢字はどれ？",
   "choices": [
    "忌まわしい",
    "素晴らしい",
@@ -13484,7 +13484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうとつ」と読む漢字はどれ？ (collision / crash)",
+  "stem": "「しょうとつ」と読む漢字はどれ？",
   "choices": [
    "衝突",
    "上棟",
@@ -13504,7 +13504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かきね」と読む漢字はどれ？ (hedge / fence)",
+  "stem": "「かきね」と読む漢字はどれ？",
   "choices": [
    "下肢",
    "ヶ月",
@@ -13524,7 +13524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「げんえい」と読む漢字はどれ？ (phantom / vision)",
+  "stem": "「げんえい」と読む漢字はどれ？",
   "choices": [
    "兼営",
    "幻影",
@@ -13544,7 +13544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かれい」と読む漢字はどれ？ (lộng lẫy/hoành tráng)",
+  "stem": "「かれい」と読む漢字はどれ？",
   "choices": [
    "加盟",
    "家系",
@@ -13564,7 +13564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せつり」と読む漢字はどれ？ (laws (of nature) / (divine) providence)",
+  "stem": "「せつり」と読む漢字はどれ？",
   "choices": [
    "摂理",
    "千里",
@@ -13584,7 +13584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「わかめ」と読む漢字はどれ？ (wakame (species of edible brown seaweed, Undaria pinnatifida))",
+  "stem": "「わかめ」と読む漢字はどれ？",
   "choices": [
    "企画",
    "且つ",
@@ -13604,7 +13604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「つぐない」と読む漢字はどれ？ (recompense / indemnity)",
+  "stem": "「つぐない」と読む漢字はどれ？",
   "choices": [
    "使い",
    "圏内",
@@ -13624,7 +13624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「にぎりしめる」と読む漢字はどれ？ (to grasp tightly)",
+  "stem": "「にぎりしめる」と読む漢字はどれ？",
   "choices": [
    "取り締まる",
    "降りしきる",
@@ -13644,7 +13644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けん」と読む漢字はどれ？ (sword (esp. a large, double-edged one) / blade)",
+  "stem": "「けん」と読む漢字はどれ？",
   "choices": [
    "兼",
    "勘",
@@ -13664,7 +13664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「つくろう」と読む漢字はどれ？ (to mend / to patch up)",
+  "stem": "「つくろう」と読む漢字はどれ？",
   "choices": [
    "使う",
    "供養",
@@ -13684,7 +13684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こごう」と読む漢字はどれ？ (veteran / old-timer)",
+  "stem": "「こごう」と読む漢字はどれ？",
   "choices": [
    "小僧",
    "皇后",
@@ -13704,7 +13704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そしき」と読む漢字はどれ？ (organization / organisation)",
+  "stem": "「そしき」と読む漢字はどれ？",
   "choices": [
    "士気",
    "座敷",
@@ -13724,7 +13724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さくさん」と読む漢字はどれ？ (acetic acid)",
+  "stem": "「さくさん」と読む漢字はどれ？",
   "choices": [
    "核酸",
    "作戦",
@@ -13744,7 +13744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あさせ」と読む漢字はどれ？ (shoal / shallows)",
+  "stem": "「あさせ」と読む漢字はどれ？",
   "choices": [
    "亜鉛",
    "仰ぐ",
@@ -13764,7 +13764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かためる」と読む漢字はどれ？ (to harden / to freeze)",
+  "stem": "「かためる」と読む漢字はどれ？",
   "choices": [
    "叶える",
    "固める",
@@ -13784,7 +13784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こがら」と読む漢字はどれ？ (small build / small stature)",
+  "stem": "「こがら」と読む漢字はどれ？",
   "choices": [
    "小柄",
    "図柄",
@@ -13804,7 +13804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しんせん」と読む漢字はどれ？ (fresh / new)",
+  "stem": "「しんせん」と読む漢字はどれ？",
   "choices": [
    "侵犯",
    "原潜",
@@ -13824,7 +13824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そうがんきょう」と読む漢字はどれ？ (binoculars / field glasses)",
+  "stem": "「そうがんきょう」と読む漢字はどれ？",
   "choices": [
    "双眼鏡",
    "枢機卿",
@@ -13844,7 +13844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぎまい」と読む漢字はどれ？ (sister-in-law (spouse's younger sister or younger brother's wife) / younger stepsister)",
+  "stem": "「ぎまい」と読む漢字はどれ？",
   "choices": [
    "義妹",
    "偽名",
@@ -13864,7 +13864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ごうべん」と読む漢字はどれ？ (joint management / pool)",
+  "stem": "「ごうべん」と読む漢字はどれ？",
   "choices": [
    "抗弁",
    "剛健",
@@ -13884,7 +13884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんさつ」と読む漢字はどれ？ (inspection / inspector)",
+  "stem": "「かんさつ」と読む漢字はどれ？",
   "choices": [
    "管轄",
    "惨殺",
@@ -13904,7 +13904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そうしゃ」と読む漢字はどれ？ (instrumentalist / player)",
+  "stem": "「そうしゃ」と読む漢字はどれ？",
   "choices": [
    "巧者",
    "奏者",
@@ -13924,7 +13924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せきはい」と読む漢字はどれ？ (regrettable defeat / defeat by a narrow margin)",
+  "stem": "「せきはい」と読む漢字はどれ？",
   "choices": [
    "積載",
    "脊髄",
@@ -13944,7 +13944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぎょくろ」と読む漢字はどれ？ (high-quality green tea / jewel-like dewdrop)",
+  "stem": "「ぎょくろ」と読む漢字はどれ？",
   "choices": [
    "凝固",
    "玉露",
@@ -13964,7 +13964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かだん」と読む漢字はどれ？ (poetry circles)",
+  "stem": "「かだん」と読む漢字はどれ？",
   "choices": [
    "歌壇",
    "家紋",
@@ -13984,7 +13984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぜつえん」と読む漢字はどれ？ (breaking off relations (with) / severing one's connections (with))",
+  "stem": "「ぜつえん」と読む漢字はどれ？",
   "choices": [
    "絶縁",
    "亜鉛",
@@ -14004,7 +14004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じゅうぞく」と読む漢字はどれ？ (subordination / dependency)",
+  "stem": "「じゅうぞく」と読む漢字はどれ？",
   "choices": [
    "従属",
    "儒学",
@@ -14024,7 +14024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゅくしゃ」と読む漢字はどれ？ (lodging (house) / accommodation)",
+  "stem": "「しゅくしゃ」と読む漢字はどれ？",
   "choices": [
    "宿舎",
    "縮尺",
@@ -14044,7 +14044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しりょく」と読む漢字はどれ？ (eyesight / vision)",
+  "stem": "「しりょく」と読む漢字はどれ？",
   "choices": [
    "思慮",
    "飼料",
@@ -14064,7 +14064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せんこう」と読む漢字はどれ？ (batting first)",
+  "stem": "「せんこう」と読む漢字はどれ？",
   "choices": [
    "先攻",
    "選考",
@@ -14084,7 +14084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんこう」と読む漢字はどれ？ (decisive action / going through with)",
+  "stem": "「かんこう」と読む漢字はどれ？",
   "choices": [
    "敢行",
    "信仰",
@@ -14104,7 +14104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いでん」と読む漢字はどれ？ (heredity / (genetic) inheritance)",
+  "stem": "「いでん」と読む漢字はどれ？",
   "choices": [
    "威信",
    "威厳",
@@ -14124,7 +14124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゅうろう」と読む漢字はどれ？ (working / being employed)",
+  "stem": "「しゅうろう」と読む漢字はどれ？",
   "choices": [
    "修養",
    "就航",
@@ -14144,7 +14144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょうてん」と読む漢字はどれ？ (sacred books / sutras)",
+  "stem": "「きょうてん」と読む漢字はどれ？",
   "choices": [
    "享年",
    "経典",
@@ -14164,7 +14164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんりょう」と読む漢字はどれ？ (bureaucrat / government official)",
+  "stem": "「かんりょう」と読む漢字はどれ？",
   "choices": [
    "官僚",
    "勧奨",
@@ -14184,7 +14184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せいとう」と読む漢字はどれ？ (sugar manufacture)",
+  "stem": "「せいとう」と読む漢字はどれ？",
   "choices": [
    "製糖",
    "哀悼",
@@ -14204,7 +14204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しぼう」と読む漢字はどれ？ (fat / grease)",
+  "stem": "「しぼう」と読む漢字はどれ？",
   "choices": [
    "脂肪",
    "書房",
@@ -14224,7 +14224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「けい」と読む漢字はどれ？ (system / lineage)",
+  "stem": "「けい」と読む漢字はどれ？",
   "choices": [
    "刑",
    "兼",
@@ -14244,7 +14244,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くふう」と読む漢字はどれ？ (devising (a way) / contriving)",
+  "stem": "「くふう」と読む漢字はどれ？",
   "choices": [
    "工夫",
    "狂う",
@@ -14264,7 +14264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんきん」と読む漢字はどれ？ (confinement / imprisonment)",
+  "stem": "「かんきん」と読む漢字はどれ？",
   "choices": [
    "監禁",
    "勘弁",
@@ -14284,7 +14284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さいけん」と読む漢字はどれ？ (credit / claim)",
+  "stem": "「さいけん」と読む漢字はどれ？",
   "choices": [
    "債権",
    "債券",
@@ -14304,7 +14304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「にぼし」と読む漢字はどれ？ ((small crunchy) dried sardines)",
+  "stem": "「にぼし」と読む漢字はどれ？",
   "choices": [
    "煮干",
    "一矢",
@@ -14324,7 +14324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しつじ」と読む漢字はどれ？ (steward / butler)",
+  "stem": "「しつじ」と読む漢字はどれ？",
   "choices": [
    "執務",
    "且つ",
@@ -14344,7 +14344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「げんかい」と読む漢字はどれ？ (strict guard)",
+  "stem": "「げんかい」と読む漢字はどれ？",
   "choices": [
    "元帥",
    "厳戒",
@@ -14364,7 +14364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「じらす」と読む漢字はどれ？ (to tease / to irritate)",
+  "stem": "「じらす」と読む漢字はどれ？",
   "choices": [
    "垂らす",
    "逸らす",
@@ -14384,7 +14384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せいきょ」と読む漢字はどれ？ (death / passing)",
+  "stem": "「せいきょ」と読む漢字はどれ？",
   "choices": [
    "世紀",
    "依拠",
@@ -14404,7 +14404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こうしんじょ」と読む漢字はどれ？ (detective agency / enquiry agency)",
+  "stem": "「こうしんじょ」と読む漢字はどれ？",
   "choices": [
    "興信所",
    "公社債",
@@ -14424,7 +14424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あわてる」と読む漢字はどれ？ (to become confused (disconcerted, disorganized, disorganised) / to be flustered)",
+  "stem": "「あわてる」と読む漢字はどれ？",
   "choices": [
    "上がる",
    "慌てる",
@@ -14444,7 +14444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぐんゆうかっきょ」と読む漢字はどれ？ (rivalry of local warlords / a number of powerful (talented, influential) persons standing by themselves in a given field)",
+  "stem": "「ぐんゆうかっきょ」と読む漢字はどれ？",
   "choices": [
    "創価学会",
    "群雄割拠",
@@ -14464,7 +14464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きゅうくつ」と読む漢字はどれ？ (narrow / tight)",
+  "stem": "「きゅうくつ」と読む漢字はどれ？",
   "choices": [
    "休憩",
    "休暇",
@@ -14484,7 +14484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きわどい」と読む漢字はどれ？ (risky / dangerous)",
+  "stem": "「きわどい」と読む漢字はどれ？",
   "choices": [
    "戸惑い",
    "気遣い",
@@ -14504,7 +14504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きふじん」と読む漢字はどれ？ (lady / noblewoman)",
+  "stem": "「きふじん」と読む漢字はどれ？",
   "choices": [
    "けが人",
    "貴婦人",
@@ -14524,7 +14524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せんざいいちぐう」と読む漢字はどれ？ (once-in-a-lifetime (opportunity) / golden (opportunity))",
+  "stem": "「せんざいいちぐう」と読む漢字はどれ？",
   "choices": [
    "十二指腸",
    "感慨無量",
@@ -14544,7 +14544,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「あかしお」と読む漢字はどれ？ (red tide)",
+  "stem": "「あかしお」と読む漢字はどれ？",
   "choices": [
    "可視",
    "握手",
@@ -14564,7 +14564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せんぱい」と読む漢字はどれ？ (senior (at school, work, etc.) / superior)",
+  "stem": "「せんぱい」と読む漢字はどれ？",
   "choices": [
    "宣誓",
    "全廃",
@@ -14584,7 +14584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「がいきょう」と読む漢字はどれ？ (outlook / general situation)",
+  "stem": "「がいきょう」と読む漢字はどれ？",
   "choices": [
    "影響",
    "概況",
@@ -14604,7 +14604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かくとく」と読む漢字はどれ？ (acquisition / possession)",
+  "stem": "「かくとく」と読む漢字はどれ？",
   "choices": [
    "獲得",
    "悪徳",
@@ -14624,7 +14624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ふりかえる」と読む漢字はどれ？ (to switch / to change)",
+  "stem": "「ふりかえる」と読む漢字はどれ？",
   "choices": [
    "取り掛かる",
    "振り分ける",
@@ -14644,7 +14644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんがいむりょう」と読む漢字はどれ？ (deep emotion / being filled with emotion)",
+  "stem": "「かんがいむりょう」と読む漢字はどれ？",
   "choices": [
    "じゃが芋",
    "感慨無量",
@@ -14664,7 +14664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いたって」と読む漢字はどれ？ (very much / exceedingly)",
+  "stem": "「いたって」と読む漢字はどれ？",
   "choices": [
    "至って",
    "却って",
@@ -14684,7 +14684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぎむ」と読む漢字はどれ？ (duty / obligation)",
+  "stem": "「ぎむ」と読む漢字はどれ？",
   "choices": [
    "戯画",
    "澄む",
@@ -14704,7 +14704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さいこうほう」と読む漢字はどれ？ (highest peak / highest mountain)",
+  "stem": "「さいこうほう」と読む漢字はどれ？",
   "choices": [
    "最高潮",
    "正攻法",
@@ -14764,7 +14764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そうれつ」と読む漢字はどれ？ (heroic / brave)",
+  "stem": "「そうれつ」と読む漢字はどれ？",
   "choices": [
    "葬列",
    "創立",
@@ -14784,7 +14784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうかん」と読む漢字はどれ？ (repayment / redemption)",
+  "stem": "「しょうかん」と読む漢字はどれ？",
   "choices": [
    "召喚",
    "償還",
@@ -14804,7 +14804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「たずねびと」と読む漢字はどれ？ (missing person / wanted person)",
+  "stem": "「たずねびと」と読む漢字はどれ？",
   "choices": [
    "尋ね人",
    "携える",
@@ -14824,7 +14824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ずかん」と読む漢字はどれ？ (pictorial book / picture book)",
+  "stem": "「ずかん」と読む漢字はどれ？",
   "choices": [
    "帰還",
    "図鑑",
@@ -14844,7 +14844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こもん」と読む漢字はどれ？ (adviser / advisor)",
+  "stem": "「こもん」と読む漢字はどれ？",
   "choices": [
    "古墳",
    "古典",
@@ -14864,7 +14864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かる」と読む漢字はどれ？ (to spur on / to urge forward)",
+  "stem": "「かる」と読む漢字はどれ？",
   "choices": [
    "刈る",
    "下肢",
@@ -14884,7 +14884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こうえん」と読む漢字はどれ？ ((public) park)",
+  "stem": "「こうえん」と読む漢字はどれ？",
   "choices": [
    "公園",
    "光源",
@@ -14904,7 +14904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こんぎ」と読む漢字はどれ？ (wedding ceremony)",
+  "stem": "「こんぎ」と読む漢字はどれ？",
   "choices": [
    "仁義",
    "婚儀",
@@ -14924,7 +14924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぐんしゅく」と読む漢字はどれ？ (reduction of armaments / disarmament)",
+  "stem": "「ぐんしゅく」と読む漢字はどれ？",
   "choices": [
    "厳粛",
    "緊縮",
@@ -14944,7 +14944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「よこしま」と読む漢字はどれ？ (wicked / evil)",
+  "stem": "「よこしま」と読む漢字はどれ？",
   "choices": [
    "邪",
    "丑",
@@ -14964,7 +14964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「がだん」と読む漢字はどれ？ (artists' world / painting circles)",
+  "stem": "「がだん」と読む漢字はどれ？",
   "choices": [
    "伽藍",
    "画壇",
@@ -14984,7 +14984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きゅうきょく」と読む漢字はどれ？ (ultimate / final)",
+  "stem": "「きゅうきょく」と読む漢字はどれ？",
   "choices": [
    "急遽",
    "宗教",
@@ -15004,7 +15004,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こうしゅう」と読む漢字はどれ？ (the public / general public)",
+  "stem": "「こうしゅう」と読む漢字はどれ？",
   "choices": [
    "口臭",
    "交渉",
@@ -15024,7 +15024,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かみつ」と読む漢字はどれ？ (overcrowding / congestion)",
+  "stem": "「かみつ」と読む漢字はどれ？",
   "choices": [
    "ヶ月",
    "過密",
@@ -15044,7 +15044,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せんきょ」と読む漢字はどれ？ (occupation / taking and maintaining exclusive control (of a location))",
+  "stem": "「せんきょ」と読む漢字はどれ？",
   "choices": [
    "宣教",
    "選挙",
@@ -15064,7 +15064,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くらしき」と読む漢字はどれ？ (Kurashiki (city) / storage charges)",
+  "stem": "「くらしき」と読む漢字はどれ？",
   "choices": [
    "儀式",
    "倉敷",
@@ -15084,7 +15084,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せいせん」と読む漢字はどれ？ (holy war / crusade)",
+  "stem": "「せいせん」と読む漢字はどれ？",
   "choices": [
    "声援",
    "声紋",
@@ -15104,7 +15104,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「せんか」と読む漢字はどれ？ (war damage / ravages of war)",
+  "stem": "「せんか」と読む漢字はどれ？",
   "choices": [
    "千里",
    "傘下",
@@ -15124,7 +15124,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「とげる」と読む漢字はどれ？ (hoàn thành/đạt được)",
+  "stem": "「とげる」と読む漢字はどれ？",
   "choices": [
    "遂げる",
    "上げる",
@@ -15144,7 +15144,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そし」と読む漢字はどれ？ (element (esp. component in electronics) / elemental device)",
+  "stem": "「そし」と読む漢字はどれ？",
   "choices": [
    "素子",
    "下肢",
@@ -15164,7 +15164,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「にこむ」と読む漢字はどれ？ (to boil well / to stew)",
+  "stem": "「にこむ」と読む漢字はどれ？",
   "choices": [
    "煮込む",
    "寄越す",
@@ -15184,7 +15184,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しんかんせん」と読む漢字はどれ？ (Shinkansen / bullet train)",
+  "stem": "「しんかんせん」と読む漢字はどれ？",
   "choices": [
    "紫外線",
    "新幹線",
@@ -15204,7 +15204,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そうり」と読む漢字はどれ？ (prime minister (as the head of a cabinet government) / premier)",
+  "stem": "「そうり」と読む漢字はどれ？",
   "choices": [
    "僧侶",
    "倉庫",
@@ -15224,7 +15224,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうこん」と読む漢字はどれ？ (commercial spirit)",
+  "stem": "「しょうこん」と読む漢字はどれ？",
   "choices": [
    "償金",
    "商魂",
@@ -15264,7 +15264,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ひっくりかえる」と読む漢字はどれ？ (to be overturned / to be reversed)",
+  "stem": "「ひっくりかえる」と読む漢字はどれ？",
   "choices": [
    "一挙手一投足",
    "漸次",
@@ -15284,7 +15284,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ざいげん」と読む漢字はどれ？ (source of funds / resources)",
+  "stem": "「ざいげん」と読む漢字はどれ？",
   "choices": [
    "財源",
    "代弁",
@@ -15304,7 +15304,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ぎれい」と読む漢字はどれ？ (courtesy / etiquette)",
+  "stem": "「ぎれい」と読む漢字はどれ？",
   "choices": [
    "偽名",
    "犠牲",
@@ -15324,7 +15324,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しゅうのう」と読む漢字はどれ？ (storage / putting away)",
+  "stem": "「しゅうのう」と読む漢字はどれ？",
   "choices": [
    "修養",
    "就労",
@@ -15344,7 +15344,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かくさく」と読む漢字はどれ？ (scheming / planning)",
+  "stem": "「かくさく」と読む漢字はどれ？",
   "choices": [
    "句作",
    "佳作",
@@ -15364,7 +15364,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そうだい」と読む漢字はどれ？ (magnificent / grand)",
+  "stem": "「そうだい」と読む漢字はどれ？",
   "choices": [
    "壮大",
    "創世",
@@ -15384,7 +15384,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんき」と読む漢字はどれ？ (arousal / excitation)",
+  "stem": "「かんき」と読む漢字はどれ？",
   "choices": [
    "歓喜",
    "勲記",
@@ -15404,7 +15404,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「つぐ」と読む漢字はどれ？ (to succeed (a person, to a position, etc.) / to inherit)",
+  "stem": "「つぐ」と読む漢字はどれ？",
   "choices": [
    "就く",
    "継ぐ",
@@ -15424,7 +15424,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しつごしょう」と読む漢字はどれ？ (aphasia / dysphasia)",
+  "stem": "「しつごしょう」と読む漢字はどれ？",
   "choices": [
    "凝り性",
    "厚化粧",
@@ -15444,7 +15444,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さいなん」と読む漢字はどれ？ (calamity / misfortune)",
+  "stem": "「さいなん」と読む漢字はどれ？",
   "choices": [
    "催眠",
    "債権",
@@ -15464,7 +15464,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いこう」と読む漢字はどれ？ (to rest / to relax)",
+  "stem": "「いこう」と読む漢字はどれ？",
   "choices": [
    "威光",
    "遺構",
@@ -15484,7 +15484,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「すだつ」と読む漢字はどれ？ (to leave the nest / to go out into the world)",
+  "stem": "「すだつ」と読む漢字はどれ？",
   "choices": [
    "巣立ち",
    "巣食う",
@@ -15504,7 +15504,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かなづかい」と読む漢字はどれ？ (kana orthography / syllabary spelling)",
+  "stem": "「かなづかい」と読む漢字はどれ？",
   "choices": [
    "仮名遣い",
    "輝かしい",
@@ -15524,7 +15524,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きげんぜん」と読む漢字はどれ？ (pre-era / BC)",
+  "stem": "「きげんぜん」と読む漢字はどれ？",
   "choices": [
    "紀元前",
    "義援金",
@@ -15564,7 +15564,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「つぎめ」と読む漢字はどれ？ (joint / seam)",
+  "stem": "「つぎめ」と読む漢字はどれ？",
   "choices": [
    "継ぎ目",
    "区切り",
@@ -15584,7 +15584,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「たれさがる」と読む漢字はどれ？ (to hang / to dangle)",
+  "stem": "「たれさがる」と読む漢字はどれ？",
   "choices": [
    "垂れ下がる",
    "盛り上がる",
@@ -15604,7 +15604,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「そかい」と読む漢字はどれ？ ((foreign) concession (in China) / settlement)",
+  "stem": "「そかい」と読む漢字はどれ？",
   "choices": [
    "租界",
    "使い",
@@ -15624,7 +15624,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しぶんごれつ」と読む漢字はどれ？ (torn asunder / disrupted and disorganized)",
+  "stem": "「しぶんごれつ」と読む漢字はどれ？",
   "choices": [
    "ご無沙汰",
    "資金繰り",
@@ -15644,7 +15644,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんしょう」と読む漢字はどれ？ (encouragement / stimulation)",
+  "stem": "「かんしょう」と読む漢字はどれ？",
   "choices": [
    "環礁",
    "勧奨",
@@ -15664,7 +15664,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「め」と読む漢字はどれ？ (sprout / shoot)",
+  "stem": "「め」と読む漢字はどれ？",
   "choices": [
    "亀",
    "個",
@@ -15684,7 +15684,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「おまわりさん」と読む漢字はどれ？ (police officer)",
+  "stem": "「おまわりさん」と読む漢字はどれ？",
   "choices": [
    "巻き上げる",
    "お祖母さん",
@@ -15704,7 +15704,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょげん」と読む漢字はどれ？ (falsehood / lie)",
+  "stem": "「きょげん」と読む漢字はどれ？",
   "choices": [
    "狂言",
    "機嫌",
@@ -15724,7 +15724,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「いっこく」と読む漢字はどれ？ (a moment / a minute)",
+  "stem": "「いっこく」と読む漢字はどれ？",
   "choices": [
    "一句",
    "一策",
@@ -15744,7 +15744,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「こくしょ」と読む漢字はどれ？ (intense heat / severe heat)",
+  "stem": "「こくしょ」と読む漢字はどれ？",
   "choices": [
    "国士",
    "酷使",
@@ -15764,7 +15764,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「さくし」と読む漢字はどれ？ (versification / verse making)",
+  "stem": "「さくし」と読む漢字はどれ？",
   "choices": [
    "作詩",
    "策士",
@@ -15784,7 +15784,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かいぞえ」と読む漢字はどれ？ (helper (e.g. for a sick person) / assistant)",
+  "stem": "「かいぞえ」と読む漢字はどれ？",
   "choices": [
    "下士官",
    "伊呂波",
@@ -15804,7 +15804,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「ここ」と読む漢字はどれ？ (here / this place)",
+  "stem": "「ここ」と読む漢字はどれ？",
   "choices": [
    "孤児",
    "此処",
@@ -15824,7 +15824,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょう」と読む漢字はどれ？ (illness / condition)",
+  "stem": "「しょう」と読む漢字はどれ？",
   "choices": [
    "嬢",
    "症",
@@ -15844,7 +15844,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かいらん」と読む漢字はどれ？ (circulation (esp. of documents) / sending round)",
+  "stem": "「かいらん」と読む漢字はどれ？",
   "choices": [
    "怪談",
    "回覧",
@@ -15864,7 +15864,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「みじめ」と読む漢字はどれ？ (miserable / wretched)",
+  "stem": "「みじめ」と読む漢字はどれ？",
   "choices": [
    "惨め",
    "侍医",
@@ -15884,7 +15884,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「しょうしゃ」と読む漢字はどれ？ (irradiation / radiation)",
+  "stem": "「しょうしゃ」と読む漢字はどれ？",
   "choices": [
    "照射",
    "傷者",
@@ -15904,7 +15904,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「かんとく」と読む漢字はどれ？ (supervision / control)",
+  "stem": "「かんとく」と読む漢字はどれ？",
   "choices": [
    "完訳",
    "家督",
@@ -15924,7 +15924,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「くとう」と読む漢字はどれ？ (hard fight / difficult struggle)",
+  "stem": "「くとう」と読む漢字はどれ？",
   "choices": [
    "苦闘",
    "即答",
@@ -15944,7 +15944,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きじ」と読む漢字はどれ？ (cloth / fabric)",
+  "stem": "「きじ」と読む漢字はどれ？",
   "choices": [
    "喜寿",
    "企図",
@@ -15964,7 +15964,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きょっけい」と読む漢字はどれ？ (capital punishment / death penalty)",
+  "stem": "「きょっけい」と読む漢字はどれ？",
   "choices": [
    "共催",
    "処刑",
@@ -15984,7 +15984,7 @@
   "level": "N1",
   "section": "vocab",
   "qtype": "choice",
-  "stem": "「きがい」と読む漢字はどれ？ (strong spirit / mettle)",
+  "stem": "「きがい」と読む漢字はどれ？",
   "choices": [
    "気概",
    "奇怪",

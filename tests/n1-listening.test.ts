@@ -9,6 +9,6 @@ it("has >=30 valid N1 listening questions", () => {
     expect(q.level).toBe("N1");
     expect(q.section).toBe("listening");
     expect(typeof q.transcript === "string" && q.transcript.trim().length).toBeGreaterThan(0);
-    expect(["課題理解", "ポイント理解", "概要理解", "聞き取り"]).toContain(q.mondai);
+    expect(["課題理解", "ポイント理解", "概要理解", "聞き取り", "即時応答"]).toContain(q.mondai);
   }
 });
