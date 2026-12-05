@@ -96,6 +96,10 @@
           <button data-level="n2" class="on">🏫 Phòng N2</button>
           <button data-level="n1">⛩️ Phòng N1</button>
         </div>
+        <div class="seg" id="modeSegMock" role="group" aria-label="Chọn chế độ">
+          <button data-mode="n1" class="on">🎯 Sát đề N1</button>
+          <button data-mode="all">📚 Luyện thêm</button>
+        </div>
         <div class="seg" id="hardSegMock" role="group" aria-label="Chọn độ khó">
           <button data-hard="0.15">🌱 Nhẹ nhàng</button>
           <button data-hard="0.3" class="on">⚖️ Cân bằng</button>
@@ -130,7 +134,11 @@
     <section id="tab-board" hidden>
       <div class="card fun-card">
         <h2>🏆 Top 10 phòng thi</h2>
-        <p class="hint">Chỉ tính bài thi thật (full-format 75+32 câu) · điểm cao nhất thắng, bằng điểm thì ai nhanh hơn thắng.</p>
+        <p class="hint" id="boardHint">Chỉ tính bài thi thật · điểm cao nhất thắng, bằng điểm thì ai nhanh hơn thắng.</p>
+        <div class="seg" id="levelSegBoard" role="group" aria-label="Chọn phòng">
+          <button data-level="n2" class="on">🏫 Phòng N2</button>
+          <button data-level="n1">⛩️ Phòng N1</button>
+        </div>
         <div id="board"></div>
         <button id="boardReload" class="btn-ghost">Xem lại bảng</button>
       </div>

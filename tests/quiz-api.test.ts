@@ -74,6 +74,19 @@ it("level=n2 trả câu N2 (phòng riêng), mặc định vẫn N1", async () =>
   expect(n1.every((q) => q.level === "N1")).toBe(true);
 });
 
+it("phòng thi N1 đúng cấu trúc 70/34", async () => {
+  const r = await fetch(`http://127.0.0.1:${PORT}/api/exam?level=n1`);
+  expect(r.status).toBe(200);
+  const paper = (await r.json()) as {
+    sections: Array<{ key: string; questions: Array<{ level: string }> }>;
+    coverage: Record<string, { need: number; have: number }>;
+  };
+  expect(paper.sections.find((s) => s.key === "s1")!.questions.length).toBe(70);
+  expect(paper.sections.find((s) => s.key === "s2")!.questions.length).toBe(34);
+  expect(paper.sections.flatMap((s) => s.questions).every((q) => q.level === "N1")).toBe(true);
+  expect(paper.coverage.vocab).toMatchObject({ need: 25, have: 25 });
+});
+
 it("phòng thi N2 đúng cấu trúc 75/32", async () => {
   const r = await fetch(`http://127.0.0.1:${PORT}/api/exam?level=n2`);
   expect(r.status).toBe(200);

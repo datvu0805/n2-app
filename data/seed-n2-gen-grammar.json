@@ -1,362 +1,602 @@
 [
-  {
-    "id": "gen-g1",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 雨が降っているが、出かけ（　）得ない。",
-    "choices": ["ないで", "ずに", "ざるを", "なくて"],
-    "answer": 2,
-    "explanation_vi": "出かけざるを得ない ＝ đành phải đi (dù trời mưa).",
-    "tags": ["grammar:zaruoenai", "gen:curated"]
-  },
-  {
-    "id": "gen-g2",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 買い物（　）、映画を見た。",
-    "choices": ["ついでに", "かたわら", "がてら", "ながら"],
-    "answer": 2,
-    "explanation_vi": "買い物がてら ＝ nhân tiện đi mua sắm … .",
-    "tags": ["grammar:gatera", "gen:curated"]
-  },
-  {
-    "id": "gen-g3",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 散歩の（　）、ゴミを出した。",
-    "choices": ["かたわら", "がてら", "ついでに", "ながら"],
-    "answer": 2,
-    "explanation_vi": "散歩のついでに ＝ nhân tiện đi dạo … .",
-    "tags": ["grammar:tsuideni", "gen:curated"]
-  },
-  {
-    "id": "gen-g4",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 仕事の（　）、日本語を教えている。",
-    "choices": ["ついでに", "がてら", "かたわら", "ながら"],
-    "answer": 2,
-    "explanation_vi": "仕事のかたわら ＝ bên cạnh công việc … .",
-    "tags": ["grammar:katawara", "gen:curated"]
-  },
-  {
-    "id": "gen-g5",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 彼は幽霊でも見た（　）顔が青い。",
-    "choices": ["かのように", "かのような", "かのようだ", "かのようで"],
-    "answer": 0,
-    "explanation_vi": "〜かのように ＝ cứ như là … (trạng ngữ).",
-    "tags": ["grammar:kanoyouni", "gen:curated"]
-  },
-  {
-    "id": "gen-g6",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ あやうく事故に遭う（　）だった。",
-    "choices": ["ほど", "だけ", "しか", "ところ"],
-    "answer": 3,
-    "explanation_vi": "〜ところだった ＝ suýt nữa thì … .",
-    "tags": ["grammar:tokorodatta", "gen:curated"]
-  },
-  {
-    "id": "gen-g7",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 社長と（　）、乾杯した。",
-    "choices": ["つれて", "ともに", "したがって", "しても"],
-    "answer": 1,
-    "explanation_vi": "〜とともに ＝ cùng với … .",
-    "tags": ["grammar:totomoni", "gen:curated"]
-  },
-  {
-    "id": "gen-g8",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 人（　）意見が違う。",
-    "choices": ["について", "に対して", "によって", "のために"],
-    "answer": 2,
-    "explanation_vi": "〜によって ＝ tùy theo … .",
-    "tags": ["grammar:niyotte", "gen:curated"]
-  },
-  {
-    "id": "gen-g9",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 会議（　）決まったことだ。",
-    "choices": ["について", "に対して", "による", "における"],
-    "answer": 3,
-    "explanation_vi": "〜における ＝ tại/trong … (trang trọng).",
-    "tags": ["grammar:niokeru", "gen:curated"]
-  },
-  {
-    "id": "gen-g10",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 私が案内（　）。",
-    "choices": ["いたします", "なさいます", "くださいます", "ご覧になります"],
-    "answer": 0,
-    "explanation_vi": "案内いたします ＝ khiêm nhường ngữ của 案内する.",
-    "tags": ["grammar:kenjougo", "gen:curated"]
-  },
-  {
-    "id": "gen-g11",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 結局、手紙を出さ（　）しまった。",
-    "choices": ["ないままで", "ずじまいで", "なくて", "ないように"],
-    "answer": 1,
-    "explanation_vi": "〜ずじまいだ ＝ rốt cuộc đã không … .",
-    "tags": ["grammar:zujimai", "gen:curated"]
-  },
-  {
-    "id": "gen-g12",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ やる（　）、最後までやろう。",
-    "choices": ["からといって", "からこそ", "からには", "からして"],
-    "answer": 2,
-    "explanation_vi": "〜からには ＝ một khi đã … thì phải … .",
-    "tags": ["grammar:karaniha", "gen:curated"]
-  },
-  {
-    "id": "gen-g13",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 子供の寝顔（　）、天使のようだ。",
-    "choices": ["としたら", "というのに", "というより", "ときたら"],
-    "answer": 3,
-    "explanation_vi": "〜ときたら ＝ nói đến … thì … (nhấn mạnh).",
-    "tags": ["grammar:tokitara", "gen:curated"]
-  },
-  {
-    "id": "gen-g14",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ こうなった（　）、仕方がない。",
-    "choices": ["上は", "上で", "上に", "上を"],
-    "answer": 0,
-    "explanation_vi": "〜上は ＝ đã thế này thì đành … .",
-    "tags": ["grammar:ueha", "gen:curated"]
-  },
-  {
-    "id": "gen-g15",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 3年（　）、彼に会っていない。",
-    "choices": ["ぶりに", "ぶり", "ぶりで", "ぶりを"],
-    "answer": 1,
-    "explanation_vi": "3年ぶり ＝ đã 3 năm (không gặp).",
-    "tags": ["grammar:buri", "gen:curated"]
-  },
-  {
-    "id": "gen-g16",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 読み（　）の本が机の上にある。",
-    "choices": ["かけの", "かけだ", "かけ", "かけて"],
-    "answer": 2,
-    "explanation_vi": "読みかけの本 ＝ quyển sách đang đọc dở.",
-    "tags": ["grammar:kake", "gen:curated"]
-  },
-  {
-    "id": "gen-g17",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 食料を使い（　）しまった。",
-    "choices": ["切る", "切り", "切れ", "切って"],
-    "answer": 3,
-    "explanation_vi": "使い切ってしまった ＝ đã dùng hết sạch.",
-    "tags": ["grammar:kiru", "gen:curated"]
-  },
-  {
-    "id": "gen-g18",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 彼（　）、家族まで反対した。",
-    "choices": ["ばかりか", "ばかりで", "ばかりに", "ばかりも"],
-    "answer": 0,
-    "explanation_vi": "〜ばかりか ＝ không chỉ … mà cả … .",
-    "tags": ["grammar:bakarika", "gen:curated"]
-  },
-  {
-    "id": "gen-g19",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 学生（　）、社会人も参加した。",
-    "choices": ["のみならずに", "のみならず", "のみならずの", "のみならずだ"],
-    "answer": 1,
-    "explanation_vi": "〜のみならず ＝ không chỉ … mà cả … (trang trọng).",
-    "tags": ["grammar:nominarazu", "gen:curated"]
-  },
-  {
-    "id": "gen-g20",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 漢字（　）、ひらがなも書けない。",
-    "choices": ["はもとよりに", "はもとよりの", "はもとより", "はもとよりだ"],
-    "answer": 2,
-    "explanation_vi": "〜はもとより ＝ nói gì đến … (huống chi).",
-    "tags": ["grammar:hamotoyori", "gen:curated"]
-  },
-  {
-    "id": "gen-g21",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 本日（　）、閉店する。",
-    "choices": ["によって", "により", "として", "をもって"],
-    "answer": 3,
-    "explanation_vi": "〜をもって ＝ lấy … làm mốc (trang trọng).",
-    "tags": ["grammar:womotte", "gen:curated"]
-  },
-  {
-    "id": "gen-g22",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 子供の（　）、生意気だ。",
-    "choices": ["くせに", "くせして", "くせで", "くせの"],
-    "answer": 0,
-    "explanation_vi": "〜くせに ＝ đã là … mà còn … (trách).",
-    "tags": ["grammar:kuseni", "gen:curated"]
-  },
-  {
-    "id": "gen-g23",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 一人（　）配った。",
-    "choices": ["ごとに", "ずつ", "おきに", "ずつに"],
-    "answer": 1,
-    "explanation_vi": "一人ずつ ＝ mỗi người một … .",
-    "tags": ["grammar:zutsu", "gen:curated"]
-  },
-  {
-    "id": "gen-g24",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 日本に来て（　）、3年になる。",
-    "choices": ["以来で", "以来の", "以来", "以来に"],
-    "answer": 2,
-    "explanation_vi": "〜て以来 ＝ kể từ khi … .",
-    "tags": ["grammar:teirai", "gen:curated"]
-  },
-  {
-    "id": "gen-g25",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 黙ってい（　）おかない。",
-    "choices": ["ないで", "なくて", "ても", "ては"],
-    "answer": 3,
-    "explanation_vi": "〜てはおかない ＝ không để yên (quyết không bỏ qua).",
-    "tags": ["grammar:tehaokanai", "gen:curated"]
-  },
-  {
-    "id": "gen-g26",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 成功するかどうかは努力（　）だ。",
-    "choices": ["次第", "途端", "際", "たび"],
-    "answer": 0,
-    "explanation_vi": "〜次第だ ＝ tùy thuộc vào … .",
-    "tags": ["grammar:shidai", "gen:curated"]
-  },
-  {
-    "id": "gen-g27",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 酔って暴れる（　）。",
-    "choices": ["末だ", "後だ", "際だ", "始末だ"],
-    "answer": 3,
-    "explanation_vi": "〜始末だ ＝ rốt cuộc ra nông nỗi … (hối tiếc).",
-    "tags": ["grammar:shimatsuda", "gen:curated"]
-  },
-  {
-    "id": "gen-g28",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 彼は忘れっぽい（　）がある。",
-    "choices": ["けらい", "ぎみ", "きらい", "がち"],
-    "answer": 2,
-    "explanation_vi": "〜きらいがある ＝ có tật/ tendencies … .",
-    "tags": ["grammar:kiraigaaru", "gen:curated"]
-  },
-  {
-    "id": "gen-g29",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 嫌い（　）ない。",
-    "choices": ["とでも", "とも", "でもって", "でも"],
-    "answer": 3,
-    "explanation_vi": "嫌いでもない ＝ cũng không hẳn ghét.",
-    "tags": ["grammar:naidemohanai", "gen:curated"]
-  },
-  {
-    "id": "gen-g30",
-    "level": "N2",
-    "section": "grammar",
-    "qtype": "choice",
-    "mondai": "文法形式判断",
-    "stem": "（　）に合うのは？ 努力しない（　）、成功しない。",
-    "choices": ["限り", "うち", "あいだ", "まま"],
-    "answer": 0,
-    "explanation_vi": "〜ない限り ＝ nếu không … thì không … .",
-    "tags": ["grammar:naikagiri", "gen:curated"]
-  }
+ {
+  "id": "n2-gen-g1",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 雨が降っているが、出かけ（　）得ない。",
+  "choices": [
+   "ないで",
+   "ずに",
+   "ざるを",
+   "なくて"
+  ],
+  "answer": 2,
+  "explanation_vi": "出かけざるを得ない ＝ đành phải đi (dù trời mưa).",
+  "tags": [
+   "grammar:zaruoenai",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g2",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 買い物（　）、映画を見た。",
+  "choices": [
+   "ついでに",
+   "かたわら",
+   "がてら",
+   "ながら"
+  ],
+  "answer": 2,
+  "explanation_vi": "買い物がてら ＝ nhân tiện đi mua sắm … .",
+  "tags": [
+   "grammar:gatera",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g3",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 散歩の（　）、ゴミを出した。",
+  "choices": [
+   "かたわら",
+   "がてら",
+   "ついでに",
+   "ながら"
+  ],
+  "answer": 2,
+  "explanation_vi": "散歩のついでに ＝ nhân tiện đi dạo … .",
+  "tags": [
+   "grammar:tsuideni",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g4",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 仕事の（　）、日本語を教えている。",
+  "choices": [
+   "ついでに",
+   "がてら",
+   "かたわら",
+   "ながら"
+  ],
+  "answer": 2,
+  "explanation_vi": "仕事のかたわら ＝ bên cạnh công việc … .",
+  "tags": [
+   "grammar:katawara",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g5",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 彼は幽霊でも見た（　）顔が青い。",
+  "choices": [
+   "かのように",
+   "かのような",
+   "かのようだ",
+   "かのようで"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜かのように ＝ cứ như là … (trạng ngữ).",
+  "tags": [
+   "grammar:kanoyouni",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g6",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ あやうく事故に遭う（　）だった。",
+  "choices": [
+   "ほど",
+   "だけ",
+   "しか",
+   "ところ"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜ところだった ＝ suýt nữa thì … .",
+  "tags": [
+   "grammar:tokorodatta",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g7",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 社長と（　）、乾杯した。",
+  "choices": [
+   "つれて",
+   "ともに",
+   "したがって",
+   "しても"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜とともに ＝ cùng với … .",
+  "tags": [
+   "grammar:totomoni",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g8",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 人（　）意見が違う。",
+  "choices": [
+   "について",
+   "に対して",
+   "によって",
+   "のために"
+  ],
+  "answer": 2,
+  "explanation_vi": "〜によって ＝ tùy theo … .",
+  "tags": [
+   "grammar:niyotte",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g9",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 会議（　）決まったことだ。",
+  "choices": [
+   "について",
+   "に対して",
+   "による",
+   "における"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜における ＝ tại/trong … (trang trọng).",
+  "tags": [
+   "grammar:niokeru",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g10",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 私が案内（　）。",
+  "choices": [
+   "いたします",
+   "なさいます",
+   "くださいます",
+   "ご覧になります"
+  ],
+  "answer": 0,
+  "explanation_vi": "案内いたします ＝ khiêm nhường ngữ của 案内する.",
+  "tags": [
+   "grammar:kenjougo",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g11",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 結局、手紙を出さ（　）しまった。",
+  "choices": [
+   "ないままで",
+   "ずじまいで",
+   "なくて",
+   "ないように"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜ずじまいだ ＝ rốt cuộc đã không … .",
+  "tags": [
+   "grammar:zujimai",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g12",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ やる（　）、最後までやろう。",
+  "choices": [
+   "からといって",
+   "からこそ",
+   "からには",
+   "からして"
+  ],
+  "answer": 2,
+  "explanation_vi": "〜からには ＝ một khi đã … thì phải … .",
+  "tags": [
+   "grammar:karaniha",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g13",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 子供の寝顔（　）、天使のようだ。",
+  "choices": [
+   "としたら",
+   "というのに",
+   "というより",
+   "ときたら"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜ときたら ＝ nói đến … thì … (nhấn mạnh).",
+  "tags": [
+   "grammar:tokitara",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g14",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ こうなった（　）、仕方がない。",
+  "choices": [
+   "上は",
+   "上で",
+   "上に",
+   "上を"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜上は ＝ đã thế này thì đành … .",
+  "tags": [
+   "grammar:ueha",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g15",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 3年（　）、彼に会っていない。",
+  "choices": [
+   "ぶりに",
+   "ぶり",
+   "ぶりで",
+   "ぶりを"
+  ],
+  "answer": 1,
+  "explanation_vi": "3年ぶり ＝ đã 3 năm (không gặp).",
+  "tags": [
+   "grammar:buri",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g16",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 読み（　）の本が机の上にある。",
+  "choices": [
+   "かけの",
+   "かけだ",
+   "かけ",
+   "かけて"
+  ],
+  "answer": 2,
+  "explanation_vi": "読みかけの本 ＝ quyển sách đang đọc dở.",
+  "tags": [
+   "grammar:kake",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g17",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 食料を使い（　）しまった。",
+  "choices": [
+   "切る",
+   "切り",
+   "切れ",
+   "切って"
+  ],
+  "answer": 3,
+  "explanation_vi": "使い切ってしまった ＝ đã dùng hết sạch.",
+  "tags": [
+   "grammar:kiru",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g18",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 彼（　）、家族まで反対した。",
+  "choices": [
+   "ばかりか",
+   "ばかりで",
+   "ばかりに",
+   "ばかりも"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜ばかりか ＝ không chỉ … mà cả … .",
+  "tags": [
+   "grammar:bakarika",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g19",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 学生（　）、社会人も参加した。",
+  "choices": [
+   "のみならずに",
+   "のみならず",
+   "のみならずの",
+   "のみならずだ"
+  ],
+  "answer": 1,
+  "explanation_vi": "〜のみならず ＝ không chỉ … mà cả … (trang trọng).",
+  "tags": [
+   "grammar:nominarazu",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g20",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 漢字（　）、ひらがなも書けない。",
+  "choices": [
+   "はもとよりに",
+   "はもとよりの",
+   "はもとより",
+   "はもとよりだ"
+  ],
+  "answer": 2,
+  "explanation_vi": "〜はもとより ＝ nói gì đến … (huống chi).",
+  "tags": [
+   "grammar:hamotoyori",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g21",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 本日（　）、閉店する。",
+  "choices": [
+   "によって",
+   "により",
+   "として",
+   "をもって"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜をもって ＝ lấy … làm mốc (trang trọng).",
+  "tags": [
+   "grammar:womotte",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g22",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 子供の（　）、生意気だ。",
+  "choices": [
+   "くせに",
+   "くせして",
+   "くせで",
+   "くせの"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜くせに ＝ đã là … mà còn … (trách).",
+  "tags": [
+   "grammar:kuseni",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g23",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 一人（　）配った。",
+  "choices": [
+   "ごとに",
+   "ずつ",
+   "おきに",
+   "ずつに"
+  ],
+  "answer": 1,
+  "explanation_vi": "一人ずつ ＝ mỗi người một … .",
+  "tags": [
+   "grammar:zutsu",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g24",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 日本に来て（　）、3年になる。",
+  "choices": [
+   "以来で",
+   "以来の",
+   "以来",
+   "以来に"
+  ],
+  "answer": 2,
+  "explanation_vi": "〜て以来 ＝ kể từ khi … .",
+  "tags": [
+   "grammar:teirai",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g25",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 黙ってい（　）おかない。",
+  "choices": [
+   "ないで",
+   "なくて",
+   "ても",
+   "ては"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜てはおかない ＝ không để yên (quyết không bỏ qua).",
+  "tags": [
+   "grammar:tehaokanai",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g26",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 成功するかどうかは努力（　）だ。",
+  "choices": [
+   "次第",
+   "途端",
+   "際",
+   "たび"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜次第だ ＝ tùy thuộc vào … .",
+  "tags": [
+   "grammar:shidai",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g27",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 酔って暴れる（　）。",
+  "choices": [
+   "末だ",
+   "後だ",
+   "際だ",
+   "始末だ"
+  ],
+  "answer": 3,
+  "explanation_vi": "〜始末だ ＝ rốt cuộc ra nông nỗi … (hối tiếc).",
+  "tags": [
+   "grammar:shimatsuda",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g28",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 彼は忘れっぽい（　）がある。",
+  "choices": [
+   "けらい",
+   "ぎみ",
+   "きらい",
+   "がち"
+  ],
+  "answer": 2,
+  "explanation_vi": "〜きらいがある ＝ có tật/ tendencies … .",
+  "tags": [
+   "grammar:kiraigaaru",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g29",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 嫌い（　）ない。",
+  "choices": [
+   "とでも",
+   "とも",
+   "でもって",
+   "でも"
+  ],
+  "answer": 3,
+  "explanation_vi": "嫌いでもない ＝ cũng không hẳn ghét.",
+  "tags": [
+   "grammar:naidemohanai",
+   "gen:curated"
+  ]
+ },
+ {
+  "id": "n2-gen-g30",
+  "level": "N2",
+  "section": "grammar",
+  "qtype": "choice",
+  "mondai": "文法形式判断",
+  "stem": "（　）に合うのは？ 努力しない（　）、成功しない。",
+  "choices": [
+   "限り",
+   "うち",
+   "あいだ",
+   "まま"
+  ],
+  "answer": 0,
+  "explanation_vi": "〜ない限り ＝ nếu không … thì không … .",
+  "tags": [
+   "grammar:naikagiri",
+   "gen:curated"
+  ]
+ }
 ]

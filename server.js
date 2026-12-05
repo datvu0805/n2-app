@@ -23,15 +23,8 @@ try { listeningSeed = JSON.parse(fs.readFileSync("data/seed-n1-listening.json", 
 // Nghe M3/M5 (概要理解 10 + 統合理解 8): file riêng, chưa gộp vào phase1.
 let lm5Seed = [];
 try { lm5Seed = JSON.parse(fs.readFileSync("data/seed-n1-lm5.json", "utf8")); } catch { lm5Seed = []; }
-// Câu sinh tự động (kuromoji QA): chỉ nhận câu đủ chuẩn, id gắn tiền tố gen-
-let genSeed = [];
-try {
-  genSeed = JSON.parse(fs.readFileSync("data/seed-n1-gen.json", "utf8"))
-    .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
-      && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && (q.section === "vocab" || q.section === "grammar"));
-} catch { genSeed = []; }
-clean(seed, "phase1"); clean(readingSeed, "reading"); clean(listeningSeed, "listening"); clean(lm5Seed, "lm5"); clean(genSeed, "gen");
-const vocabPool = [...seed.filter((q) => q.section === "vocab"), ...genSeed.filter((q) => q.section === "vocab")];
+clean(seed, "phase1"); clean(readingSeed, "reading"); clean(listeningSeed, "listening"); clean(lm5Seed, "lm5");
+const vocabPool = [...seed.filter((q) => q.section === "vocab")];
 // Bank N2 (phòng riêng): phase1 + đọc/nghe/gen như pipeline N2 cũ.
 const seedN2 = JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"));
 let readingN2 = [], listeningN2 = [], genN2 = [], genGrammarN2 = [];
@@ -51,14 +44,7 @@ clean(seedN2, "n2-phase1"); clean(readingN2, "n2-reading"); clean(listeningN2, "
 clean(genN2, "n2-gen"); clean(genGrammarN2, "n2-gen-grammar");
 const vocabPoolN2 = [...seedN2.filter((q) => q.section === "vocab"), ...genN2.filter((q) => q.section === "vocab")];
 const grammarPoolN2 = [...seedN2.filter((q) => q.section === "grammar"), ...genGrammarN2.filter((q) => q.section === "grammar")];
-let genGrammarSeed = [];
-try {
-  genGrammarSeed = JSON.parse(fs.readFileSync("data/seed-n1-gen-grammar.json", "utf8"))
-    .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
-      && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && q.section === "grammar");
-} catch { genGrammarSeed = []; }
-clean(genGrammarSeed, "gen-grammar");
-const grammarPool = [...seed.filter((q) => q.section === "grammar"), ...genGrammarSeed];
+const grammarPool = [...seed.filter((q) => q.section === "grammar")];
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json" };
 
 let _pool = null;
@@ -78,6 +64,8 @@ async function migrate(pool) {
     await pool.query("update users set nickname = username where nickname is null");
     await pool.query("update users set nickname_norm = username_norm where nickname_norm is null");
     await pool.query("do $$ begin alter table users add constraint users_nickname_norm_unique unique (nickname_norm); exception when duplicate_object then null; end $$");
+    await pool.query("alter table scores add column if not exists level text not null default 'n2'");
+    await pool.query("create index if not exists scores_mode_level_score_idx on scores(mode, level, score desc)");
   } catch (e) { console.error("migrate:", e.message); }
 }
 const needDb = async (res) => {
@@ -98,6 +86,12 @@ const send = (res, code, obj) => {
   res.writeHead(code, { "content-type": "application/json" });
   res.end(JSON.stringify(obj));
 };
+// Query param số trong [0,1] (dùng cho repeatP/hard): thiếu/sai → mặc định.
+function numParam(url, k, dflt) {
+  const v = url.searchParams.get(k);
+  if (v === null || v === "" || Number.isNaN(Number(v))) return dflt;
+  return Math.min(Math.max(Number(v), 0), 1);
+}
 function readBody(req, limit = 10 * 1024) {
   return new Promise((resolve, reject) => {
     let n = 0; const chunks = [];
@@ -117,11 +111,11 @@ async function tokenUser(pool, token) {
   return r.rows[0]?.user_id || null;
 }
 
-async function boardData(pool, mode, limit, token) {
+async function boardData(pool, mode, level, limit, token) {
   const r = await pool.query(
     `select s.score, s.total, s.duration_sec, s.created_at, s.user_id, u.username, u.nickname
      from scores s join users u on u.id = s.user_id
-     where s.mode = $1 order by s.score desc, s.duration_sec asc, s.created_at asc limit 200`, [mode]);
+     where s.mode = $1 and s.level = $2 order by s.score desc, s.duration_sec asc, s.created_at asc limit 200`, [mode, level]);
   const userId = token ? await tokenUser(pool, token) : null;
   const ranked = rankEntries(r.rows.map((x) => ({
     user: x.nickname || x.username, user_id: x.user_id,
@@ -148,12 +142,7 @@ const server = http.createServer(async (req, res) => {
       const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
       // repeatP: câu đã gặp quay lại với xác suất này (mặc định 0.05 = 5%).
       // repeatP=0 → loại cứng như cũ; càng lớn càng dễ gặp lại câu cũ.
-      const numParam = (k, dflt) => {
-        const v = url.searchParams.get(k);
-        if (v === null || v === "" || Number.isNaN(Number(v))) return dflt;
-        return Math.min(Math.max(Number(v), 0), 1);
-      };
-      const repeatP = numParam("repeatP", 0.05);
+      const repeatP = numParam(url, "repeatP", 0.05);
       // Đề chuẩn N1 theo mondai (lib/exam.ts N1_*): vocab 25 (6/7/6/6), grammar 20
       // (10/5/5), reading 25 (4/8/4/3/4/2), listening 34 (5/6/5/14/4). S1 70 câu/110', S2 34 câu/60'.
       // level=n2: đề N2 chuẩn N2_FULL (30/21/24/32, S1 105' S2 50').
@@ -163,7 +152,7 @@ const server = http.createServer(async (req, res) => {
       // (order cần dãy bấm) — để dành vòng sau; luyện + thi thử đã có.
       const baseN1 = [...vocabPool, ...grammarPool.filter((q) => q.qtype !== "order"), ...readingSeed, ...listeningSeed, ...lm5Seed];
       const baseN2 = [...vocabPoolN2, ...grammarPoolN2.filter((q) => q.qtype !== "order"), ...readingN2, ...listeningN2];
-      const hardRatio = numParam("hard", 0.3);
+      const hardRatio = numParam(url, "hard", 0.3);
       const paper = level === "n2"
         ? buildFullPaper(baseN2, N2_FULL, skip, repeatP, hardRatio)
         : buildN1Paper(baseN1, skip, repeatP, hardRatio); // seen chỉ giảm trọng số, không loại
@@ -191,18 +180,13 @@ const server = http.createServer(async (req, res) => {
       const qLevel = url.searchParams.get("level") === "n2" ? "n2" : "n1";
       const { isN1Mondai } = await import("./lib/exam.ts");
       // Quiz luyện dùng chung toàn bộ bank với thi (gốc + sinh + đọc + nghe).
-      const quizBaseN1 = [...seed, ...genSeed, ...genGrammarSeed, ...readingSeed, ...listeningSeed, ...lm5Seed];
+      const quizBaseN1 = [...seed, ...readingSeed, ...listeningSeed, ...lm5Seed];
       const quizBaseN2 = [...seedN2, ...genN2, ...genGrammarN2, ...readingN2, ...listeningN2];
       const quizBase = qLevel === "n2" ? quizBaseN2 : quizBaseN1;
       const scoped = (qLevel === "n2" || mode === "all") ? quizBase : quizBase.filter((q) => isN1Mondai(q.section, q.mondai));
       const pool = section === "all" ? scoped : scoped.filter((q) => q.section === section);
-      const numParam = (k, dflt) => {
-        const v = url.searchParams.get(k);
-        if (v === null || v === "" || Number.isNaN(Number(v))) return dflt;
-        return Math.min(Math.max(Number(v), 0), 1);
-      };
-      const repeatP = numParam("repeatP", 0.05);
-      const hardRatio = numParam("hard", 0.3);
+      const repeatP = numParam(url, "repeatP", 0.05);
+      const hardRatio = numParam(url, "hard", 0.3);
       const { pickMixed, pickQuiz } = await import("./lib/quiz.ts");
       const arr = section === "all"
         ? pickMixed(pool, n, skip, repeatP, hardRatio) // chia đều 4 kỹ năng, không rút ngẫu nhiên thuần
@@ -308,14 +292,15 @@ const server = http.createServer(async (req, res) => {
         send(res, 400, { error_vi: "Điểm gửi lên thiếu, thử nộp lại." }); return;
       }
       const mode = body.mode === "exam" ? "exam" : "mock";
+      const level = body.level === "n1" ? "n1" : "n2";
       try {
         await pool.query(
-          "insert into scores(user_id, mode, score, total, duration_sec, client_attempt_id) values($1,$2,$3,$4,$5,$6)",
-          [userId, mode, body.score, body.total, body.duration_sec, body.client_attempt_id]);
+          "insert into scores(user_id, mode, level, score, total, duration_sec, client_attempt_id) values($1,$2,$3,$4,$5,$6,$7)",
+          [userId, mode, level, body.score, body.total, body.duration_sec, body.client_attempt_id]);
       } catch (e) {
         if (e.code !== "23505") throw e; // 23505 = nộp đúp, bỏ qua, vẫn trả hạng
       }
-      send(res, 200, await boardData(pool, mode, 10, body.token));
+      send(res, 200, await boardData(pool, mode, level, 10, body.token));
       return;
     }
     if (url.pathname === "/api/leaderboard" && req.method === "GET") {
@@ -323,7 +308,8 @@ const server = http.createServer(async (req, res) => {
       const limit = Math.min(Number(url.searchParams.get("limit")) || 10, 50);
       // BXH chỉ tôn vinh bài thi thật (phòng thi); thi thử luyện tập local, không lên bảng.
       const mode = url.searchParams.get("mode") === "mock" ? "mock" : "exam";
-      send(res, 200, await boardData(pool, mode, limit, url.searchParams.get("token") || null));
+      const level = url.searchParams.get("level") === "n1" ? "n1" : "n2";
+      send(res, 200, await boardData(pool, mode, level, limit, url.searchParams.get("token") || null));
       return;
     }
     if (url.pathname === "/api/history" && req.method === "GET") {
@@ -331,10 +317,10 @@ const server = http.createServer(async (req, res) => {
       const userId = await tokenUser(pool, url.searchParams.get("token") || null);
       if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
       const r = await pool.query(
-        "select mode, score, total, duration_sec, created_at from scores where user_id = $1 order by created_at desc limit 50",
+        "select mode, level, score, total, duration_sec, created_at from scores where user_id = $1 order by created_at desc limit 50",
         [userId]);
       send(res, 200, r.rows.map((x) => ({
-        mode: x.mode, score: x.score, total: x.total, duration_sec: x.duration_sec,
+        mode: x.mode, level: x.level || "n2", score: x.score, total: x.total, duration_sec: x.duration_sec,
         created_at: new Date(x.created_at).toISOString(),
       })));
       return;

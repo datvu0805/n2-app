@@ -28,12 +28,13 @@ const pushNew = (q) => {
   fresh.forEach(pushNew);
   console.log(`paraphrase: +${fresh.length}`);
 }
-// 2. usage: key = câu đúng
+// 2. usage: key = stem (từ hỏi) + câu đúng — cùng từ khác câu là câu hỏi khác,
+// nhưng stem đã gộp từ → key stem là đủ và không nuốt câu hợp lệ.
 {
   const f = "data/seed-n1-usage.json";
   const o = head(f), n = cur(f);
-  const seen = new Set(o.map((q) => q.choices[q.answer]));
-  const fresh = n.filter((q) => !seen.has(q.choices[q.answer]));
+  const seen = new Set(o.map((q) => q.stem));
+  const fresh = n.filter((q) => !seen.has(q.stem));
   fresh.forEach((q, i) => { q.id = `us-${o.length + i + 1}`; });
   fs.writeFileSync(f, JSON.stringify([...o, ...fresh], null, 1) + "\n");
   fresh.forEach(pushNew);

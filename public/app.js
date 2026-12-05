@@ -36,10 +36,10 @@ $$(".bottomnav button").forEach((b) => b.onclick = () => {
 
 // Section picker
 let section = "all";
-let quizMode = "n1";
+const quizModeBySeg = Object.assign({ modeSeg: "n1", modeSegMock: "n1" }, store.get("n2_mode", {}));
 // Độ khó + phòng thi (N1/N2) theo từng tab, nhớ lựa chọn
 const hardBySeg = Object.assign({ hardSeg: "0.3", hardSegMock: "0.3", hardSegExam: "0.3" }, store.get("n2_hard", {}));
-const levelBySeg = Object.assign({ levelSeg: "n2", levelSegMock: "n2", levelSegExam: "n2" }, store.get("n2_level", {}));
+const levelBySeg = Object.assign({ levelSeg: "n2", levelSegMock: "n2", levelSegExam: "n2", levelSegBoard: "n2" }, store.get("n2_level", {}));
 const LEVEL_LABEL = { n1: "N1", n2: "N2" };
 $$(".seg button").forEach((b) => b.onclick = () => {
   if (b.dataset.hard) {
@@ -60,8 +60,10 @@ $$(".seg button").forEach((b) => b.onclick = () => {
     return;
   }
   if (b.dataset.mode) {
-    $$("#modeSeg button").forEach((x) => x.classList.remove("on"));
-    b.classList.add("on"); quizMode = b.dataset.mode;
+    const seg = b.closest(".seg");
+    seg.querySelectorAll("button").forEach((x) => x.classList.remove("on"));
+    b.classList.add("on");
+    if (seg.id && seg.id in quizModeBySeg) { quizModeBySeg[seg.id] = b.dataset.mode; store.set("n2_mode", quizModeBySeg); }
     return;
   }
   $$(".seg button").forEach((x) => x.classList.remove("on"));
@@ -101,12 +103,12 @@ function renderExamRules() {
     <p>🏆 Điểm nộp lên bảng xếp hạng <b>phòng thi</b> riêng</p>`;
 }
 // Khôi phục nút đã chọn (độ khó/phòng) rồi vẽ nội quy
-for (const segId of ["hardSeg", "hardSegMock", "hardSegExam", "levelSeg", "levelSegMock", "levelSegExam"]) {
+for (const segId of ["hardSeg", "hardSegMock", "hardSegExam", "levelSeg", "levelSegMock", "levelSegExam", "levelSegBoard", "modeSeg", "modeSegMock"]) {
   const seg = document.getElementById(segId);
   if (!seg) continue;
-  const want = (hardBySeg[segId] ?? levelBySeg[segId]);
+  const want = (hardBySeg[segId] ?? levelBySeg[segId] ?? quizModeBySeg[segId]);
   seg.querySelectorAll("button").forEach((x) => {
-    x.classList.toggle("on", (x.dataset.hard ?? x.dataset.level) === want);
+    x.classList.toggle("on", (x.dataset.hard ?? x.dataset.level ?? x.dataset.mode) === want);
   });
 }
 syncHardSlider(hardBySeg.hardSeg || "0.3");
@@ -115,7 +117,7 @@ renderExamRules();
 let timer = null;
 function stopTimer() { if (timer) clearInterval(timer); timer = null; }
 
-async function fetchQuiz(sec, n, hardSegId = "hardSeg", levelSegId = "levelSeg") {
+async function fetchQuiz(sec, n, hardSegId = "hardSeg", levelSegId = "levelSeg", modeSegId = "modeSeg") {
   const ctrl = new AbortController();
   const to = setTimeout(() => ctrl.abort(), 8000);
   try {
@@ -123,7 +125,8 @@ async function fetchQuiz(sec, n, hardSegId = "hardSeg", levelSegId = "levelSeg")
     const ex = recent.length ? `&exclude=${encodeURIComponent(recent.join(","))}` : "";
     const hard = hardBySeg[hardSegId] || "0.3";
     const level = levelBySeg[levelSegId] || "n2";
-    const r = await fetch(`/api/quiz?section=${sec}&n=${n}&mode=${quizMode}&hard=${hard}&level=${level}${ex}`, { signal: ctrl.signal });
+    const mode = quizModeBySeg[modeSegId] || "n1";
+    const r = await fetch(`/api/quiz?section=${sec}&n=${n}&mode=${mode}&hard=${hard}&level=${level}${ex}`, { signal: ctrl.signal });
     if (!r.ok) throw new Error("http " + r.status);
     const qs = await r.json();
     const keep = [...qs.map((q) => q.id), ...recent].slice(0, 200);
@@ -193,7 +196,7 @@ async function startQuiz() {
   const box = $("#quiz");
   box.innerHTML = `<div class="card"><p>⏳ Đang lấy câu hỏi…</p></div>`;
   let qs;
-  try { qs = await fetchQuiz(section, 10, "hardSeg", "levelSeg"); }
+  try { qs = await fetchQuiz(section, 10, "hardSeg", "levelSeg", "modeSeg"); }
   catch { netErr(box, startQuiz); return; }
   if (!qs.length) { box.innerHTML = `<div class="card"><p>Hết câu hỏi mất rồi 😅</p></div>`; return; }
 
@@ -354,7 +357,7 @@ async function startMock() {
   const box = $("#mock");
   box.innerHTML = `<div class="card"><p>⏳ Đang chuẩn bị đề thi…</p></div>`;
   let qs;
-  try { qs = await fetchQuiz("all", 20, "hardSegMock", "levelSegMock"); }
+  try { qs = await fetchQuiz("all", 20, "hardSegMock", "levelSegMock", "modeSegMock"); }
   catch { netErr(box, startMock); return; }
 
   let idx = 0, timeLeft = 600;
@@ -680,7 +683,7 @@ async function startExam() {
       slot.innerHTML = `<p class="hint">📝 Đăng nhập để lên bảng xếp hạng chung.</p>`;
     } else {
       const attempt = (typeof crypto !== "undefined" && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now());
-      const payload = { token: tok, mode: "exam", score: g.score, total: qs.length, duration_sec, client_attempt_id: attempt };
+      const payload = { token: tok, mode: "exam", level: levelBySeg.levelSegExam || "n2", score: g.score, total: qs.length, duration_sec, client_attempt_id: attempt };
       try {
         const j = await postScore(payload);
         slot.innerHTML = `<h3 style="margin:12px 0 4px">🏆 Top 10 phòng thi</h3>` + boardHtml(j.top || [], j.myRank || null);
@@ -800,10 +803,13 @@ function boardHtml(top, myRank) {
 }
 async function renderBoard() {
   const box = $("#board");
+  const level = levelBySeg.levelSegBoard || "n2";
+  const hint = $("#boardHint");
+  if (hint) hint.textContent = `Chỉ tính bài thi thật ${level === "n1" ? "N1 (104 câu)" : "N2 (107 câu)"} · điểm cao nhất thắng, bằng điểm thì ai nhanh hơn thắng.`;
   box.innerHTML = `<p class="board-empty">⏳ Đang tải bảng…</p>`;
   try {
     const tok = myToken();
-    const r = await fetch(`/api/leaderboard?limit=10&mode=exam${tok ? `&token=${encodeURIComponent(tok)}` : ""}`);
+    const r = await fetch(`/api/leaderboard?limit=10&mode=exam&level=${level}${tok ? `&token=${encodeURIComponent(tok)}` : ""}`);
     if (r.status === 503) { box.innerHTML = `<p class="board-empty">Database chưa bật.<br>Báo admin nhé.</p>`; return; }
     const j = await r.json();
     box.innerHTML = boardHtml(j.top || [], j.myRank || null);

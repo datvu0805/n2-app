@@ -10,6 +10,7 @@ create table if not exists scores (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null references users(id),
   mode text not null default 'mock',
+  level text not null default 'n2',
   score int not null,
   total int not null,
   duration_sec int not null,
@@ -17,6 +18,7 @@ create table if not exists scores (
   created_at timestamptz not null default now()
 );
 create index if not exists scores_mode_score_idx on scores(mode, score desc);
+create index if not exists scores_mode_level_score_idx on scores(mode, level, score desc);
 
 create table if not exists progress (
   user_id text not null,
