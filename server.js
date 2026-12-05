@@ -15,15 +15,15 @@ function clean(arr, name) {
   return arr;
 }
 
-const seed = JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"));
+const seed = JSON.parse(fs.readFileSync("data/seed-n1-phase1.json", "utf8"));
 let readingSeed = [];
-try { readingSeed = JSON.parse(fs.readFileSync("data/seed-n2-reading.json", "utf8")); } catch { readingSeed = []; }
+try { readingSeed = JSON.parse(fs.readFileSync("data/seed-n1-reading.json", "utf8")); } catch { readingSeed = []; }
 let listeningSeed = [];
-try { listeningSeed = JSON.parse(fs.readFileSync("data/seed-n2-listening.json", "utf8")); } catch { listeningSeed = []; }
+try { listeningSeed = JSON.parse(fs.readFileSync("data/seed-n1-listening.json", "utf8")); } catch { listeningSeed = []; }
 // Câu sinh tự động (kuromoji QA): chỉ nhận câu đủ chuẩn, id gắn tiền tố gen-
 let genSeed = [];
 try {
-  genSeed = JSON.parse(fs.readFileSync("data/seed-n2-gen.json", "utf8"))
+  genSeed = JSON.parse(fs.readFileSync("data/seed-n1-gen.json", "utf8"))
     .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
       && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && (q.section === "vocab" || q.section === "grammar"));
 } catch { genSeed = []; }
@@ -31,7 +31,7 @@ clean(seed, "phase1"); clean(readingSeed, "reading"); clean(listeningSeed, "list
 const vocabPool = [...seed.filter((q) => q.section === "vocab"), ...genSeed.filter((q) => q.section === "vocab")];
 let genGrammarSeed = [];
 try {
-  genGrammarSeed = JSON.parse(fs.readFileSync("data/seed-n2-gen-grammar.json", "utf8"))
+  genGrammarSeed = JSON.parse(fs.readFileSync("data/seed-n1-gen-grammar.json", "utf8"))
     .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
       && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && q.section === "grammar");
 } catch { genGrammarSeed = []; }

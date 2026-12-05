@@ -8,7 +8,7 @@ import path from "node:path";
 
 const validVocab = {
   id: "cov-v1",
-  level: "N2",
+  level: "N1",
   section: "vocab",
   qtype: "choice",
   stem: "「残業」を読むと？",
@@ -20,7 +20,7 @@ const validVocab = {
 
 const readingNoPassage = {
   id: "cov-r1",
-  level: "N2",
+  level: "N1",
   section: "reading",
   qtype: "choice",
   stem: "Đoạn văn nói gì?",
@@ -32,7 +32,7 @@ const readingNoPassage = {
 
 const listeningA = {
   id: "cov-l1",
-  level: "N2",
+  level: "N1",
   section: "listening",
   qtype: "choice",
   stem: "男の人は何をしますか",
@@ -52,7 +52,7 @@ const listeningDupSpaces = {
 
 const grammarHanabira = {
   id: "cov-g1",
-  level: "N2",
+  level: "N1",
   section: "grammar",
   qtype: "choice",
   stem: "雨が降っている（　）、試合は中止だ。",
@@ -80,11 +80,11 @@ it("loại reading thiếu passage, bắt trùng stem sau chuẩn hoá, nhận g
   expect(out).toMatch(/cov-l2/);
 });
 
-it("báo coverage đủ 4 section theo NEED N2", () => {
+it("báo coverage đủ 4 section theo NEED N1", () => {
   const out = runImport([validVocab, listeningA, grammarHanabira]);
   expect(out).toMatch(/Coverage:/);
-  expect(out).toMatch(/vocab 1\/30/);
-  expect(out).toMatch(/grammar 1\/21/);
-  expect(out).toMatch(/listening 1\/32/);
-  expect(out).toMatch(/reading 0\/24/);
+  expect(out).toMatch(/vocab 1\/40/);
+  expect(out).toMatch(/grammar 1\/40/);
+  expect(out).toMatch(/listening 1\/30/);
+  expect(out).toMatch(/reading 0\/26/);
 });

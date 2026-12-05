@@ -1,5 +1,5 @@
 import { it, expect } from "vitest";
-import seed from "../data/seed-n2-reading.json";
+import seed from "../data/seed-n1-reading.json";
 import { validateQuestion } from "../lib/questions";
 it("reading seed has >=10 valid reading questions with passages", () => {
   const arr = seed as unknown[];

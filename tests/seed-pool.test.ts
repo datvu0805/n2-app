@@ -2,7 +2,7 @@ import { it, expect } from "vitest";
 import { cleanPool } from "../lib/seed-pool";
 
 const goodVocab = {
-  id: "sp-v1", level: "N2", section: "vocab", qtype: "choice",
+  id: "sp-v1", level: "N1", section: "vocab", qtype: "choice",
   stem: "s", choices: ["a", "b", "c", "d"], answer: 0,
   explanation_vi: "vì sao", tags: [],
 };

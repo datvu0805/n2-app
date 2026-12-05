@@ -12,7 +12,7 @@ export async function initQuestionsTable(pool: Queryable): Promise<void> {
   await pool.query(
     `create table if not exists questions (
       id text primary key,
-      level text not null default 'N2',
+      level text not null default 'N1',
       section text not null,
       qtype text not null,
       stem text not null,
