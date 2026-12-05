@@ -23,6 +23,86 @@ export const N2_EXAM: ExamConfig = {
   scaleMax: 60,
 };
 
+// Khung đề N1 chuẩn (chủ dự án chốt 2026-12-06, theo cấu trúc đề thật):
+// - Từ vựng–Hán tự 25: 漢字読み 6, 文脈規定 7, 言い換え 6, 用法 6
+// - Ngữ pháp 20: 文法1 10, 組み立て 5, 文章の文法 5
+// - Đọc hiểu 25: 短文 4, 中文 8, 長文 4, 統合理解 3, 主張 4, 情報検索 2
+// - Nghe 34: 課題理解 5, ポイント理解 6, 概要理解 5, 即時応答 14, 統合理解 4
+// S1 (ngôn ngữ + đọc) 110' = 6600s, S2 (nghe) 60' = 3600s. Tổng 104 câu/170'.
+export const N1_EXAM: ExamConfig = {
+  totalQuestions: 104,
+  durationSec: 10200,
+  passTotal: 100,
+  passPart: 19,
+  scaleMax: 60,
+};
+
+export const N1_VOCAB: Record<string, number> = {
+  "漢字読み": 6, "文脈規定": 7, "言い換え": 6, "用法": 6,
+};
+export const N1_GRAMMAR: Record<string, number> = {
+  "文法1": 10, "組み立て": 5, "文章の文法": 5,
+};
+export const N1_READING: Record<string, number> = {
+  "短文": 4, "中文": 8, "長文": 4, "統合理解": 3, "主張": 4, "情報検索": 2,
+};
+export const N1_LISTENING: Record<string, number> = {
+  "課題理解": 5, "ポイント理解": 6, "概要理解": 5, "即時応答": 14, "統合理解": 4,
+};
+
+export const N1_FULL: FullQuota = {
+  vocab: 25,
+  grammar: 20,
+  reading: 25,
+  listening: 34,
+  s1Sec: 6600,
+  s2Sec: 3600,
+};
+
+function shuffleInPlace<T>(a: T[]): T[] {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+export function buildN1Paper(all: Question[]): FullPaper {
+  const byMondai = (section: string, mondai: string) =>
+    shuffleInPlace(all.filter((q) => q.section === section && q.mondai === mondai));
+  const take = (section: string, quota: Record<string, number>) =>
+    Object.entries(quota).flatMap(([m, k]) => byMondai(section, m).slice(0, k));
+  const v = take("vocab", N1_VOCAB);
+  const g = take("grammar", N1_GRAMMAR);
+  const r = take("reading", N1_READING);
+  const l = take("listening", N1_LISTENING);
+  const s1 = [...v, ...g, ...r];
+  const s2 = [...l];
+  const ids = new Set([...s1, ...s2].map((q) => q.id));
+  const inPaper = (qs: Question[]) => qs.filter((q) => ids.has(q.id)).map((q) => q.id);
+  const coverage = (section: string, quota: Record<string, number>, have: Question[]) => ({
+    need: Object.values(quota).reduce((a, b) => a + b, 0),
+    have: have.length,
+  });
+  return {
+    sections: [
+      { key: "s1", durationSec: N1_FULL.s1Sec, questions: s1 },
+      { key: "s2", durationSec: N1_FULL.s2Sec, questions: s2 },
+    ],
+    parts: [
+      { part: "lang", questionIds: [...inPaper(v), ...inPaper(g)] },
+      { part: "reading", questionIds: inPaper(r) },
+      { part: "listening", questionIds: inPaper(l) },
+    ],
+    coverage: {
+      vocab: coverage("vocab", N1_VOCAB, v),
+      grammar: coverage("grammar", N1_GRAMMAR, g),
+      reading: coverage("reading", N1_READING, r),
+      listening: coverage("listening", N1_LISTENING, l),
+    },
+  };
+}
+
 // Cấu trúc đề thật (chủ dự án chốt 2026-11-29, theo đề mẫu các năm):
 // P1 75 câu/105' (từ vựng 30 + ngữ pháp 21 + đọc 24), P2 32 câu nghe/50'.
 export interface FullQuota {

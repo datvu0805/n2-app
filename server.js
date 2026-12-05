@@ -120,56 +120,26 @@ const server = http.createServer(async (req, res) => {
       return;
     }
     if (url.pathname === "/api/exam" && req.method !== "POST") {
-      // Phòng thi FULL-FORMAT N2 (mirror lib/exam.ts N2_FULL):
-      // S1 75 câu/105' (từ vựng 30 + ngữ pháp 21 + đọc 24),
-      // S2 32 câu nghe/50'. Mỗi khối cắt ở mức min(structure, có sẵn);
-      // coverage cho client hiện "còn thiếu — đang bổ sung".
+      // Phòng thi FULL-FORMAT N1 (mirror lib/exam.ts N1_FULL):
+      // S1 70 câu/110' (từ vựng 25 + ngữ pháp 20 + đọc 25),
+      // S2 34 câu nghe/60'. Mỗi khối cắt ở mức min(structure, có sẵn).
       const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
-      const Q = { vocab: 30, grammar: 21, reading: 24, listening: 32, s1Sec: 6300, s2Sec: 3000 };
-      const poolOf = {
-        vocab: vocabPool,
-        // Phòng thi full-format (ExamPaper answers = number[]) chưa ôm câu sắp xếp
-        // (order cần dãy bấm) — để dành vòng sau; luyện + thi thử đã có.
-        grammar: grammarPool.filter((q) => q.qtype !== "order"),
-        reading: readingSeed,
-        listening: listeningSeed,
-      };
-      // Xáo trộn mỗi lần phát đề để đề không lặp y hệt (pool đọc/nghe hiện vừa đủ
-      // quota nên tập câu có thể trùng, nhưng thứ tự luôn khác; exclude xoay vòng).
-      const shuffle = (arr) => {
-        const a = [...arr];
-        for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[a[i], a[j]] = [a[j], a[i]]; }
-        return a;
-      };
-      const takeFresh = (pool, k) => {
-        const fresh = pool.filter((q) => !skip.has(q.id));
-        return shuffle(fresh.length >= k ? fresh : pool).slice(0, Math.max(0, k));
-      };
-      const pick = {
-        vocab: takeFresh(poolOf.vocab, Q.vocab),
-        grammar: takeFresh(poolOf.grammar, Q.grammar),
-        reading: takeFresh(poolOf.reading, Q.reading),
-        listening: takeFresh(poolOf.listening, Q.listening),
-      };
-      const s1 = [...pick.vocab, ...pick.grammar, ...pick.reading];
-      const s2 = [...pick.listening];
-      const inPaper = (arr) => [...s1, ...s2].filter((q) => arr.includes(q)).map((q) => q.id);
+      // Đề chuẩn N1 theo mondai (lib/exam.ts N1_*): vocab 25 (6/7/6/6), grammar 20
+      // (10/5/5), reading 25 (4/8/4/3/4/2), listening 34 (5/6/5/14/4). S1 70 câu/110', S2 34 câu/60'.
+      const { buildN1Paper } = await import("./lib/exam.ts");
+      // Phòng thi full-format (answers = number[]) chưa ôm câu sắp xếp
+      // (order cần dãy bấm) — để dành vòng sau; luyện + thi thử đã có.
+      const base = [...vocabPool, ...grammarPool.filter((q) => q.qtype !== "order"), ...readingSeed, ...listeningSeed];
+      let paper = buildN1Paper(base.filter((q) => !skip.has(q.id)));
+      const short = Object.values(paper.coverage).some((c) => c.have < c.need);
+      if (short) paper = buildN1Paper(base); // hết câu mới thì dùng lại câu cũ
       send(res, 200, {
         sections: [
-          { key: "s1", label: "Phần 1 · Ngôn ngữ + Đọc hiểu (105 phút)", durationSec: Q.s1Sec, questions: s1 },
-          { key: "s2", label: "Phần 2 · Nghe hiểu (50 phút)", durationSec: Q.s2Sec, questions: s2 },
+          { key: "s1", label: "Phần 1 · Ngôn ngữ + Đọc hiểu (110 phút)", durationSec: paper.sections[0].durationSec, questions: paper.sections[0].questions },
+          { key: "s2", label: "Phần 2 · Nghe hiểu (60 phút)", durationSec: paper.sections[1].durationSec, questions: paper.sections[1].questions },
         ],
-        parts: [
-          { part: "lang", questionIds: [...inPaper(poolOf.vocab), ...inPaper(poolOf.grammar)] },
-          { part: "reading", questionIds: inPaper(poolOf.reading) },
-          { part: "listening", questionIds: inPaper(poolOf.listening) },
-        ],
-        coverage: {
-          vocab: { need: Q.vocab, have: pick.vocab.length },
-          grammar: { need: Q.grammar, have: pick.grammar.length },
-          reading: { need: Q.reading, have: pick.reading.length },
-          listening: { need: Q.listening, have: pick.listening.length },
-        },
+        parts: paper.parts,
+        coverage: paper.coverage,
       });
       return;
     }
