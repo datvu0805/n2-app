@@ -36,24 +36,97 @@ $$(".bottomnav button").forEach((b) => b.onclick = () => {
 
 // Section picker
 let section = "all";
+let quizMode = "n1";
+// Độ khó + phòng thi (N1/N2) theo từng tab, nhớ lựa chọn
+const hardBySeg = Object.assign({ hardSeg: "0.3", hardSegMock: "0.3", hardSegExam: "0.3" }, store.get("n2_hard", {}));
+const levelBySeg = Object.assign({ levelSeg: "n2", levelSegMock: "n2", levelSegExam: "n2" }, store.get("n2_level", {}));
+const LEVEL_LABEL = { n1: "N1", n2: "N2" };
 $$(".seg button").forEach((b) => b.onclick = () => {
+  if (b.dataset.hard) {
+    const seg = b.closest(".seg");
+    seg.querySelectorAll("button").forEach((x) => x.classList.remove("on"));
+    b.classList.add("on");
+    if (seg.id && seg.id in hardBySeg) { hardBySeg[seg.id] = b.dataset.hard; store.set("n2_hard", hardBySeg); }
+    // tab Luyện: nút preset đồng bộ thanh trượt %
+    if (seg.id === "hardSeg") syncHardSlider(b.dataset.hard);
+    return;
+  }
+  if (b.dataset.level) {
+    const seg = b.closest(".seg");
+    seg.querySelectorAll("button").forEach((x) => x.classList.remove("on"));
+    b.classList.add("on");
+    if (seg.id && seg.id in levelBySeg) { levelBySeg[seg.id] = b.dataset.level; store.set("n2_level", levelBySeg); }
+    if (seg.id === "levelSegExam") renderExamRules();
+    return;
+  }
+  if (b.dataset.mode) {
+    $$("#modeSeg button").forEach((x) => x.classList.remove("on"));
+    b.classList.add("on"); quizMode = b.dataset.mode;
+    return;
+  }
   $$(".seg button").forEach((x) => x.classList.remove("on"));
   b.classList.add("on"); section = b.dataset.sec;
 });
 
+const hardRange = $("#hardRange"), hardVal = $("#hardVal");
+function syncHardSlider(ratio) {
+  const pct = Math.round(Number(ratio) * 100);
+  if (hardRange) hardRange.value = pct;
+  if (hardVal) hardVal.textContent = pct + "%";
+}
+if (hardRange) hardRange.oninput = () => {
+  const pct = Number(hardRange.value);
+  hardBySeg.hardSeg = String(pct / 100);
+  store.set("n2_hard", hardBySeg);
+  if (hardVal) hardVal.textContent = pct + "%";
+  // khớp preset nào thì sáng nút đó, không thì bỏ sáng hết (= tùy chỉnh)
+  $$("#hardSeg button").forEach((x) => {
+    x.classList.toggle("on", Math.abs(Number(x.dataset.hard) * 100 - pct) < 1e-9);
+  });
+};
+// Nội quy phòng thi theo cấp độ (S1/S2, ngưỡng đỗ)
+function renderExamRules() {
+  const lv = levelBySeg.levelSegExam || "n2";
+  const title = $("#examTitle"), rules = $("#examRules");
+  if (title) title.textContent = lv === "n1" ? "⛩️ Phòng thi N1 — đúng cấu trúc thi thật" : "🏫 Phòng thi N2 — đúng cấu trúc thi thật";
+  if (!rules) return;
+  const pass = lv === "n1" ? "≥100" : "≥90";
+  const s1 = lv === "n1" ? "từ vựng 25 + ngữ pháp 20 + đọc hiểu 25 = <b>70 câu / 110 phút</b>" : "từ vựng 30 + ngữ pháp 21 + đọc hiểu 24 = <b>75 câu / 105 phút</b>";
+  const s2 = lv === "n1" ? "nghe hiểu <b>34 câu / 60 phút</b>" : "nghe hiểu <b>32 câu / 50 phút</b>";
+  rules.innerHTML = `
+    <p>📝 <b>Phần 1</b>: ${s1}</p>
+    <p>🎧 <b>Phần 2</b>: ${s2} — mỗi câu phát <b>1 lần</b> (giọng máy miễn phí)</p>
+    <p>📊 Điểm quy đổi <b>/180</b> theo 3 đầu — đỗ cần <b>${pass}</b>, <b>&lt;19</b> một đầu là trượt (điểm liệt)</p>
+    <p>🔒 Hết Phần 1 <b>tự khóa bài</b>, không quay lại được — như thi thật thu bài</p>
+    <p>🏆 Điểm nộp lên bảng xếp hạng <b>phòng thi</b> riêng</p>`;
+}
+// Khôi phục nút đã chọn (độ khó/phòng) rồi vẽ nội quy
+for (const segId of ["hardSeg", "hardSegMock", "hardSegExam", "levelSeg", "levelSegMock", "levelSegExam"]) {
+  const seg = document.getElementById(segId);
+  if (!seg) continue;
+  const want = (hardBySeg[segId] ?? levelBySeg[segId]);
+  seg.querySelectorAll("button").forEach((x) => {
+    x.classList.toggle("on", (x.dataset.hard ?? x.dataset.level) === want);
+  });
+}
+syncHardSlider(hardBySeg.hardSeg || "0.3");
+renderExamRules();
+
 let timer = null;
 function stopTimer() { if (timer) clearInterval(timer); timer = null; }
 
-async function fetchQuiz(sec, n) {
+async function fetchQuiz(sec, n, hardSegId = "hardSeg", levelSegId = "levelSeg") {
   const ctrl = new AbortController();
   const to = setTimeout(() => ctrl.abort(), 8000);
   try {
     const recent = store.get("n2_recent", []);
     const ex = recent.length ? `&exclude=${encodeURIComponent(recent.join(","))}` : "";
-    const r = await fetch(`/api/quiz?section=${sec}&n=${n}${ex}`, { signal: ctrl.signal });
+    const hard = hardBySeg[hardSegId] || "0.3";
+    const level = levelBySeg[levelSegId] || "n2";
+    const r = await fetch(`/api/quiz?section=${sec}&n=${n}&mode=${quizMode}&hard=${hard}&level=${level}${ex}`, { signal: ctrl.signal });
     if (!r.ok) throw new Error("http " + r.status);
     const qs = await r.json();
-    const keep = [...qs.map((q) => q.id), ...recent].slice(0, 60);
+    const keep = [...qs.map((q) => q.id), ...recent].slice(0, 200);
     store.set("n2_recent", keep);
     return qs;
   } finally { clearTimeout(to); }
@@ -120,7 +193,7 @@ async function startQuiz() {
   const box = $("#quiz");
   box.innerHTML = `<div class="card"><p>⏳ Đang lấy câu hỏi…</p></div>`;
   let qs;
-  try { qs = await fetchQuiz(section, 10); }
+  try { qs = await fetchQuiz(section, 10, "hardSeg", "levelSeg"); }
   catch { netErr(box, startQuiz); return; }
   if (!qs.length) { box.innerHTML = `<div class="card"><p>Hết câu hỏi mất rồi 😅</p></div>`; return; }
 
@@ -281,7 +354,7 @@ async function startMock() {
   const box = $("#mock");
   box.innerHTML = `<div class="card"><p>⏳ Đang chuẩn bị đề thi…</p></div>`;
   let qs;
-  try { qs = await fetchQuiz("all", 20); }
+  try { qs = await fetchQuiz("all", 20, "hardSegMock", "levelSegMock"); }
   catch { netErr(box, startMock); return; }
 
   let idx = 0, timeLeft = 600;
@@ -413,8 +486,10 @@ async function fetchExam() {
   const to = setTimeout(() => ctrl.abort(), 15000);
   try {
     const recent = store.get("n2_recent", []);
-    const ex = recent.length ? `?exclude=${encodeURIComponent(recent.join(","))}` : "";
-    const r = await fetch(`/api/exam${ex}`, { signal: ctrl.signal });
+    const level = levelBySeg.levelSegExam || "n2";
+    const params = [`level=${level}`, `hard=${hardBySeg.hardSegExam || "0.3"}`];
+    if (recent.length) params.push(`exclude=${encodeURIComponent(recent.join(","))}`);
+    const r = await fetch(`/api/exam?${params.join("&")}`, { signal: ctrl.signal });
     if (!r.ok) throw new Error("http " + r.status);
     const paper = await r.json();
     const all = paper.sections.flatMap((s) => s.questions);
@@ -424,7 +499,8 @@ async function fetchExam() {
   } finally { clearTimeout(to); }
 }
 // Quy đổi tham khảo: mỗi phần → /60, tổng → /180 (JLPT thật dùng IRT, không công bố).
-function gradeExamClient(picks, paper) {
+// N1 đỗ ≥100, N2 đỗ ≥90; liệt <19/60 chung cả 2 cấp độ.
+function gradeExamClient(picks, paper, level = "n2") {
   let score = 0;
   const parts = {};
   for (const p of paper.parts) {
@@ -441,7 +517,8 @@ function gradeExamClient(picks, paper) {
   score = paper.questions.filter((q, i) => picks[i] === q.answer).length;
   const scaledTotal = paper.questions.length === 0 ? 0 : Math.round(score / paper.questions.length * 180);
   const failedParts = Object.keys(parts).filter((k) => parts[k].scaled !== null && parts[k].scaled < 19);
-  return { score, scaledTotal, parts, failedParts, pass: scaledTotal >= 90 && failedParts.length === 0 };
+  const passTotal = level === "n1" ? 100 : 90;
+  return { score, scaledTotal, parts, failedParts, pass: scaledTotal >= passTotal && failedParts.length === 0 };
 }
 async function startExam() {
   stopTimer();
@@ -576,7 +653,7 @@ async function startExam() {
     if (submitting) return;
     submitting = true;
     stopTimer();
-    const g = gradeExamClient(picks, { questions: qs, parts: paper.parts });
+    const g = gradeExamClient(picks, { questions: qs, parts: paper.parts }, levelBySeg.levelSegExam || "n2");
     const rows = qs.map((q, i) => ({ q, pick: picks[i], ok: picks[i] === q.answer }));
     const st = xp();
     if (g.pass) { st.vocab += 30; st.streak += 1; store.set("xp", st); renderXp(); xpFloat("+30 XP 🎉"); buzz(true); }

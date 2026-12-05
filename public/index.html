@@ -64,6 +64,23 @@
           <button data-sec="reading">📖 Đọc hiểu</button>
           <button data-sec="listening">🎧 Nghe hiểu</button>
         </div>
+        <div class="seg" id="levelSeg" role="group" aria-label="Chọn phòng">
+          <button data-level="n2" class="on">🏫 Phòng N2</button>
+          <button data-level="n1">⛩️ Phòng N1</button>
+        </div>
+        <div class="seg" id="modeSeg" role="group" aria-label="Chọn chế độ">
+          <button data-mode="n1" class="on">🎯 Sát đề N1</button>
+          <button data-mode="all">📚 Luyện thêm</button>
+        </div>
+        <div class="seg" id="hardSeg" role="group" aria-label="Chọn độ khó">
+          <button data-hard="0.15">🌱 Nhẹ nhàng</button>
+          <button data-hard="0.3" class="on">⚖️ Cân bằng</button>
+          <button data-hard="0.5">🔥 Thử thách</button>
+        </div>
+        <div class="hard-custom">
+          <label for="hardRange">Tỉ lệ câu khó: <b id="hardVal">30%</b></label>
+          <input type="range" id="hardRange" min="0" max="100" step="5" value="30">
+        </div>
         <button id="startBtn" class="btn-big">▶ Bắt đầu</button>
         <p class="hint">10 câu · 30 giây/câu · trả lời sai vẫn được giải thích ngay</p>
       </div>
@@ -75,6 +92,15 @@
       <div class="start-card card mock-card">
         <p class="hello">🎯 Thi thử như thi thật!</p>
         <p class="hint">20 câu · 10 phút · <b>không</b> hiện đáp án giữa chừng.<br>Nộp bài mới biết điểm.</p>
+        <div class="seg" id="levelSegMock" role="group" aria-label="Chọn phòng">
+          <button data-level="n2" class="on">🏫 Phòng N2</button>
+          <button data-level="n1">⛩️ Phòng N1</button>
+        </div>
+        <div class="seg" id="hardSegMock" role="group" aria-label="Chọn độ khó">
+          <button data-hard="0.15">🌱 Nhẹ nhàng</button>
+          <button data-hard="0.3" class="on">⚖️ Cân bằng</button>
+          <button data-hard="0.5">🔥 Thử thách</button>
+        </div>
         <button id="mockBtn" class="btn-big btn-mock">Bắt đầu thi thử</button>
       </div>
       <div id="mock"></div>
@@ -83,13 +109,16 @@
     <!-- PHÒNG THI -->
     <section id="tab-exam" hidden>
       <div class="start-card card exam-card">
-        <p class="hello">⛩️ Phòng thi N2 — đúng cấu trúc thi thật</p>
-        <div class="rules">
-          <p>📝 <b>Phần 1</b>: từ vựng 30 + ngữ pháp 21 + đọc hiểu 24 = <b>75 câu / 105 phút</b></p>
-          <p>🎧 <b>Phần 2</b>: nghe hiểu <b>32 câu / 50 phút</b> — mỗi câu phát <b>1 lần</b> (giọng máy miễn phí)</p>
-          <p>📊 Điểm quy đổi <b>/180</b> theo 3 đầu — đỗ cần <b>≥90</b>, <b>&lt;19</b> một đầu là trượt (điểm liệt)</p>
-          <p>🔒 Hết Phần 1 <b>tự khóa bài</b>, không quay lại được — như thi thật thu bài</p>
-          <p>🏆 Điểm nộp lên bảng xếp hạng <b>phòng thi</b> riêng</p>
+        <p class="hello" id="examTitle">🏫 Phòng thi N2 — đúng cấu trúc thi thật</p>
+        <div class="rules" id="examRules"></div>
+        <div class="seg" id="levelSegExam" role="group" aria-label="Chọn phòng">
+          <button data-level="n2" class="on">🏫 Phòng N2</button>
+          <button data-level="n1">⛩️ Phòng N1</button>
+        </div>
+        <div class="seg" id="hardSegExam" role="group" aria-label="Chọn độ khó">
+          <button data-hard="0.15">🌱 Nhẹ nhàng</button>
+          <button data-hard="0.3" class="on">⚖️ Cân bằng</button>
+          <button data-hard="0.5">🔥 Thử thách</button>
         </div>
         <button id="examBtn" class="btn-big btn-exam">Vào phòng thi</button>
         <p class="hint">Thi nghiêm như thi thật: chọn đáp án rồi mới được sang câu khác? Không — được xem lại, đổi đáp án thoải mái trước khi nộp.</p>

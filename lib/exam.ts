@@ -1,4 +1,5 @@
 import type { Question } from "./questions.js";
+import { mixDifficulty } from "./quiz.ts";
 
 // Khung phòng thi bám JLPT N2 thật (docs/research/n2-exam-structure.md §1):
 // 3 đầu điểm × 60 = 180, đỗ khi tổng ≥ 90 và không đầu nào dưới 19 (điểm liệt).
@@ -59,6 +60,21 @@ export const N1_FULL: FullQuota = {
   s2Sec: 3600,
 };
 
+// Mondai chuẩn N1 (dùng chung cho phòng thi + quiz "sát đề").
+// Câu ngoài danh sách này (vd 表記 di sản N2, 聞き取り generic) vẫn nằm
+// trong bank để luyện thêm nhưng không lọt vào đề/chế độ sát đề.
+export const N1_MONDAI: Record<string, Set<string>> = {
+  vocab: new Set(Object.keys(N1_VOCAB)),
+  grammar: new Set(Object.keys(N1_GRAMMAR)),
+  reading: new Set(Object.keys(N1_READING)),
+  listening: new Set(Object.keys(N1_LISTENING)),
+};
+
+export function isN1Mondai(section: string, mondai?: string | null): boolean {
+  const allow = N1_MONDAI[section];
+  return !!allow && typeof mondai === "string" && allow.has(mondai);
+}
+
 function shuffleInPlace<T>(a: T[]): T[] {
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -67,11 +83,14 @@ function shuffleInPlace<T>(a: T[]): T[] {
   return a;
 }
 
-export function buildN1Paper(all: Question[]): FullPaper {
+export function buildN1Paper(all: Question[], seen?: Set<string>, repeatP = 0.05, hardRatio = 0.3): FullPaper {
+  // Câu đã gặp: chỉ quay lại với xác suất repeatP (mặc định 5%) thay vì loại cứng.
+  // Mỗi mondai trộn khó/vừa theo hardRatio (mặc định 30% khó) + rải đều câu khó.
+  const isSeen = (q: Question) => !!seen?.has(q.id);
   const byMondai = (section: string, mondai: string) =>
     shuffleInPlace(all.filter((q) => q.section === section && q.mondai === mondai));
   const take = (section: string, quota: Record<string, number>) =>
-    Object.entries(quota).flatMap(([m, k]) => byMondai(section, m).slice(0, k));
+    Object.entries(quota).flatMap(([m, k]) => mixDifficulty(byMondai(section, m), k, hardRatio, isSeen, repeatP));
   const v = take("vocab", N1_VOCAB);
   const g = take("grammar", N1_GRAMMAR);
   const r = take("reading", N1_READING);
@@ -129,12 +148,19 @@ export interface FullPaper {
   coverage: Record<"vocab" | "grammar" | "reading" | "listening", { need: number; have: number }>;
 }
 
-export function buildFullPaper(all: Question[], quota: FullQuota = N2_FULL): FullPaper {
+export function buildFullPaper(
+  all: Question[], quota: FullQuota = N2_FULL,
+  seen?: Set<string>, repeatP = 0.05, hardRatio = 0.3,
+): FullPaper {
+  // N2: trộn mềm từng khối (lặp 5%, khó/vừa rải đều) rồi cắt quota — giữ nguyên
+  // cấu trúc khối nên test cũ (đếm theo khối) vẫn đúng.
+  const isSeen = (q: Question) => !!seen?.has(q.id);
+  const prep = (qs: Question[]) => mixDifficulty(qs, qs.length, hardRatio, isSeen, repeatP);
   const pool = {
-    vocab: all.filter((q) => q.section === "vocab"),
-    grammar: all.filter((q) => q.section === "grammar"),
-    reading: all.filter((q) => partOfQuestion(q) === "reading"),
-    listening: all.filter((q) => partOfQuestion(q) === "listening"),
+    vocab: prep(all.filter((q) => q.section === "vocab")),
+    grammar: prep(all.filter((q) => q.section === "grammar")),
+    reading: prep(all.filter((q) => partOfQuestion(q) === "reading")),
+    listening: prep(all.filter((q) => partOfQuestion(q) === "listening")),
   } as const;
   const take = (k: keyof typeof pool) => pool[k].slice(0, quota[k]);
   const s1 = [...take("vocab"), ...take("grammar"), ...take("reading")];

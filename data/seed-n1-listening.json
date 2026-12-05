@@ -3701,5 +3701,925 @@
    "bank:curated",
    "gloss:vi"
   ]
+ },
+ {
+  "id": "li-t1",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答60】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "はい、帰ってまいりました。",
+   "いいえ、まだ帰っていませんでした。",
+   "はい、5時に帰ってやりました。",
+   "はい、5時に帰られました。"
+  ],
+  "answer": 3,
+  "transcript": "課長はもうお帰りになりましたか。",
+  "audio_url": null,
+  "explanation_vi": "上司の行動には尊敬語「帰られる」。「帰ってやる」は恩着せがましく×。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t2",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答61】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "はい、見てやります。",
+   "いいえ、見ません。",
+   "はい、拝見いたします。",
+   "はい、見せてあげます。"
+  ],
+  "answer": 2,
+  "transcript": "部長、この書類に目を通していただけますか。",
+  "audio_url": null,
+  "explanation_vi": "目上の依頼には謙譲語「拝見いたします」。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t3",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答62】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "はい、待ちました。",
+   "いいえ、待たせていませんよ早くして。",
+   "いいえ、こちらこそ貴重なお時間をいただき、ありがとうございました。",
+   "どうもお先に。"
+  ],
+  "answer": 2,
+  "transcript": "お待たせして誠に申し訳ございませんでした。",
+  "audio_url": null,
+  "explanation_vi": "丁寧な詫びには相手を立てる丁寧な返し。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t4",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答63】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "いいえ、同席ではありません。",
+   "はい、同席してあげます。",
+   "ええ、ぜひご一緒しましょう。",
+   "どうもお疲れさま。"
+  ],
+  "answer": 2,
+  "transcript": "ご都合がよろしければ、同席させていただけますか。",
+  "audio_url": null,
+  "explanation_vi": "丁寧な申し出には快諾か理由付きの丁寧な断り。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t5",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答64】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "いいえ、辞退ではありません。",
+   "そうですか、残念です。またの機会にお願いします。",
+   "どうもごちそうさま。",
+   "はい、辞退しなさい。"
+  ],
+  "answer": 1,
+  "transcript": "せっかくですが、今回は辞退させていただきます。",
+  "audio_url": null,
+  "explanation_vi": "丁寧な断りには引き下がり＋次回への含み。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t6",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答65】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "いいえ、お役に立てて光栄です。",
+   "いいえ、足ではありません。",
+   "はい、足労しました。",
+   "どうもお先に失礼。"
+  ],
+  "answer": 0,
+  "transcript": "ご足労いただき、ありがとうございました。",
+  "audio_url": null,
+  "explanation_vi": "「ご足労」への返しは謙遜＋光栄。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t7",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答66】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "いいえ、配慮です。",
+   "どうもごちそうさま。",
+   "はい、配慮しました。",
+   "お役に立てて何よりです。"
+  ],
+  "answer": 3,
+  "transcript": "ご配慮いただき、感謝申し上げます。",
+  "audio_url": null,
+  "explanation_vi": "感謝には「何よりです」で謙虚に受ける。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t8",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答67】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "いいえ、恐縮ですよろしく。",
+   "はい、無理です。",
+   "いいえ、できる限り対応いたします。",
+   "どうもお待たせ。"
+  ],
+  "answer": 2,
+  "transcript": "無理を申しまして、恐縮です。",
+  "audio_url": null,
+  "explanation_vi": "無理なお願いには前向きな対応を示す。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t9",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答68】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "かしこまりました。確認次第ご連絡いたします。",
+   "いいえ、幸いではありません。",
+   "どうもお先に。",
+   "はい、手がすきません。"
+  ],
+  "answer": 0,
+  "transcript": "お手すきの際にご確認いただけますと幸いです。",
+  "audio_url": null,
+  "explanation_vi": "柔らかい依頼には丁寧な受諾＋報告の約束。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t10",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答69】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "はい、ご馳走でしたね。",
+   "いいえ、粗末なものでお恥ずかしい限りです。",
+   "どうもお疲れさま。",
+   "いいえ、馳走しませんでした。"
+  ],
+  "answer": 1,
+  "transcript": "先日はご馳走になり、ありがとうございました。",
+  "audio_url": null,
+  "explanation_vi": "事後の礼にはもてなし側の謙遜が定型。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t11",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答70】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "どうもごちそうさま。",
+   "うん、何かな。",
+   "はい、相談してあげます。",
+   "いいえ、相談ではありません。"
+  ],
+  "answer": 1,
+  "transcript": "部長、会議の件でご相談がございます。",
+  "audio_url": null,
+  "explanation_vi": "目下からの相談には用件を促す。慇懃すぎる返しは不自然。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t12",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答71】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "うん、報告しておいてくれ。",
+   "はい、入れてあげます。",
+   "いいえ、耳です。",
+   "どうもお待たせ。"
+  ],
+  "answer": 0,
+  "transcript": "この提案、社長のお耳に入れておいたほうがいいでしょうか。",
+  "audio_url": null,
+  "explanation_vi": "上司への進言には判断＋指示が自然。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t13",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答72】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "わかりました。お気をつけてお越しください。",
+   "どうもお先に。",
+   "いいえ、遅延です。",
+   "はい、遅れてください。"
+  ],
+  "answer": 0,
+  "transcript": "電車の遅延で、10分ほど遅れそうです。",
+  "audio_url": null,
+  "explanation_vi": "遅延連絡には受諾＋気遣い。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t14",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答73】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "いいえ、キャンセルです。",
+   "前日まででしたら無料でございます。",
+   "はい、かかってあげます。",
+   "どうもごちそうさま。"
+  ],
+  "answer": 1,
+  "transcript": "キャンセル料はかかりますか。",
+  "audio_url": null,
+  "explanation_vi": "問い合わせには条件付きで正確に答える。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t15",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答74】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "はい、少々お待ちくださいませ。",
+   "いいえ、領収書です。",
+   "はい、領収してあげます。",
+   "どうもお先に失礼。"
+  ],
+  "answer": 0,
+  "transcript": "領収書をいただけますか。",
+  "audio_url": null,
+  "explanation_vi": "接客の定型:丁寧に待たせる。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t16",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答75】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "どうもお疲れさま。",
+   "はい、試着してあげます。",
+   "はい、ご自由にお試しください。",
+   "いいえ、試着です。"
+  ],
+  "answer": 2,
+  "transcript": "試着してもよろしいですか。",
+  "audio_url": null,
+  "explanation_vi": "許可求めには丁寧な許可。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t17",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答76】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "はい、撮ってあげます。",
+   "どうもお待たせ。",
+   "いいえ、写真です。",
+   "申し訳ありませんが、館内はご遠慮いただいております。"
+  ],
+  "answer": 3,
+  "transcript": "写真を撮っても構いませんか。",
+  "audio_url": null,
+  "explanation_vi": "禁止事項は理由＋丁寧な断りが定型。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t18",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答77】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "どうもごちそうさま。",
+   "はい、もちろんです。どこがご不明でしょうか。",
+   "いいえ、説明です。",
+   "はい、説明してあげました。"
+  ],
+  "answer": 1,
+  "transcript": "もう一度説明していただけますか。",
+  "audio_url": null,
+  "explanation_vi": "再説明の依頼には快諾＋不明点の確認。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t19",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答78】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "どうもお先に。",
+   "はい、私はこう考えます。",
+   "いいえ、意見です。",
+   "はい、聞かせてあげます。"
+  ],
+  "answer": 1,
+  "transcript": "ご意見をお聞かせ願えますか。",
+  "audio_url": null,
+  "explanation_vi": "意見を求められたら意見を述べる。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t20",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答79】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "どうもごちそうさま。",
+   "そうですか。では、お気をつけて。",
+   "いいえ、結構ですよ見送り。",
+   "はい、見送ってあげます。"
+  ],
+  "answer": 1,
+  "transcript": "お見送りは結構ですよ。",
+  "audio_url": null,
+  "explanation_vi": "遠慮には引き下がり＋気遣い。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t21",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答80】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "どうぞ、召し上がれ。",
+   "いいえ、頂戴です。",
+   "どうもお疲れさま。",
+   "はい、頂戴してあげます。"
+  ],
+  "answer": 0,
+  "transcript": "お先に頂戴いたします。",
+  "audio_url": null,
+  "explanation_vi": "食事前の謙譲には勧めの言葉。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t22",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答81】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "どうもお待たせ。",
+   "はい、無理です。",
+   "こちらこそ、何かございましたらお申しつけください。",
+   "いいえ、無理ですよろしく。"
+  ],
+  "answer": 2,
+  "transcript": "ご無理を申し上げますが、何卒よろしくお願いいたします。",
+  "audio_url": null,
+  "explanation_vi": "丁重な依頼には丁重な受諾。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t23",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答82】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "いいえ、お招きいただき光栄です。",
+   "いいえ、恐縮です来ました。",
+   "どうもお先に。",
+   "はい、忙しいです。"
+  ],
+  "answer": 0,
+  "transcript": "本日はお忙しい中、お越しいただき恐縮です。",
+  "audio_url": null,
+  "explanation_vi": "迎える側の恐縮には来訪の光栄で返す。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t24",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答83】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "はい、検討してあげます。",
+   "いいえ、検討です。",
+   "どうもごちそうさま。",
+   "承知いたしました。検討のうえ、改めてご連絡いたします。"
+  ],
+  "answer": 3,
+  "transcript": "ご検討のほど、よろしくお願い申し上げます。",
+  "audio_url": null,
+  "explanation_vi": "ビジネス文末の定型には受諾＋報告約束。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-e5",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "女の人はこれからどうしますか。",
+  "choices": [
+   "環境問題全般の資料を完成させる",
+   "食品ロスに絞って資料を作り直す",
+   "発表を取りやめる",
+   "テーマをさらに広げる"
+  ],
+  "answer": 1,
+  "transcript": "W: 先生、来週のゼミの発表なんですが、資料がまだ半分しかできていません。\nM: テーマが広すぎるんじゃないか。絞った方がいいよ。\nW: 環境問題全般を扱おうと思っていたんですが。\nM: それでは1回の発表では収まらない。食品ロスだけに絞ってみたらどうかな。\nW: わかりました。食品ロスに絞って作り直します。",
+  "audio_url": null,
+  "explanation_vi": "テーマを食品ロスに絞って作り直す。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-e6",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "どのように予約することにしたか。",
+  "choices": [
+   "離れた旅館に素泊まりで",
+   "駅前のビジネスホテルに朝食付きで",
+   "駅前のビジネスホテルに素泊まりで",
+   "まだ決めていない"
+  ],
+  "answer": 1,
+  "transcript": "M: 来月の出張のホテルなんですが、駅前のビジネスホテルと少し離れた旅館、どちらにしますか。\nW: 旅館は静かでいいですが、朝の移動が心配です。\nM: 会議は9時開始ですからね。駅前なら歩いて行けます。\nW: では、駅前のビジネスホテルにしてください。朝食付きのプランでお願いします。\nM: わかりました。朝食付きで押さえます。",
+  "audio_url": null,
+  "explanation_vi": "移動優先で駅前＋朝食付き。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-e7",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "どこで開くことにしたか。",
+  "choices": [
+   "市民グラウンド",
+   "校庭",
+   "体育館",
+   "まだ決まっていない"
+  ],
+  "answer": 1,
+  "transcript": "W: 運動会の場所なんですが、校庭と市民グラウンドで迷っています。\nM: 校庭は狭いですが、準備が楽ですね。\nW: グラウンドは広いですが、借りるのにお金がかかります。\nM: 予算は厳しいからな。人数は何人だっけ。\nW: 300人です。校庭でも何とか入ります。\nM: では、校庭にしよう。費用をかけずに済む。",
+  "audio_url": null,
+  "explanation_vi": "予算優先で校庭に決定。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-e8",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "どうすることにしたか。",
+  "choices": [
+   "A社に保証1年で頼む",
+   "B社に保証3年で頼む",
+   "両社に頼む",
+   "見送る"
+  ],
+  "answer": 1,
+  "transcript": "M: 新しいパソコンの見積もりなんですが、A社は安いが保証が1年、B社は高いが保証が3年です。\nW: パソコンは長く使いますから、保証は大事ですね。\nM: 使い方を考えると、3年は安心だね。\nW: では、B社にしましょう。納期は確認しましたか。\nM: 来週の金曜だそうです。\nW: わかりました。B社で進めてください。",
+  "audio_url": null,
+  "explanation_vi": "保証重視でB社に決定。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-e9",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "離職の主な原因は何か。",
+  "choices": [
+   "給料の低さ",
+   "人間関係",
+   "仕事のきつさ",
+   "通勤時間"
+  ],
+  "answer": 1,
+  "transcript": "W: 最近、若い社員の離職が多いんですが、何が原因でしょう。\nM: 給料の問題だと思っていたが、アンケートでは人間関係が1位だったよ。\nW: そうなんですか。てっきり待遇だと思っていました。\nM: 上司との面談を増やすことから始めようか。\nW: 賛成です。まずは話を聞く場を作りましょう。",
+  "audio_url": null,
+  "explanation_vi": "アンケートで人間関係が1位。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-e10",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "客が増えない理由として考えられるのは何か。",
+  "choices": [
+   "味が悪いから",
+   "場所がわかりにくく宣伝不足だから",
+   "値段が高いから",
+   "駅から遠いから"
+  ],
+  "answer": 1,
+  "transcript": "M: この店は味はいいのに、客が増えないんだよな。\nW: 場所がわかりにくいんです。看板も小さいですし。\nM: 確かに。駅から5分なのに、案内が何もない。\nW: SNSで宣伝して、地図をわかりやすくするのはどうでしょう。\nM: それだね。まずは知ってもらうことが先決だ。",
+  "audio_url": null,
+  "explanation_vi": "場所＋宣伝不足が原因。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-e11",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "女の人が求めているのは何か。",
+  "choices": [
+   "毎月の食材一覧",
+   "調味料まで含めた詳細な表",
+   "アレルギーの検査",
+   "給食の中止"
+  ],
+  "answer": 1,
+  "transcript": "W: 子どものアレルギーが心配で、給食の内容を確認したいんですが。\nM: 使う食材の一覧は毎月配っていますよ。\nW: それは見ていますが、調味料まではわからなくて。\nM: 調味料まで含めた詳細な表も用意できます。職員室にありますよ。\nW: ありがとうございます。では、そちらを見せてください。",
+  "audio_url": null,
+  "explanation_vi": "調味料まで含めた詳細表を求めている。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-e12",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "どう対応することにしたか。",
+  "choices": [
+   "締め切りを延ばす",
+   "延ばさずにリマインドを増やす",
+   "注意する",
+   "何もしない"
+  ],
+  "answer": 1,
+  "transcript": "M: 書類の提出が遅れている人が多いんだ。締め切りを延ばすべきかな。\nW: 延ばすと、かえって後回しにする人が増えますよ。\nM: 確かに。では、延ばさずに、リマインドを増やすのはどうだろう。\nW: 締め切り3日前と前日に送りましょう。\nM: よし、それでいこう。",
+  "audio_url": null,
+  "explanation_vi": "延長せずリマインド増で対応。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-h1",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "どのように決まったか。",
+  "choices": [
+   "箱根の湖の近くの旅館",
+   "日光の駅前のホテル",
+   "箱根の駅前のホテル",
+   "日光の湖の近くの旅館"
+  ],
+  "answer": 3,
+  "transcript": "M: 来月の研修旅行なんですが、候補は箱根と日光です。\nW: 箱根は去年行きましたよね。日光はどうでしょう。\nM: 日光は移動に3時間かかります。箱根なら2時間です。\nW: 時間だけなら箱根ですが、去年と同じでは新鮮味がありません。\nM: 確かに。では、日光にしましょう。宿は駅前のホテルが安いです。\nW: 駅前のホテルは部屋が狭いんです。少し高いですが、湖の近くの旅館はどうでしょう。\nM: 予算は大丈夫ですか。\nW: 1人2000円の追加で収まります。\nM: それなら問題ないですね。日光の湖の近くの旅館で決まりです。",
+  "audio_url": null,
+  "explanation_vi": "行き先は日光、宿は湖の近くの旅館。箱根・駅前は途中で捨てた案。",
+  "tags": [
+   "dialogue-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-h2",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "会議室についてどのように決めたか。",
+  "choices": [
+   "A会議室にプロジェクターを持ち込む",
+   "プロジェクターなしでA会議室を使う",
+   "B会議室をそのまま使う",
+   "会議を延期する"
+  ],
+  "answer": 0,
+  "transcript": "W: 会議室の予約なんですが、A会議室とB会議室、どちらにしますか。\nM: 人数は20名だね。Aは30名まで入るが、プロジェクターがないんだ。\nW: Bは15名までで、プロジェクター付きです。\nM: 20名ではBは狭いね。プロジェクターは持ち込みできるか。\nW: 持ち込みは可能ですが、設営に30分かかります。\nM: 30分か。では、A会議室にして、プロジェクターを持ち込もう。設営は早めに始めればいい。\nW: わかりました。A会議室を予約して、設営は1時間前に始めます。",
+  "audio_url": null,
+  "explanation_vi": "人数優先でA、不足の投影機は持ち込み＋早め設営。",
+  "tags": [
+   "dialogue-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-h3",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "印刷について決まったことは何か。",
+  "choices": [
+   "700部を来週金曜に納品",
+   "700部を今日納品",
+   "1000部を3日遅れで納品",
+   "1000部を来週金曜に納品（修正がなければ）"
+  ],
+  "answer": 3,
+  "transcript": "M: パンフレットの印刷なんですが、1000部で見積もりを取りました。\nW: 1000部ですか。余ると無駄になりますよ。700部ではどうでしょう。\nM: 700部だと単価が上がって、総額はあまり変わらないんです。\nW: そうなんですか。では、1000部で頼みましょう。納期はいつですか。\nM: 来週の金曜です。ただ、デザインの修正が入ると3日遅れます。\nW: 修正は今日中に出します。では、金曜納品で進めてください。\nM: わかりました。修正がなければ金曜、あればその3日後ですね。",
+  "audio_url": null,
+  "explanation_vi": "1000部で決定、納期は修正の有無で分岐。",
+  "tags": [
+   "dialogue-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-h4",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "どう予約することにしたか。",
+  "choices": [
+   "A病院の午後",
+   "B病院の午後",
+   "A病院の午前",
+   "B病院の午前"
+  ],
+  "answer": 0,
+  "transcript": "W: 健康診断の予約ですが、A病院は来週空いています。B病院は再来週です。\nM: A病院は家から遠いんだよな。B病院は近いのだが。\nW: B病院は近いですが、午前しか空いていません。\nM: 午前は会議があるから無理だ。午後がいいんだが。\nW: A病院は午後も空いています。送迎バスも出ていますよ。\nM: そうか。遠くてもバスがあるならいいか。A病院の午後にしよう。\nW: わかりました。A病院の午後に予約します。",
+  "audio_url": null,
+  "explanation_vi": "近いBは時間×→送迎バスのあるAの午後で決着。",
+  "tags": [
+   "dialogue-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-h5",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "売上が横ばいの理由は何か。",
+  "choices": [
+   "人数は増えたが単価の低いプランに集中したから。",
+   "特典が少なすぎたから。",
+   "20代の利用が減ったから。",
+   "キャンペーンが失敗したから。"
+  ],
+  "answer": 0,
+  "transcript": "M: このグラフを見ると、20代の利用が伸びているのに、全体の売上は横ばいですね。\nW: 20代は単価の低いプランに集中しているんです。\nM: なるほど。人数は増えても、客単価が下がっているわけか。\nW: そこで、20代向けに少し上のプランを勧めるキャンペーンを考えました。\nM: いいね。ただ、値上げと受け取られないよう、特典をつけた方がいい。\nW: 無料の追加サービスをつけて、満足度も上げる作戦です。\nM: それでいこう。数字の変化は月末に確認しよう。",
+  "audio_url": null,
+  "explanation_vi": "「人数増＋単価低下」が原因の核心。",
+  "tags": [
+   "dialogue-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-h6",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "男の人が提案した狙いは何か。",
+  "choices": [
+   "新人を叱って直すこと。",
+   "新人の速さを落とさせること。",
+   "仕事を減らすこと。",
+   "速さを保ったままミスだけ減らすこと。"
+  ],
+  "answer": 3,
+  "transcript": "W: 新人の田中さんなんですが、仕事は早いのに、ミスが多いんです。\nM: 早さはいいことだが、確認が足りないのかもしれないね。\nW: 注意すると萎縮して、余計に遅くなる気もして。\nM: 叱るのではなく、チェックリストを渡してみたらどうかな。\nW: 自分で確認できる仕組みですね。\nM: そう。速さを殺さず、ミスだけ減らす。それが狙いだよ。\nW: 早速作ってみます。",
+  "audio_url": null,
+  "explanation_vi": "「速さを殺さず、ミスだけ減らす」が狙い。",
+  "tags": [
+   "dialogue-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-h7",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "定時退社日が効かなかった理由は何か。",
+  "choices": [
+   "定時が早すぎたから。",
+   "社員が協力しなかったから。",
+   "会議が多すぎたから。",
+   "仕事量が変わらず持ち帰りが増えたから。"
+  ],
+  "answer": 3,
+  "transcript": "M: 残業を減らそうと、定時退社日を設けたんですが、効果がありません。\nW: 仕事量が変わらなければ、曜日を決めても意味がありませんよね。\nM: 確かに。持ち帰り残業が増えたという報告もある。\nW: では、会議を半分にして、集中時間を作るのはどうでしょう。\nM: 会議半減か。それなら作業時間が生まれるね。\nW: まずは1か月試して、残業時間の変化を見ましょう。\nM: よし、それでいこう。",
+  "audio_url": null,
+  "explanation_vi": "量不変＋持ち帰り増が原因。会議半減が次の手。",
+  "tags": [
+   "dialogue-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-h8",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "リピーターが少ない原因として考えられるのは何か。",
+  "choices": [
+   "口コミが悪いから。",
+   "2回目に来るきっかけがないから。",
+   "味に不満があるから。",
+   "割引が少なすぎるから。"
+  ],
+  "answer": 1,
+  "transcript": "W: この店は口コミの評価が高いのに、リピーターが少ないんです。\nM: 初回は割引で来るが、2回目からは定価になるからだろう。\nW: 割引目当ての客ばかりということですか。\nM: そうとも限らない。味には満足しているはずだ。問題は、2回目のきっかけがないことだよ。\nW: では、2回目に使えるクーポンを渡すのはどうでしょう。\nM: いいね。来店の理由を作るんだ。期限は1か月にしよう。\nW: わかりました。早速準備します。",
+  "audio_url": null,
+  "explanation_vi": "味は満足→不足は「2回目のきっかけ」。",
+  "tags": [
+   "dialogue-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
  }
 ]

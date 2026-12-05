@@ -1237,5 +1237,1307 @@
    "bank:curated",
    "gloss:vi"
   ]
+ },
+ {
+  "id": "pp-60",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【斬新な】デザインが若者の心をつかんだ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "新しい",
+   "伝統的な",
+   "古い",
+   "平凡な"
+  ],
+  "answer": 0,
+  "explanation_vi": "斬新な = 新しい",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-61",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【画期的な】技術が医療を変えつつある。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "平凡な",
+   "従来の",
+   "革新的な",
+   "地味な"
+  ],
+  "answer": 2,
+  "explanation_vi": "画期的な = 革新的な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-62",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【画一的な】教育に疑問を投げかける声もある。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "多様な",
+   "独特な",
+   "不揃いな",
+   "均一な"
+  ],
+  "answer": 3,
+  "explanation_vi": "画一的な = 均一な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-63",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【多様な】意見を尊重する姿勢が大切だ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "限られた",
+   "画一的な",
+   "さまざまな",
+   "単一の"
+  ],
+  "answer": 2,
+  "explanation_vi": "多様な = さまざまな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-64",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【簡素な】暮らしに憧れる人もいる。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "豪華な",
+   "シンプルな",
+   "装飾的な",
+   "複雑な"
+  ],
+  "answer": 1,
+  "explanation_vi": "簡素な = シンプルな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-65",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【厳粛な】雰囲気の中で式が始まった。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "厳かな",
+   "騒がしい",
+   "軽々しい",
+   "くだけた"
+  ],
+  "answer": 0,
+  "explanation_vi": "厳粛な = 厳かな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-66",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【厳密な】検査が義務づけられている。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "大まかな",
+   "正確な",
+   "曖昧な",
+   "いい加減な"
+  ],
+  "answer": 1,
+  "explanation_vi": "厳密な = 正確な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-67",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【大まかな】流れだけ説明しておく。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "詳細な",
+   "おおまかな",
+   "厳密な",
+   "正確な"
+  ],
+  "answer": 1,
+  "explanation_vi": "大まかな = おおまかな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-68",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【詳細な】報告書の提出を求められた。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "簡略な",
+   "大まかな",
+   "曖昧な",
+   "詳しい"
+  ],
+  "answer": 3,
+  "explanation_vi": "詳細な = 詳しい",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-69",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "手続きは【簡略な】ものになった。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "詳細な",
+   "複雑な",
+   "厳密な",
+   "簡単な"
+  ],
+  "answer": 3,
+  "explanation_vi": "簡略な = 簡単な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-70",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【旺盛な】食欲に驚かされた。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "乏しい",
+   "衰えた",
+   "盛んな",
+   "消極的な"
+  ],
+  "answer": 2,
+  "explanation_vi": "旺盛な = 盛んな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-71",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "証拠が【乏しい】ままでは動けない。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "豊かな",
+   "少ない",
+   "旺盛な",
+   "潤沢な"
+  ],
+  "answer": 1,
+  "explanation_vi": "乏しい = 少ない",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-72",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【潤沢な】資金で事業を拡大した。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "乏しい",
+   "僅かな",
+   "不足した",
+   "豊富な"
+  ],
+  "answer": 3,
+  "explanation_vi": "潤沢な = 豊富な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-73",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "被害は【僅少な】ものにとどまった。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "豊富な",
+   "潤沢な",
+   "多大な",
+   "わずかな"
+  ],
+  "answer": 3,
+  "explanation_vi": "僅少な = わずかな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-74",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【微々たる】進歩ではあるが前進だ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "わずかな",
+   "莫大な",
+   "甚大な",
+   "多大な"
+  ],
+  "answer": 0,
+  "explanation_vi": "微々たる = わずかな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-75",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【壮大な】計画に心が躍った。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "小さな",
+   "雄大な",
+   "みすぼらしい",
+   "ささやかな"
+  ],
+  "answer": 1,
+  "explanation_vi": "壮大な = 雄大な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-76",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【ささやかな】幸せを大切にしたい。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "小さな",
+   "壮大な",
+   "莫大な",
+   "派手な"
+  ],
+  "answer": 0,
+  "explanation_vi": "ささやかな = 小さな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-77",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【地道な】努力が実を結んだ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "一足飛びの",
+   "派手な",
+   "こつこつした",
+   "安易な"
+  ],
+  "answer": 2,
+  "explanation_vi": "地道な = こつこつした",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-78",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【一足飛びの】解決は期待できない。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "段階的な",
+   "着実な",
+   "いっきの",
+   "地道な"
+  ],
+  "answer": 2,
+  "explanation_vi": "一足飛びの = いっきの",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-79",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【着実な】歩みを続けてほしい。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "軽率な",
+   "不安定な",
+   "いい加減な",
+   "確実な"
+  ],
+  "answer": 3,
+  "explanation_vi": "着実な = 確実な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-80",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【果敢な】挑戦が称賛された。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "消極的な",
+   "勇敢な",
+   "慎重な",
+   "臆病な"
+  ],
+  "answer": 1,
+  "explanation_vi": "果敢な = 勇敢な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-81",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【臆病な】性格が災いした。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "積極的な",
+   "大胆な",
+   "果敢な",
+   "怖がりの"
+  ],
+  "answer": 3,
+  "explanation_vi": "臆病な = 怖がりの",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-82",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【大胆な】改革に踏み切った。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "慎重な",
+   "思い切った",
+   "臆病な",
+   "控えめな"
+  ],
+  "answer": 1,
+  "explanation_vi": "大胆な = 思い切った",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-83",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【繊細な】味付けが好評だ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "頑丈な",
+   "デリケートな",
+   "大ざっぱな",
+   "鈍感な"
+  ],
+  "answer": 1,
+  "explanation_vi": "繊細な = デリケートな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-84",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【大ざっぱな】性格で細部を見落とした。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "厳密な",
+   "おおざっぱな",
+   "丁寧な",
+   "繊細な"
+  ],
+  "answer": 1,
+  "explanation_vi": "大ざっぱな = おおざっぱな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-85",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【頑固な】父を説得するのは難しい。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "意固地な",
+   "素直な",
+   "柔軟な",
+   "順応な"
+  ],
+  "answer": 0,
+  "explanation_vi": "頑固な = 意固地な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-86",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【柔軟な】対応が求められる。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "頑固な",
+   "画一的な",
+   "硬直した",
+   "柔らかい考えの"
+  ],
+  "answer": 3,
+  "explanation_vi": "柔軟な = 柔らかい考えの",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-87",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【硬直した】組織では変化が生まれない。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "柔らかな",
+   "固まった",
+   "柔軟な",
+   "流動的な"
+  ],
+  "answer": 1,
+  "explanation_vi": "硬直した = 固まった",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-88",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "予定はまだ【流動的な】ものだ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "硬直した",
+   "固定的な",
+   "安定した",
+   "変わりやすい"
+  ],
+  "answer": 3,
+  "explanation_vi": "流動的な = 変わりやすい",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-89",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【安定的な】収入が得られる仕事だ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "流動的な",
+   "変動する",
+   "不安定な",
+   "安定した"
+  ],
+  "answer": 3,
+  "explanation_vi": "安定的な = 安定した",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-90",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【献身的な】看病に頭が下がる。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "身を捧げる",
+   "いい加減な",
+   "利己的な",
+   "冷淡な"
+  ],
+  "answer": 0,
+  "explanation_vi": "献身的な = 身を捧げる",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-91",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【利己的な】行動は慎むべきだ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "自分本位な",
+   "献身的な",
+   "利他的な",
+   "無私な"
+  ],
+  "answer": 0,
+  "explanation_vi": "利己的な = 自分本位な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-92",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【無私な】態度に心を打たれた。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "利己的な",
+   "ずるい",
+   "欲深い",
+   "私心のない"
+  ],
+  "answer": 3,
+  "explanation_vi": "無私な = 私心のない",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-93",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【欲深い】要求は通らないだろう。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "欲張りな",
+   "淡泊な",
+   "控えめな",
+   "無欲な"
+  ],
+  "answer": 0,
+  "explanation_vi": "欲深い = 欲張りな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-94",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【淡泊な】味付けが好みだ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "あっさりの",
+   "くどい",
+   "濃厚な",
+   "欲深い"
+  ],
+  "answer": 0,
+  "explanation_vi": "淡泊な = あっさりの",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-95",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【濃厚な】接触を避けるよう呼びかけた。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "あっさりの",
+   "濃い",
+   "淡泊な",
+   "薄い"
+  ],
+  "answer": 1,
+  "explanation_vi": "濃厚な = 濃い",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-96",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【あからさまな】差別は許されない。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "控えめな",
+   "遠回しの",
+   "婉曲な",
+   "露骨な"
+  ],
+  "answer": 3,
+  "explanation_vi": "あからさまな = 露骨な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-97",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【婉曲な】表現で断りを入れた。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "遠回しの",
+   "あからさまな",
+   "露骨な",
+   "直接的な"
+  ],
+  "answer": 0,
+  "explanation_vi": "婉曲な = 遠回しの",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-98",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【露骨な】要求に困惑した。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "あからさまな",
+   "控えめな",
+   "穏やかな",
+   "婉曲な"
+  ],
+  "answer": 0,
+  "explanation_vi": "露骨な = あからさまな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-99",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【巧妙な】手口に注意が必要だ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "巧みな",
+   "安易な",
+   "雑な",
+   "稚拙な"
+  ],
+  "answer": 0,
+  "explanation_vi": "巧妙な = 巧みな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-100",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【稚拙な】文章では伝わらない。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "洗練された",
+   "未熟な",
+   "巧妙な",
+   "見事な"
+  ],
+  "answer": 1,
+  "explanation_vi": "稚拙な = 未熟な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-101",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【洗練された】もてなしに感動した。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "垢抜けた",
+   "素朴な",
+   "野暮な",
+   "稚拙な"
+  ],
+  "answer": 0,
+  "explanation_vi": "洗練された = 垢抜けた",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-102",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【野暮な】質問で場を白けさせた。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "無粋な",
+   "粋な",
+   "洗練された",
+   "垢抜けた"
+  ],
+  "answer": 0,
+  "explanation_vi": "野暮な = 無粋な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-103",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【粋な】計らいに感謝している。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "無粋な",
+   "野暮な",
+   "地味な",
+   "いきな"
+  ],
+  "answer": 3,
+  "explanation_vi": "粋な = いきな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-104",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【素朴な】人柄にひかれた。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "巧妙な",
+   "洗練された",
+   "飾らない",
+   "派手な"
+  ],
+  "answer": 2,
+  "explanation_vi": "素朴な = 飾らない",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-105",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【率直な】意見を聞かせてほしい。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "婉曲な",
+   "遠回しの",
+   "曖昧な",
+   "素直な"
+  ],
+  "answer": 3,
+  "explanation_vi": "率直な = 素直な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-106",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【素直な】態度が好感を持たれた。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "ひねくれた",
+   "頑固な",
+   "すなおな",
+   "反抗的な"
+  ],
+  "answer": 2,
+  "explanation_vi": "素直な = すなおな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-107",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【ひねくれた】見方ばかりしている。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "素直な",
+   "率直な",
+   "ねじれた",
+   "純粋な"
+  ],
+  "answer": 2,
+  "explanation_vi": "ひねくれた = ねじれた",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-108",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【純粋な】気持ちで取り組んだ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "不純な",
+   "純真な",
+   "邪な",
+   "ひねくれた"
+  ],
+  "answer": 1,
+  "explanation_vi": "純粋な = 純真な",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-109",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【邪な】考えは捨てるべきだ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "清らかな",
+   "正直な",
+   "純粋な",
+   "よこしまな"
+  ],
+  "answer": 3,
+  "explanation_vi": "邪な = よこしまな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-110",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【清らかな】流れに心が洗われた。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "邪な",
+   "濁った",
+   "汚れた",
+   "きよい"
+  ],
+  "answer": 3,
+  "explanation_vi": "清らかな = きよい",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-111",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【濁った】水は飲めない。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "澄んだ",
+   "清らかな",
+   "にごった",
+   "透明な"
+  ],
+  "answer": 2,
+  "explanation_vi": "濁った = にごった",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-112",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【澄んだ】空気が気持ちいい。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "濁った",
+   "すんだ",
+   "曇った",
+   "ぼやけた"
+  ],
+  "answer": 1,
+  "explanation_vi": "澄んだ = すんだ",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-113",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【曇った】空が広がっている。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "鮮明な",
+   "くもった",
+   "晴れた",
+   "澄んだ"
+  ],
+  "answer": 1,
+  "explanation_vi": "曇った = くもった",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-114",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【緩やかな】坂道を上っていく。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "険しい",
+   "厳しい",
+   "急な",
+   "ゆるやかな"
+  ],
+  "answer": 3,
+  "explanation_vi": "緩やかな = ゆるやかな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-115",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【険しい】道のりが予想される。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "けわしい",
+   "緩やかな",
+   "平坦な",
+   "穏やかな"
+  ],
+  "answer": 0,
+  "explanation_vi": "険しい = けわしい",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-116",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【平坦な】道が続いている。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "起伏のある",
+   "険しい",
+   "へいたんな",
+   "でこぼこの"
+  ],
+  "answer": 2,
+  "explanation_vi": "平坦な = へいたんな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-117",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【起伏のある】人生を送りたい。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "平坦な",
+   "平凡な",
+   "単調な",
+   "変化のある"
+  ],
+  "answer": 3,
+  "explanation_vi": "起伏のある = 変化のある",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-118",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【単調な】作業に飽きてきた。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "起伏のある",
+   "多彩な",
+   "たんちょうな",
+   "変化のある"
+  ],
+  "answer": 2,
+  "explanation_vi": "単調な = たんちょうな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-119",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【多彩な】企画が用意されている。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "単調な",
+   "たさいな",
+   "単一の",
+   "乏しい"
+  ],
+  "answer": 1,
+  "explanation_vi": "多彩な = たさいな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-120",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "【綿密な】計画を立てて臨んだ。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "大ざっぱな",
+   "いい加減な",
+   "粗い",
+   "めんみつな"
+  ],
+  "answer": 3,
+  "explanation_vi": "綿密な = めんみつな",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "pp-121",
+  "level": "N1",
+  "section": "vocab",
+  "qtype": "choice",
+  "mondai": "言い換え",
+  "stem": "網の目が【粗い】計画では漏れが出る。\n下線部の言葉に意味が最も近いものはどれか。",
+  "choices": [
+   "あらい",
+   "綿密な",
+   "繊細な",
+   "丁寧な"
+  ],
+  "answer": 0,
+  "explanation_vi": "粗い = あらい",
+  "tags": [
+   "iikae",
+   "bank:curated",
+   "gloss:vi"
+  ]
  }
 ]

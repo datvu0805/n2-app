@@ -75,6 +75,9 @@ body{
 .seg button{flex:1;min-height:48px;border-radius:14px;border:2px solid #e5e7eb;background:#f8fafc;
   color:var(--ink);font-size:14px;font-weight:700;cursor:pointer}
 .seg button.on{background:#fff7d6;border-color:var(--yellow);box-shadow:0 2px 0 var(--yellow)}
+.hard-custom{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:14px}
+.hard-custom label{white-space:nowrap}
+.hard-custom input[type=range]{flex:1;min-height:44px;accent-color:var(--brand)}
 
 /* Buttons: 1 verb, >=44px */
 .btn-big{width:100%;min-height:56px;font-size:19px;font-weight:800;color:#fff;cursor:pointer;

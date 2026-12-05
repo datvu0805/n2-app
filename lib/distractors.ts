@@ -39,6 +39,34 @@ export function homophones(reading: string, words: { keb: string; reading: strin
   return out;
 }
 
+// Bẫy khó: cùng chữ Hán đầu (交渉/交易, 期待/期限) — nhìn lướt dễ nhầm.
+export function sharedKanji(keb: string, words: { keb: string }[]): string[] {
+  const first = [...keb][0];
+  if (!first || !/[一-鿿]/.test(first)) return [];
+  const out: string[] = [];
+  for (const w of words) {
+    if (w.keb !== keb && [...w.keb][0] === first && !out.includes(w.keb)) out.push(w.keb);
+  }
+  return out;
+}
+
+// Bẫy khó (表記): cùng độ dài + đọc gần âm (1 mora khác) — loại ngay đáp án
+// "nhìn là biết sai" vì dài ngắn khác hẳn.
+export function nearMissHyoki(
+  keb: string,
+  reading: string,
+  words: { keb: string; reading: string }[],
+  n = 3,
+): string[] {
+  const len = [...keb].length;
+  return words
+    .filter((w) => w.keb !== keb && [...w.keb].length === len)
+    .map((w) => ({ w, d: kanaDistance(reading, w.reading) }))
+    .sort((a, b) => a.d - b.d || (a.w.keb < b.w.keb ? -1 : 1))
+    .slice(0, n)
+    .map((x) => x.w.keb);
+}
+
 export function blankWord(sentence: string, word: string): string | null {
   if (!sentence || !word) return null;
   const first = sentence.indexOf(word);

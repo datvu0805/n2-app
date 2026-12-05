@@ -20,6 +20,9 @@ let readingSeed = [];
 try { readingSeed = JSON.parse(fs.readFileSync("data/seed-n1-reading.json", "utf8")); } catch { readingSeed = []; }
 let listeningSeed = [];
 try { listeningSeed = JSON.parse(fs.readFileSync("data/seed-n1-listening.json", "utf8")); } catch { listeningSeed = []; }
+// Nghe M3/M5 (概要理解 10 + 統合理解 8): file riêng, chưa gộp vào phase1.
+let lm5Seed = [];
+try { lm5Seed = JSON.parse(fs.readFileSync("data/seed-n1-lm5.json", "utf8")); } catch { lm5Seed = []; }
 // Câu sinh tự động (kuromoji QA): chỉ nhận câu đủ chuẩn, id gắn tiền tố gen-
 let genSeed = [];
 try {
@@ -27,8 +30,27 @@ try {
     .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
       && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && (q.section === "vocab" || q.section === "grammar"));
 } catch { genSeed = []; }
-clean(seed, "phase1"); clean(readingSeed, "reading"); clean(listeningSeed, "listening"); clean(genSeed, "gen");
+clean(seed, "phase1"); clean(readingSeed, "reading"); clean(listeningSeed, "listening"); clean(lm5Seed, "lm5"); clean(genSeed, "gen");
 const vocabPool = [...seed.filter((q) => q.section === "vocab"), ...genSeed.filter((q) => q.section === "vocab")];
+// Bank N2 (phòng riêng): phase1 + đọc/nghe/gen như pipeline N2 cũ.
+const seedN2 = JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"));
+let readingN2 = [], listeningN2 = [], genN2 = [], genGrammarN2 = [];
+try { readingN2 = JSON.parse(fs.readFileSync("data/seed-n2-reading.json", "utf8")); } catch { readingN2 = []; }
+try { listeningN2 = JSON.parse(fs.readFileSync("data/seed-n2-listening.json", "utf8")); } catch { listeningN2 = []; }
+try {
+  genN2 = JSON.parse(fs.readFileSync("data/seed-n2-gen.json", "utf8"))
+    .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
+      && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && (q.section === "vocab" || q.section === "grammar"));
+} catch { genN2 = []; }
+try {
+  genGrammarN2 = JSON.parse(fs.readFileSync("data/seed-n2-gen-grammar.json", "utf8"))
+    .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
+      && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && q.section === "grammar");
+} catch { genGrammarN2 = []; }
+clean(seedN2, "n2-phase1"); clean(readingN2, "n2-reading"); clean(listeningN2, "n2-listening");
+clean(genN2, "n2-gen"); clean(genGrammarN2, "n2-gen-grammar");
+const vocabPoolN2 = [...seedN2.filter((q) => q.section === "vocab"), ...genN2.filter((q) => q.section === "vocab")];
+const grammarPoolN2 = [...seedN2.filter((q) => q.section === "grammar"), ...genGrammarN2.filter((q) => q.section === "grammar")];
 let genGrammarSeed = [];
 try {
   genGrammarSeed = JSON.parse(fs.readFileSync("data/seed-n1-gen-grammar.json", "utf8"))
@@ -124,19 +146,34 @@ const server = http.createServer(async (req, res) => {
       // S1 70 câu/110' (từ vựng 25 + ngữ pháp 20 + đọc 25),
       // S2 34 câu nghe/60'. Mỗi khối cắt ở mức min(structure, có sẵn).
       const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
+      // repeatP: câu đã gặp quay lại với xác suất này (mặc định 0.05 = 5%).
+      // repeatP=0 → loại cứng như cũ; càng lớn càng dễ gặp lại câu cũ.
+      const numParam = (k, dflt) => {
+        const v = url.searchParams.get(k);
+        if (v === null || v === "" || Number.isNaN(Number(v))) return dflt;
+        return Math.min(Math.max(Number(v), 0), 1);
+      };
+      const repeatP = numParam("repeatP", 0.05);
       // Đề chuẩn N1 theo mondai (lib/exam.ts N1_*): vocab 25 (6/7/6/6), grammar 20
       // (10/5/5), reading 25 (4/8/4/3/4/2), listening 34 (5/6/5/14/4). S1 70 câu/110', S2 34 câu/60'.
-      const { buildN1Paper } = await import("./lib/exam.ts");
+      // level=n2: đề N2 chuẩn N2_FULL (30/21/24/32, S1 105' S2 50').
+      const level = url.searchParams.get("level") === "n2" ? "n2" : "n1";
+      const { buildN1Paper, buildFullPaper, N2_FULL } = await import("./lib/exam.ts");
       // Phòng thi full-format (answers = number[]) chưa ôm câu sắp xếp
       // (order cần dãy bấm) — để dành vòng sau; luyện + thi thử đã có.
-      const base = [...vocabPool, ...grammarPool.filter((q) => q.qtype !== "order"), ...readingSeed, ...listeningSeed];
-      let paper = buildN1Paper(base.filter((q) => !skip.has(q.id)));
-      const short = Object.values(paper.coverage).some((c) => c.have < c.need);
-      if (short) paper = buildN1Paper(base); // hết câu mới thì dùng lại câu cũ
+      const baseN1 = [...vocabPool, ...grammarPool.filter((q) => q.qtype !== "order"), ...readingSeed, ...listeningSeed, ...lm5Seed];
+      const baseN2 = [...vocabPoolN2, ...grammarPoolN2.filter((q) => q.qtype !== "order"), ...readingN2, ...listeningN2];
+      const hardRatio = numParam("hard", 0.3);
+      const paper = level === "n2"
+        ? buildFullPaper(baseN2, N2_FULL, skip, repeatP, hardRatio)
+        : buildN1Paper(baseN1, skip, repeatP, hardRatio); // seen chỉ giảm trọng số, không loại
+      const labels = level === "n2"
+        ? ["Phần 1 · Ngôn ngữ + Đọc hiểu (105 phút)", "Phần 2 · Nghe hiểu (50 phút)"]
+        : ["Phần 1 · Ngôn ngữ + Đọc hiểu (110 phút)", "Phần 2 · Nghe hiểu (60 phút)"];
       send(res, 200, {
         sections: [
-          { key: "s1", label: "Phần 1 · Ngôn ngữ + Đọc hiểu (110 phút)", durationSec: paper.sections[0].durationSec, questions: paper.sections[0].questions },
-          { key: "s2", label: "Phần 2 · Nghe hiểu (60 phút)", durationSec: paper.sections[1].durationSec, questions: paper.sections[1].questions },
+          { key: "s1", label: labels[0], durationSec: paper.sections[0].durationSec, questions: paper.sections[0].questions },
+          { key: "s2", label: labels[1], durationSec: paper.sections[1].durationSec, questions: paper.sections[1].questions },
         ],
         parts: paper.parts,
         coverage: paper.coverage,
@@ -147,15 +184,29 @@ const server = http.createServer(async (req, res) => {
       const section = url.searchParams.get("section") || "all";
       const n = Math.min(Number(url.searchParams.get("n")) || 10, 50);
       const skip = new Set((url.searchParams.get("exclude") || "").split(",").filter(Boolean));
+      // mode=n1 (mặc định): chỉ mondai chuẩn N1 — loại 表記 (di sản N2),
+      // 聞き取り (nghe generic). mode=all: luyện thêm toàn bank.
+      // level=n2: bank N2 (không lọc mondai — bank N2 gốc vốn không gắn nhãn).
+      const mode = url.searchParams.get("mode") || "n1";
+      const qLevel = url.searchParams.get("level") === "n2" ? "n2" : "n1";
+      const { isN1Mondai } = await import("./lib/exam.ts");
       // Quiz luyện dùng chung toàn bộ bank với thi (gốc + sinh + đọc + nghe).
-      const quizBase = [...seed, ...genSeed, ...genGrammarSeed, ...readingSeed, ...listeningSeed];
-      let pool = section === "all" ? quizBase : quizBase.filter((q) => q.section === section);
-      const fresh = pool.filter((q) => !skip.has(q.id));
-      if (fresh.length >= n) pool = fresh; // hết câu mới thì dùng lại câu cũ
-      const { pickMixed } = await import("./lib/quiz.ts");
+      const quizBaseN1 = [...seed, ...genSeed, ...genGrammarSeed, ...readingSeed, ...listeningSeed, ...lm5Seed];
+      const quizBaseN2 = [...seedN2, ...genN2, ...genGrammarN2, ...readingN2, ...listeningN2];
+      const quizBase = qLevel === "n2" ? quizBaseN2 : quizBaseN1;
+      const scoped = (qLevel === "n2" || mode === "all") ? quizBase : quizBase.filter((q) => isN1Mondai(q.section, q.mondai));
+      const pool = section === "all" ? scoped : scoped.filter((q) => q.section === section);
+      const numParam = (k, dflt) => {
+        const v = url.searchParams.get(k);
+        if (v === null || v === "" || Number.isNaN(Number(v))) return dflt;
+        return Math.min(Math.max(Number(v), 0), 1);
+      };
+      const repeatP = numParam("repeatP", 0.05);
+      const hardRatio = numParam("hard", 0.3);
+      const { pickMixed, pickQuiz } = await import("./lib/quiz.ts");
       const arr = section === "all"
-        ? pickMixed(pool, n) // chia đều 4 kỹ năng, không rút ngẫu nhiên thuần
-        : [...pool].sort(() => Math.random() - 0.5).slice(0, n);
+        ? pickMixed(pool, n, skip, repeatP, hardRatio) // chia đều 4 kỹ năng, không rút ngẫu nhiên thuần
+        : pickQuiz(pool, section, n, skip, repeatP, hardRatio);
       send(res, 200, arr);
       return;
     }
