@@ -16,8 +16,8 @@ const gunzip = (buf) => zlib.gunzipSync(buf).toString("utf8");
 console.log("doc kanjidic2...");
 const kanji = parseKanjidic(gunzip(readGz("data/raw/kanjidic2.xml.gz")));
 const jlptOf = new Map(kanji.map((k) => [k.char, k.jlpt]));
-const n3n2 = kanji.filter((k) => k.band === "N3N2" && (k.on.length > 0 || k.kun.length > 0));
-console.log(`kanji: ${kanji.length} total, band N3N2 co reading: ${n3n2.length}`);
+const n3n2 = kanji.filter((k) => k.band === "N1" && (k.on.length > 0 || k.kun.length > 0));
+console.log(`kanji: ${kanji.length} total, band N1 co reading: ${n3n2.length}`);
 fs.writeFileSync("data/bank-kanji.json", JSON.stringify(n3n2.map((k) => ({
   char: k.char, on: k.on, kun: k.kun, meanings: k.meanings.slice(0, 3), freq: k.freq,
 })), "utf8"));
@@ -36,7 +36,7 @@ for (let i = 1; i < chunks.length; i++) {
   if (!e || e.readings.length === 0 || e.glosses.length === 0) continue;
   if (e.readings.some((r) => /[A-Za-z]/.test(r))) continue; // bỏ mục ngoại lai
   const band = entryBand(e, known);
-  if (band === "N1") continue;
+  if (band !== "N1") continue;
   const kchars = [...new Set(e.kanji.flatMap(kanjiChars))];
   if (kchars.length > 0 && kchars.some((c) => !jlptOf.has(c))) continue; // chữ Hán lạ
   if (band === "UNK" && !e.common) continue; // kana-only hiếm thì bỏ
@@ -51,7 +51,7 @@ for (let i = 1; i < chunks.length; i++) {
 }
 const BAND_RANK = { N3N2: 0, N4: 1, N5: 2, UNK: 3 };
 kept.sort((a, b) => (BAND_RANK[a.band] - BAND_RANK[b.band]) || (Number(b.common) - Number(a.common)));
-const vocab = kept.slice(0, 3000);
+const vocab = kept.slice(0, 4000);
 const stat = {};
 for (const v of vocab) stat[v.band] = (stat[v.band] || 0) + 1;
 console.log(`vocab giu: ${vocab.length} (band: ${JSON.stringify(stat)}, common: ${vocab.filter((v) => v.common).length})`);
