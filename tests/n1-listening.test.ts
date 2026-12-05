@@ -1,0 +1,14 @@
+import { it, expect } from "vitest";
+import { validateQuestion } from "../lib/questions";
+import seed from "../data/seed-n1-listening.json";
+
+it("has >=30 valid N1 listening questions", () => {
+  expect((seed as unknown[]).length).toBeGreaterThanOrEqual(30);
+  for (const q of seed as unknown[]) validateQuestion(q);
+  for (const q of seed as any[]) {
+    expect(q.level).toBe("N1");
+    expect(q.section).toBe("listening");
+    expect(typeof q.transcript === "string" && q.transcript.trim().length).toBeGreaterThan(0);
+    expect(["課題理解", "ポイント理解", "概要理解", "聞き取り"]).toContain(q.mondai);
+  }
+});

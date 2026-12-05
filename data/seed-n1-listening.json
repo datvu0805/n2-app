@@ -1,0 +1,784 @@
+[
+ {
+  "id": "li-k1",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問1）音声の内容と合っている文はどれか。",
+  "choices": [
+   "あなたのこと頼りにしていますよ。",
+   "メアリーはあなたが好きなのよ。",
+   "あなたのことをさして言っているのではない。",
+   "彼女はあなたのことを怒っている。"
+  ],
+  "answer": 0,
+  "transcript": "あなたのことをまだ愛しています。私はあなたに怒っているんです。あなたのこと頼りにしていますよ。",
+  "audio_url": null,
+  "explanation_vi": "あなたのこと頼りにしていますよ。 (We depend on you.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k2",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問2）音声の内容と合っている文はどれか。",
+  "choices": [
+   "私は彼女の小説を愛読している。",
+   "彼は彼女からお金をだまし取った。",
+   "彼女はお茶を入れているところだった。",
+   "彼女は悲しそうな顔をしていた。"
+  ],
+  "answer": 0,
+  "transcript": "私は彼女の小説を愛読している。彼女は苦痛に悶え苦しんでいた。彼女は危うく溺れて死ぬところだった。",
+  "audio_url": null,
+  "explanation_vi": "私は彼女の小説を愛読している。 (I like her novel.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k3",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問3）音声の内容と合っている文はどれか。",
+  "choices": [
+   "これって、よくない兆候かしら？",
+   "これは、冗談なんかじゃないんだ。",
+   "これにアイロンをかけてください。",
+   "今日はこれでおしまいにしよう。"
+  ],
+  "answer": 2,
+  "transcript": "これは、冗談なんかじゃないんだ。ひょっとして、これって恋かしら？これにアイロンをかけてください。",
+  "audio_url": null,
+  "explanation_vi": "これにアイロンをかけてください。 (Xin vui lòng ủi cái này.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-k4",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問4）音声の内容と合っている文はどれか。",
+  "choices": [
+   "ボストンってどのくらい安全ですか？",
+   "どこかで聞いたような気もするね。",
+   "ボストンってどこにあるんですか？",
+   "トムはボストンが恋しいんだよ。"
+  ],
+  "answer": 2,
+  "transcript": "トイレはどこにあるのでしょうか。ボストンってどこにあるんですか？トムはどこへ行っているのですか？",
+  "audio_url": null,
+  "explanation_vi": "ボストンってどこにあるんですか？ (Where's Boston?)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k5",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問5）音声の内容と合っている文はどれか。",
+  "choices": [
+   "僕は彼女の好みのタイプではない。",
+   "彼女はフランス人かもしれないよ。",
+   "彼女に優しくしてあげなさいよ。",
+   "彼女は1960年に亡くなりました。"
+  ],
+  "answer": 0,
+  "transcript": "僕は彼女の好みのタイプではない。あなたは私の好みのタイプです。彼女はアンティークが大好きなんだ。",
+  "audio_url": null,
+  "explanation_vi": "僕は彼女の好みのタイプではない。 (I'm not her type.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k6",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問6）音声の内容と合っている文はどれか。",
+  "choices": [
+   "トムはね、果物が好きなんだよ。",
+   "俺、ポップコーン好きなんだよな。",
+   "煮るなり焼くなり、好きにしてくれ。",
+   "フランス語が堪らなく好きです。"
+  ],
+  "answer": 1,
+  "transcript": "私は一人でいるのが好きなんです。トムは編み物をするのが好きだ。俺、ポップコーン好きなんだよな。",
+  "audio_url": null,
+  "explanation_vi": "俺、ポップコーン好きなんだよな。 (Tôi thích bỏng ngô.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-k7",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問7）音声の内容と合っている文はどれか。",
+  "choices": [
+   "トムはお腹がすいてなかったんだよ。",
+   "トムは来ることができなかったんだ。",
+   "トムさ、口笛が吹けないんだぜ。",
+   "私たちは皆、トムを愛している。"
+  ],
+  "answer": 0,
+  "transcript": "トムはお腹がすいてなかったんだよ。トムはね、俺に腹を立ててるんだ。トムはメアリーと一緒に食べたんだ。",
+  "audio_url": null,
+  "explanation_vi": "トムはお腹がすいてなかったんだよ。 (Tom wasn't hungry.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k8",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問8）音声の内容と合っている文はどれか。",
+  "choices": [
+   "あなたは知ってるって思ってた。",
+   "あなたは私の邪魔をしています。",
+   "未だにあなたのことを憎んでいます。",
+   "未だにあなたのことが大好きです。"
+  ],
+  "answer": 2,
+  "transcript": "あなたは家に帰ってもよろしい。未だにあなたのことを憎んでいます。トムがあなたを手伝ってくれるだろう。",
+  "audio_url": null,
+  "explanation_vi": "未だにあなたのことを憎んでいます。 (I still hate you.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k9",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問9）音声の内容と合っている文はどれか。",
+  "choices": [
+   "私は彼に仕事を見つけてやった。",
+   "お仕事は何をされてるんですか？",
+   "お仕事は何をされているんですか？",
+   "彼に仕事を紹介してあげたんです。"
+  ],
+  "answer": 1,
+  "transcript": "トムは自分の仕事が嫌でたまらないんだ。仕事に行ってもいいでしょうか？お仕事は何をされてるんですか？",
+  "audio_url": null,
+  "explanation_vi": "お仕事は何をされてるんですか？ (What do you do?)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k10",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問10）音声の内容と合っている文はどれか。",
+  "choices": [
+   "トムはまだカンカンに怒ってる？",
+   "トムはチューリップが大好きです。",
+   "トムったらまたため息ついたわよ。",
+   "私はトムのいとこにあたります。"
+  ],
+  "answer": 1,
+  "transcript": "トムはチューリップが大好きです。トムがポップコーンを食べたんだよ。トムの邪魔をするのはやめなさい。",
+  "audio_url": null,
+  "explanation_vi": "トムはチューリップが大好きです。 (Tom loves tulips.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k11",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問11）音声の内容と合っている文はどれか。",
+  "choices": [
+   "私たちは皆、あなたを愛しています。",
+   "誰だってあの人たちのことは好きじゃないよ。",
+   "あなたのお父さんはどこにいますか。",
+   "私たちは税金を納めなければならない。"
+  ],
+  "answer": 0,
+  "transcript": "あなたたち二人とも気は確かなの？あの人たちはカナダの方ですか？私たちは皆、あなたを愛しています。",
+  "audio_url": null,
+  "explanation_vi": "私たちは皆、あなたを愛しています。 (We all love you.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k12",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問12）音声の内容と合っている文はどれか。",
+  "choices": [
+   "トムは怪訝そうな顔をしている。",
+   "トムはお茶でもてなしてくれた。",
+   "トムが私のクッキー食べちゃった。",
+   "トムが泣いてるところを見ちゃった。"
+  ],
+  "answer": 2,
+  "transcript": "トムが私のクッキー食べちゃった。トムはしょっちゅう嘘つくんだ。トムはシマウマが好きなんだよ。",
+  "audio_url": null,
+  "explanation_vi": "トムが私のクッキー食べちゃった。 (Tom ate my cookies.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k13",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問13）音声の内容と合っている文はどれか。",
+  "choices": [
+   "ここに駐車してもよろしいですか。",
+   "ここにいなくてはいけないんです。",
+   "料金はここでお支払いください。",
+   "ここでタバコを吸ってもいいですか。"
+  ],
+  "answer": 3,
+  "transcript": "彼はここに住んでいるのですか。彼女はもうここにきていますか。ここでタバコを吸ってもいいですか。",
+  "audio_url": null,
+  "explanation_vi": "ここでタバコを吸ってもいいですか。 (May I smoke here?)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k14",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問14）音声の内容と合っている文はどれか。",
+  "choices": [
+   "誰一人としてそれを知るものはいなかった。",
+   "それは著作権で保護されてるよ。",
+   "彼にはそれはすることができない。",
+   "それはどのようにして起こったのか。"
+  ],
+  "answer": 1,
+  "transcript": "それは鉄でできているんですか？それは義務付けられているんですか？それは著作権で保護されてるよ。",
+  "audio_url": null,
+  "explanation_vi": "それは著作権で保護されてるよ。 (It's copyrighted.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k15",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問15）音声の内容と合っている文はどれか。",
+  "choices": [
+   "彼女は彼と一緒に住んでいます。",
+   "彼女の手伝いをしなきゃいけないんだ。",
+   "彼女は何をいらいらしているの。",
+   "彼女は私にケーキを作ってくれた。"
+  ],
+  "answer": 2,
+  "transcript": "彼女は何をいらいらしているの。彼女のいうことは間違っている。彼女は危うく溺れるところだった。",
+  "audio_url": null,
+  "explanation_vi": "彼女は何をいらいらしているの。 (What's eating her?)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k16",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問16）音声の内容と合っている文はどれか。",
+  "choices": [
+   "トムがデートに誘ってくれたの。",
+   "トムが私のデザート食べちゃったのよ。",
+   "トムは怖がっているようだった。",
+   "トムは恥ずかしがり屋ではない。"
+  ],
+  "answer": 2,
+  "transcript": "トムは怖がっているようだった。みんなトムのことが好きだった。トムはメアリーを信頼している。",
+  "audio_url": null,
+  "explanation_vi": "トムは怖がっているようだった。 (Tom có ​​vẻ sợ hãi.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-k17",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問17）音声の内容と合っている文はどれか。",
+  "choices": [
+   "トムって、あまり笑わないんだ。",
+   "トムは何を知っていたのですか。",
+   "私たち、彼のことトムって呼んでるよ。",
+   "トムはボストンが大好きだったんだ。"
+  ],
+  "answer": 0,
+  "transcript": "トムって、あまり笑わないんだ。トムには、そばかすがあります。僕たちが知ってるってトムは分かってるよ。",
+  "audio_url": null,
+  "explanation_vi": "トムって、あまり笑わないんだ。 (Tom hiếm khi cười.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-k18",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問18）音声の内容と合っている文はどれか。",
+  "choices": [
+   "自分でもそれをやってみなさい。",
+   "それはそこまで悪くなかったよ。",
+   "私は自分のベッドに横になった。",
+   "自分でもそれが解っているんだけど。"
+  ],
+  "answer": 3,
+  "transcript": "それって、そんなに大変だったの？自分でもそれが解っているんだけど。自分が何を言ったかわかってるよ。",
+  "audio_url": null,
+  "explanation_vi": "自分でもそれが解っているんだけど。 (I know it myself.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k19",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問19）音声の内容と合っている文はどれか。",
+  "choices": [
+   "私はトムと一緒に行くことができますか。",
+   "トムはどうしてイラついてるの？",
+   "トムはメアリーをこちょこちょした。",
+   "トムがいなくなると寂しくなるな。"
+  ],
+  "answer": 3,
+  "transcript": "僕はトムと同じくらいの背の高さだ。トムがいなくなると寂しくなるな。トムは僕が知ってるって分かってたんだ。",
+  "audio_url": null,
+  "explanation_vi": "トムがいなくなると寂しくなるな。 (We'll miss Tom.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k20",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問20）音声の内容と合っている文はどれか。",
+  "choices": [
+   "私たちは２匹のヤギを飼っています。",
+   "私たちも一緒について行っていい？",
+   "私たちはたくさんお酒を飲んだ。",
+   "その人たちが私を撃ったんです。"
+  ],
+  "answer": 2,
+  "transcript": "私たちはみんなに嫌われている。俺たちみんな、お前のことが大好きなんだ。私たちはたくさんお酒を飲んだ。",
+  "audio_url": null,
+  "explanation_vi": "私たちはたくさんお酒を飲んだ。 (We drank a lot.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k21",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問21）音声の内容と合っている文はどれか。",
+  "choices": [
+   "私たちは彼らが外出するのを見た。",
+   "私たちには何の借金がありますか？",
+   "私たち、フランス語を勉強したの。",
+   "私たちはボストンに行きました。"
+  ],
+  "answer": 0,
+  "transcript": "私たちは彼らが外出するのを見た。僕たちはライフガードなんです。私たちはそれを見たことがある。",
+  "audio_url": null,
+  "explanation_vi": "私たちは彼らが外出するのを見た。 (We saw them leave.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k22",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問22）音声の内容と合っている文はどれか。",
+  "choices": [
+   "トムって、めっちゃお金持ちよ。",
+   "トムはボストンの出身なんですか？",
+   "トムはトラックの運転手をしている。",
+   "その赤ちゃんはトムっていうの。"
+  ],
+  "answer": 0,
+  "transcript": "トムって、めっちゃお金持ちよ。トムはあなたのことを嫌っています。トムね、インフルエンザにかかってるの。",
+  "audio_url": null,
+  "explanation_vi": "トムって、めっちゃお金持ちよ。 (Tom is very rich.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k23",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問23）音声の内容と合っている文はどれか。",
+  "choices": [
+   "彼はまだ彼女のことを愛している。",
+   "彼女は故郷が恋しくてたまらなかった。",
+   "彼女は怒っているにちがいない。",
+   "私は彼女に向かってしゃべった。"
+  ],
+  "answer": 3,
+  "transcript": "私は彼女にドレスを作ってあげた。私は彼女に向かってしゃべった。彼女はたばこを吸うのをやめた。",
+  "audio_url": null,
+  "explanation_vi": "私は彼女に向かってしゃべった。 (I talked to her.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:en"
+  ]
+ },
+ {
+  "id": "li-k24",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "聞き取り",
+  "stem": "（問24）音声の内容と合っている文はどれか。",
+  "choices": [
+   "こちらが、僕のフィアンセです。",
+   "こちらをクリックしてください。",
+   "こちらにサインをお願いします。",
+   "ベーグルを１個、お願いします。"
+  ],
+  "answer": 2,
+  "transcript": "こちらで召し上がりますか、それともお持ち帰りにしますか。このライン上にサインしてください。こちらにサインをお願いします。",
+  "audio_url": null,
+  "explanation_vi": "こちらにサインをお願いします。 (Xin vui lòng ký vào đây.)",
+  "tags": [
+   "kikitori",
+   "bank:tanaka",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-d1",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "男の人はこれから何をしますか。",
+  "choices": [
+   "30ページの資料を読む",
+   "要点を1ページにまとめて送る",
+   "会議を明日に延ばす",
+   "概要の説明を断る"
+  ],
+  "answer": 1,
+  "transcript": "M: 会議の資料、全部で30ページもあるんですが、明日の朝までに目を通しておいてもらえますか。\nW: すみません、今日はもう予定がいっぱいで。概要だけでもまとめていただけると助かるんですが。\nM: わかりました。要点だけ1ページにまとめて、今夜メールします。",
+  "audio_url": null,
+  "explanation_vi": "男は「要点だけ1ページにまとめて、今夜メールします」と約束した。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-d2",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "補講はいつになりましたか。",
+  "choices": [
+   "水曜の午後",
+   "木曜の午後",
+   "金曜の午前",
+   "まだ決まっていない"
+  ],
+  "answer": 2,
+  "transcript": "W: 先生、先週休んだ分の補講なんですが、来週の水曜では間に合いませんか。\nM: 水曜は会議が入っていてね。木曜の午後なら空いているが、君の都合はどうかな。\nW: 木曜は部活の試合があるんです。金曜の午前ではだめでしょうか。\nM: 金曜の午前なら大丈夫だよ。",
+  "audio_url": null,
+  "explanation_vi": "水曜は先生が×、木曜は学生が×、金曜の午前で合意した。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-d3",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "男の人が求めているのは何ですか。",
+  "choices": [
+   "データを全部載せること",
+   "要点のデータだけ抜き出すこと",
+   "企画書を短くすること",
+   "販売データを集め直すこと"
+  ],
+  "answer": 1,
+  "transcript": "M: この企画書、数字の裏付けが弱いな。先月の販売データを加えて、説得力を高められないか。\nW: わかりました。ただ、データを全部載せると20ページを超えてしまいますが。\nM: いや、全部はいらない。要点に関わる部分だけ抜き出してくれればいい。",
+  "audio_url": null,
+  "explanation_vi": "「要点に関わる部分だけ抜き出してくれればいい」が指示の核心。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-d4",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "女の人はどうすることにしましたか。",
+  "choices": [
+   "A社に頼む",
+   "B社に頼む",
+   "両社とも断る",
+   "日程を延ばす"
+  ],
+  "answer": 1,
+  "transcript": "W: 引っ越しの見積もりを2社に頼んだんですが、A社は安い代わりに日程が合わず、B社は高いけど希望日に来てくれるんです。\nM: 日程が合わないと、結局ホテル代がかかるよ。長い目で見ればB社のほうが得じゃないか。\nW: そうですよね。じゃあB社にお願いします。",
+  "audio_url": null,
+  "explanation_vi": "ホテル代を考えるとB社が得、という助言を受け入れた。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-d5",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "女の人が言いたいことは何ですか。",
+  "choices": [
+   "500円は高すぎる",
+   "自分よりましだと思いなさい",
+   "貸し出し停止は厳しすぎる",
+   "図書館を利用するな"
+  ],
+  "answer": 1,
+  "transcript": "M: 図書館の本を返すのを忘れていて、延滞金が500円かかってしまったんです。\nW: 500円ならまだいいよ。私なんて1か月も延滞して、貸し出し停止になったことがあるんだから。\nM: え、そんな罰則があるんですか。気をつけます。",
+  "audio_url": null,
+  "explanation_vi": "自分の失敗談で「500円ならまだいい」と慰めている。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-d6",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "女の人はどんなパソコンを選びますか。",
+  "choices": [
+   "軽いもの",
+   "性能がいいもの",
+   "安いもの",
+   "小さいもの"
+  ],
+  "answer": 1,
+  "transcript": "W: 新しいパソコンを買いたいんですが、軽いのと性能がいいのと、どちらを優先すべきでしょうか。\nM: 持ち歩くことが多いなら軽さだね。ただ、動画編集をするなら性能は譲れないよ。\nW: 持ち歩きはほとんどしないので、性能重視で選びます。",
+  "audio_url": null,
+  "explanation_vi": "持ち歩かない→軽さ不要→性能重視、という結論。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-d7",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "女の人が勧めているのは何ですか。",
+  "choices": [
+   "すぐに薬を飲むこと",
+   "まず食生活を見直すこと",
+   "すぐに受診すること",
+   "運動を始めること"
+  ],
+  "answer": 1,
+  "transcript": "M: 健康診断の結果、コレステロール値が高いって出てしまって。\nW: それは心配ね。でも、薬に頼る前に、まず食生活を見直してみたら。3か月続けて変わらなければ、受診すればいいわ。\nM: そうですね。まずは自分で努力してみます。",
+  "audio_url": null,
+  "explanation_vi": "「薬に頼る前に、まず食生活を見直して」が助言。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-d8",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "女の人が京都だけに行くことにした理由は何ですか。",
+  "choices": [
+   "移動に時間がかかるから",
+   "奈良に興味がないから",
+   "日程が延びたから",
+   "費用が高いから"
+  ],
+  "answer": 0,
+  "transcript": "W: 旅行の計画を立てているんですが、3泊4日で京都と奈良を回りたいんです。\nM: 欲張りすぎだよ。移動だけで半日つぶれるんだから、どちらかに絞ったほうが楽しめるよ。\nW: 確かにそうですね。じゃあ今回は京都だけにします。",
+  "audio_url": null,
+  "explanation_vi": "移動だけで半日つぶれるから、どちらかに絞ったほうがいい、という助言に従った。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-d9",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "課題理解",
+  "stem": "女の人が同行を許可した理由は何ですか。",
+  "choices": [
+   "人手が足りないから",
+   "男の人が納期を守ると約束したから",
+   "出張先が近いから",
+   "部長が頼まれたから"
+  ],
+  "answer": 1,
+  "transcript": "M: 部長、来週の出張に同行させていただけないでしょうか。\nW: 君の今の仕事が片付くならいいけど、納期は大丈夫なの。\nM: 納期には間に合うよう、残業してでも仕上げます。\nW: そこまで言うなら、許可しましょう。",
+  "audio_url": null,
+  "explanation_vi": "納期を守る約束を条件に許可した。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-d10",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "ポイント理解",
+  "stem": "女の人が納得した理由は何ですか。",
+  "choices": [
+   "材料にこだわっているから",
+   "値段が安いから",
+   "駅前より近いから",
+   "評判がいいから"
+  ],
+  "answer": 0,
+  "transcript": "W: この店のケーキはおいしいと評判ですが、値段が少し高めですよね。\nM: 確かに安くはないけど、材料にこだわっているからね。安さだけ求めるなら、駅前の店のほうがいいよ。\nW: 材料にこだわっているなら納得です。今日はここで買います。",
+  "audio_url": null,
+  "explanation_vi": "材料へのこだわりを知って納得し、この店で買うことにした。",
+  "tags": [
+   "dialogue",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ }
+]
