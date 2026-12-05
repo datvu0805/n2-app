@@ -58,15 +58,20 @@ function db() {
 let _migrated = false;
 async function migrate(pool) {
   if (_migrated) return; _migrated = true;
-  try {
-    await pool.query("alter table users add column if not exists nickname text");
-    await pool.query("alter table users add column if not exists nickname_norm text");
-    await pool.query("update users set nickname = username where nickname is null");
-    await pool.query("update users set nickname_norm = username_norm where nickname_norm is null");
-    await pool.query("do $$ begin alter table users add constraint users_nickname_norm_unique unique (nickname_norm); exception when duplicate_object then null; end $$");
-    await pool.query("alter table scores add column if not exists level text not null default 'n2'");
-    await pool.query("create index if not exists scores_mode_level_score_idx on scores(mode, level, score desc)");
-  } catch (e) { console.error("migrate:", e.message); }
+  // Mỗi câu riêng try/catch: 1 alter cũ lỗi không được chặn các alter sau.
+  const stmts = [
+    "alter table users add column if not exists nickname text",
+    "alter table users add column if not exists nickname_norm text",
+    "update users set nickname = username where nickname is null",
+    "update users set nickname_norm = username_norm where nickname_norm is null",
+    "do $$ begin alter table users add constraint users_nickname_norm_unique unique (nickname_norm); exception when duplicate_object then null; end $$",
+    "alter table scores add column if not exists level text not null default 'n2'",
+    "create index if not exists scores_mode_level_score_idx on scores(mode, level, score desc)",
+  ];
+  for (const s of stmts) {
+    try { await pool.query(s); }
+    catch (e) { console.error("migrate:", e.message); }
+  }
 }
 const needDb = async (res) => {
   const p = db();
