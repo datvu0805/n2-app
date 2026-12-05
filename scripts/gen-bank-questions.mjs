@@ -47,7 +47,11 @@ const fresh = usable.filter((w) => !usedKeb.has(w.keb));
 console.log(`tu moi: ${fresh.length}/${usable.length}`);
 const targetStems = new Set();
 try {
-  for (const q of JSON.parse(fs.readFileSync("data/seed-n1-phase1.json", "utf8"))) targetStems.add(q.stem);
+  for (const q of JSON.parse(fs.readFileSync("data/seed-n1-phase1.json", "utf8"))) {
+    targetStems.add(q.stem);
+    // phase1 đã strip nghĩa → chuẩn hoá để so sánh được với stem mới (còn nghĩa)
+    targetStems.add(String(q.stem).replace(/\s*\([^()]*\)\s*$/, "").trim());
+  }
 } catch { /* chưa có bank */ }
 const pool = fresh.filter((w) =>
   !targetStems.has(`「${w.keb}」の読み方は？ (${w.meaning})`) &&

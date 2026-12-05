@@ -5,6 +5,230 @@
   "section": "grammar",
   "qtype": "order",
   "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n誰が ／ 書いた ／ ハムレットは ／ のですか。",
+  "choices": [
+   "誰が",
+   "書いた",
+   "ハムレットは",
+   "のですか。"
+  ],
+  "order": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "ハムレットは誰が書いたのですか。 (Who wrote Hamlet?)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "gloss:en",
+   "diff:hard"
+  ]
+ },
+ {
+  "id": "od-2",
+  "level": "N1",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nアドバイスが ／ 欲しい ／ んだよ。 ／ トムは",
+  "choices": [
+   "アドバイスが",
+   "欲しい",
+   "んだよ。",
+   "トムは"
+  ],
+  "order": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはアドバイスが欲しいんだよ。 (Tom wants advice.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "gloss:en",
+   "diff:hard"
+  ]
+ },
+ {
+  "id": "od-3",
+  "level": "N1",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n男だって ／ 泣く ／ あるさ。 ／ ことくらい",
+  "choices": [
+   "男だって",
+   "泣く",
+   "あるさ。",
+   "ことくらい"
+  ],
+  "order": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "answer": 0,
+  "explanation_vi": "男だって泣くことくらいあるさ。 (Men cry, too.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "gloss:en",
+   "diff:hard"
+  ]
+ },
+ {
+  "id": "od-4",
+  "level": "N1",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nんだよ。 ／ トムは ／ ダンスが ／ 大嫌いな",
+  "choices": [
+   "んだよ。",
+   "トムは",
+   "ダンスが",
+   "大嫌いな"
+  ],
+  "order": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "トムはダンスが大嫌いなんだよ。 (Tom hates dancing.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "gloss:en",
+   "diff:hard"
+  ]
+ },
+ {
+  "id": "od-5",
+  "level": "N1",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n必要な ／ 俺には ／ コーヒーが ／ んだよ。",
+  "choices": [
+   "必要な",
+   "俺には",
+   "コーヒーが",
+   "んだよ。"
+  ],
+  "order": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "俺にはコーヒーが必要なんだよ。 (Tôi cần cà phê.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "gloss:vi",
+   "diff:hard"
+  ]
+ },
+ {
+  "id": "od-6",
+  "level": "N1",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n私の ／ あなたは ／ 好みの ／ タイプです。",
+  "choices": [
+   "私の",
+   "あなたは",
+   "好みの",
+   "タイプです。"
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "answer": 0,
+  "explanation_vi": "あなたは私の好みのタイプです。 (Bạn là mẫu người của tôi.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "gloss:vi",
+   "diff:hard"
+  ]
+ },
+ {
+  "id": "od-7",
+  "level": "N1",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\nたまらなかった。 ／ 恋しくて ／ 故郷が ／ 彼女は",
+  "choices": [
+   "たまらなかった。",
+   "恋しくて",
+   "故郷が",
+   "彼女は"
+  ],
+  "order": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "彼女は故郷が恋しくてたまらなかった。 (She was homesick.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "gloss:en",
+   "diff:hard"
+  ]
+ },
+ {
+  "id": "od-8",
+  "level": "N1",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
+  "stem": "★に入る文を、1～4の順に並べなさい。\n引き起こします。 ／ 車は ／ 汚染を ／ かなりの",
+  "choices": [
+   "引き起こします。",
+   "車は",
+   "汚染を",
+   "かなりの"
+  ],
+  "order": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "answer": 0,
+  "explanation_vi": "車はかなりの汚染を引き起こします。 (Cars pollute a lot.)",
+  "tags": [
+   "narabe",
+   "bank:tanaka",
+   "gloss:en",
+   "diff:hard"
+  ]
+ },
+ {
+  "id": "od-od-1",
+  "level": "N1",
+  "section": "grammar",
+  "qtype": "order",
+  "mondai": "組み立て",
   "stem": "★に入る文を、1～4の順に並べなさい。\nマグカップを ／ 私の ／ くれる？ ／ 取って",
   "choices": [
    "マグカップを",
@@ -24,11 +248,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-2",
+  "id": "od-od-2",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -52,11 +277,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-3",
+  "id": "od-od-3",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -80,11 +306,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-4",
+  "id": "od-od-4",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -108,11 +335,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-5",
+  "id": "od-od-5",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -136,11 +364,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-6",
+  "id": "od-od-6",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -164,11 +393,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-7",
+  "id": "od-od-7",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -192,11 +422,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-8",
+  "id": "od-od-8",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -220,11 +451,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-9",
+  "id": "od-od-9",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -248,11 +480,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-10",
+  "id": "od-od-10",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -276,11 +509,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-11",
+  "id": "od-od-11",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -304,11 +538,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-12",
+  "id": "od-od-12",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -332,11 +567,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-13",
+  "id": "od-od-13",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -360,11 +596,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-14",
+  "id": "od-od-14",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -388,11 +625,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-15",
+  "id": "od-od-15",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -416,11 +654,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-16",
+  "id": "od-od-16",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -444,11 +683,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-17",
+  "id": "od-od-17",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -472,11 +712,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-18",
+  "id": "od-od-18",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -500,11 +741,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-19",
+  "id": "od-od-19",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -528,11 +770,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-20",
+  "id": "od-od-20",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -556,11 +799,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-21",
+  "id": "od-od-21",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -584,11 +828,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-22",
+  "id": "od-od-22",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -612,11 +857,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-23",
+  "id": "od-od-23",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -640,11 +886,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-24",
+  "id": "od-od-24",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -668,11 +915,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-25",
+  "id": "od-od-25",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -696,11 +944,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-26",
+  "id": "od-od-26",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -724,11 +973,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-27",
+  "id": "od-od-27",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -752,11 +1002,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-28",
+  "id": "od-od-28",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -780,11 +1031,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-29",
+  "id": "od-od-29",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -808,11 +1060,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-30",
+  "id": "od-od-30",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -836,11 +1089,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-31",
+  "id": "od-od-31",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -864,11 +1118,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-32",
+  "id": "od-od-32",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -892,11 +1147,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-33",
+  "id": "od-od-33",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -920,11 +1176,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-34",
+  "id": "od-od-34",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -948,11 +1205,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-35",
+  "id": "od-od-35",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -976,11 +1234,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-36",
+  "id": "od-od-36",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1004,11 +1263,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-37",
+  "id": "od-od-37",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1032,11 +1292,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-38",
+  "id": "od-od-38",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1060,11 +1321,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-39",
+  "id": "od-od-39",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1088,11 +1350,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-40",
+  "id": "od-od-40",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1116,11 +1379,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-41",
+  "id": "od-od-41",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1144,11 +1408,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-42",
+  "id": "od-od-42",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1172,11 +1437,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-43",
+  "id": "od-od-43",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1200,11 +1466,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-44",
+  "id": "od-od-44",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1228,11 +1495,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-45",
+  "id": "od-od-45",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1256,11 +1524,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-46",
+  "id": "od-od-46",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1284,11 +1553,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-47",
+  "id": "od-od-47",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1312,11 +1582,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-48",
+  "id": "od-od-48",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1340,11 +1611,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-49",
+  "id": "od-od-49",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1368,11 +1640,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-50",
+  "id": "od-od-50",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1396,11 +1669,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-51",
+  "id": "od-od-51",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1424,11 +1698,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-52",
+  "id": "od-od-52",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1452,11 +1727,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-53",
+  "id": "od-od-53",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1480,11 +1756,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-54",
+  "id": "od-od-54",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1508,11 +1785,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-55",
+  "id": "od-od-55",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1536,11 +1814,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-56",
+  "id": "od-od-56",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1564,11 +1843,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-57",
+  "id": "od-od-57",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1592,11 +1872,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-58",
+  "id": "od-od-58",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1620,11 +1901,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-59",
+  "id": "od-od-59",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1648,11 +1930,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-60",
+  "id": "od-od-60",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1676,11 +1959,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-61",
+  "id": "od-od-61",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1704,11 +1988,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-62",
+  "id": "od-od-62",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1732,11 +2017,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-63",
+  "id": "od-od-63",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1760,11 +2046,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-64",
+  "id": "od-od-64",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1788,11 +2075,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-65",
+  "id": "od-od-65",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1816,11 +2104,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-66",
+  "id": "od-od-66",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1844,11 +2133,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-67",
+  "id": "od-od-67",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1872,11 +2162,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-68",
+  "id": "od-od-68",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1900,11 +2191,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-69",
+  "id": "od-od-69",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1928,11 +2220,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-70",
+  "id": "od-od-70",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1956,11 +2249,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-71",
+  "id": "od-od-71",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -1984,11 +2278,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-72",
+  "id": "od-od-72",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2012,11 +2307,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-73",
+  "id": "od-od-73",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2040,11 +2336,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-74",
+  "id": "od-od-74",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2068,11 +2365,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-75",
+  "id": "od-od-75",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2096,11 +2394,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-76",
+  "id": "od-od-76",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2124,11 +2423,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-77",
+  "id": "od-od-77",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2152,11 +2452,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-78",
+  "id": "od-od-78",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2180,11 +2481,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-79",
+  "id": "od-od-79",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2208,11 +2510,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-80",
+  "id": "od-od-80",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2236,11 +2539,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-81",
+  "id": "od-od-81",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2264,11 +2568,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-82",
+  "id": "od-od-82",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2292,11 +2597,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-83",
+  "id": "od-od-83",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2320,11 +2626,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-84",
+  "id": "od-od-84",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2348,11 +2655,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-85",
+  "id": "od-od-85",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2376,11 +2684,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-86",
+  "id": "od-od-86",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2404,11 +2713,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-87",
+  "id": "od-od-87",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2432,11 +2742,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-88",
+  "id": "od-od-88",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2460,11 +2771,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-89",
+  "id": "od-od-89",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2488,11 +2800,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-90",
+  "id": "od-od-90",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2516,11 +2829,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-91",
+  "id": "od-od-91",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2544,11 +2858,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-92",
+  "id": "od-od-92",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2572,11 +2887,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-93",
+  "id": "od-od-93",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2600,11 +2916,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-94",
+  "id": "od-od-94",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2628,11 +2945,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-95",
+  "id": "od-od-95",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2656,11 +2974,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-96",
+  "id": "od-od-96",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2684,11 +3003,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-97",
+  "id": "od-od-97",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2712,11 +3032,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-98",
+  "id": "od-od-98",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2740,11 +3061,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-99",
+  "id": "od-od-99",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2768,11 +3090,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-100",
+  "id": "od-od-100",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2796,11 +3119,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-101",
+  "id": "od-od-101",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2824,11 +3148,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-102",
+  "id": "od-od-102",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2852,11 +3177,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-103",
+  "id": "od-od-103",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2880,11 +3206,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-104",
+  "id": "od-od-104",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2908,11 +3235,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-105",
+  "id": "od-od-105",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2936,11 +3264,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-106",
+  "id": "od-od-106",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2964,11 +3293,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-107",
+  "id": "od-od-107",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -2992,11 +3322,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-108",
+  "id": "od-od-108",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3020,11 +3351,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-109",
+  "id": "od-od-109",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3048,11 +3380,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-110",
+  "id": "od-od-110",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3076,11 +3409,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-111",
+  "id": "od-od-111",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3104,11 +3438,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-112",
+  "id": "od-od-112",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3132,11 +3467,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-113",
+  "id": "od-od-113",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3160,11 +3496,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-114",
+  "id": "od-od-114",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3188,11 +3525,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-115",
+  "id": "od-od-115",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3216,11 +3554,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-116",
+  "id": "od-od-116",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3244,11 +3583,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-117",
+  "id": "od-od-117",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3272,11 +3612,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-118",
+  "id": "od-od-118",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3300,11 +3641,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-119",
+  "id": "od-od-119",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3328,11 +3670,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-120",
+  "id": "od-od-120",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3356,11 +3699,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-121",
+  "id": "od-od-121",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3384,11 +3728,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-122",
+  "id": "od-od-122",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3412,11 +3757,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-123",
+  "id": "od-od-123",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3440,11 +3786,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-124",
+  "id": "od-od-124",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3468,11 +3815,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-125",
+  "id": "od-od-125",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3496,11 +3844,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-126",
+  "id": "od-od-126",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3524,11 +3873,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-127",
+  "id": "od-od-127",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3552,11 +3902,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-128",
+  "id": "od-od-128",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3580,11 +3931,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-129",
+  "id": "od-od-129",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3608,11 +3960,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-130",
+  "id": "od-od-130",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3636,11 +3989,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-131",
+  "id": "od-od-131",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3664,11 +4018,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-132",
+  "id": "od-od-132",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3692,11 +4047,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-133",
+  "id": "od-od-133",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3720,11 +4076,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-134",
+  "id": "od-od-134",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3748,11 +4105,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-135",
+  "id": "od-od-135",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3776,11 +4134,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-136",
+  "id": "od-od-136",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3804,11 +4163,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-137",
+  "id": "od-od-137",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3832,11 +4192,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-138",
+  "id": "od-od-138",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3860,11 +4221,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-139",
+  "id": "od-od-139",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3888,11 +4250,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-140",
+  "id": "od-od-140",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3916,11 +4279,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-141",
+  "id": "od-od-141",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3944,11 +4308,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-142",
+  "id": "od-od-142",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -3972,11 +4337,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-143",
+  "id": "od-od-143",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4000,11 +4366,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-144",
+  "id": "od-od-144",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4028,11 +4395,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-145",
+  "id": "od-od-145",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4056,11 +4424,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-146",
+  "id": "od-od-146",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4084,11 +4453,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-147",
+  "id": "od-od-147",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4112,11 +4482,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-148",
+  "id": "od-od-148",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4140,11 +4511,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-149",
+  "id": "od-od-149",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4168,11 +4540,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-150",
+  "id": "od-od-150",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4196,11 +4569,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-151",
+  "id": "od-od-151",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4224,11 +4598,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-152",
+  "id": "od-od-152",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4252,11 +4627,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-153",
+  "id": "od-od-153",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4280,11 +4656,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-154",
+  "id": "od-od-154",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4308,11 +4685,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-155",
+  "id": "od-od-155",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4336,11 +4714,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-156",
+  "id": "od-od-156",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4364,11 +4743,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-157",
+  "id": "od-od-157",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4392,11 +4772,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-158",
+  "id": "od-od-158",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4420,11 +4801,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-159",
+  "id": "od-od-159",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4448,11 +4830,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-160",
+  "id": "od-od-160",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4476,11 +4859,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-161",
+  "id": "od-od-161",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4504,11 +4888,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:vi",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-162",
+  "id": "od-od-162",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4532,11 +4917,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-163",
+  "id": "od-od-163",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4560,11 +4946,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-164",
+  "id": "od-od-164",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4588,11 +4975,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-165",
+  "id": "od-od-165",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4616,11 +5004,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-166",
+  "id": "od-od-166",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4644,11 +5033,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-167",
+  "id": "od-od-167",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4672,11 +5062,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-168",
+  "id": "od-od-168",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4700,11 +5091,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-169",
+  "id": "od-od-169",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4728,11 +5120,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-170",
+  "id": "od-od-170",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4756,11 +5149,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-171",
+  "id": "od-od-171",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4784,11 +5178,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-172",
+  "id": "od-od-172",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4812,11 +5207,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-173",
+  "id": "od-od-173",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4840,11 +5236,12 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  },
  {
-  "id": "od-174",
+  "id": "od-od-174",
   "level": "N1",
   "section": "grammar",
   "qtype": "order",
@@ -4868,7 +5265,8 @@
    "narabe",
    "bank:tanaka",
    "gloss:en",
-   "diff:hard"
+   "diff:hard",
+   "import:seed-n1-order.json"
   ]
  }
 ]
