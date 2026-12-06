@@ -17,4 +17,6 @@ it("has >=30 valid N1 listening questions", () => {
       expect(q.tags.some((t: string) => t.startsWith("diff:"))).toBe(true);
     }
   }
+  const long = (m: string) => (seed as any[]).filter((q) => q.mondai === m && q.transcript.trim().length >= 300).length;
+  expect(long("課題理解")).toBeGreaterThanOrEqual(20);
 });
