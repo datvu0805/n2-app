@@ -1,327 +1,5 @@
 [
  {
-  "id": "li-d1",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "男の人はこれから何をしますか。",
-  "choices": [
-   "30ページの資料を読む",
-   "要点を1ページにまとめて送る",
-   "会議を明日に延ばす",
-   "概要の説明を断る"
-  ],
-  "answer": 1,
-  "transcript": "M: 会議の資料、全部で30ページもあるんですが、明日の朝までに目を通しておいてもらえますか。\nW: すみません、今日はもう予定がいっぱいで。概要だけでもまとめていただけると助かるんですが。\nM: わかりました。要点だけ1ページにまとめて、今夜メールします。",
-  "audio_url": null,
-  "explanation_vi": "男は「要点だけ1ページにまとめて、今夜メールします」と約束した。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-d2",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "補講はいつになりましたか。",
-  "choices": [
-   "水曜の午後",
-   "木曜の午後",
-   "金曜の午前",
-   "まだ決まっていない"
-  ],
-  "answer": 2,
-  "transcript": "W: 先生、先週休んだ分の補講なんですが、来週の水曜では間に合いませんか。\nM: 水曜は会議が入っていてね。木曜の午後なら空いているが、君の都合はどうかな。\nW: 木曜は部活の試合があるんです。金曜の午前ではだめでしょうか。\nM: 金曜の午前なら大丈夫だよ。",
-  "audio_url": null,
-  "explanation_vi": "水曜は先生が×、木曜は学生が×、金曜の午前で合意した。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-d3",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "男の人が求めているのは何ですか。",
-  "choices": [
-   "データを全部載せること",
-   "要点のデータだけ抜き出すこと",
-   "企画書を短くすること",
-   "販売データを集め直すこと"
-  ],
-  "answer": 1,
-  "transcript": "M: この企画書、数字の裏付けが弱いな。先月の販売データを加えて、説得力を高められないか。\nW: わかりました。ただ、データを全部載せると20ページを超えてしまいますが。\nM: いや、全部はいらない。要点に関わる部分だけ抜き出してくれればいい。",
-  "audio_url": null,
-  "explanation_vi": "「要点に関わる部分だけ抜き出してくれればいい」が指示の核心。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-d4",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "女の人はどうすることにしましたか。",
-  "choices": [
-   "A社に頼む",
-   "B社に頼む",
-   "両社とも断る",
-   "日程を延ばす"
-  ],
-  "answer": 1,
-  "transcript": "W: 引っ越しの見積もりを2社に頼んだんですが、A社は安い代わりに日程が合わず、B社は高いけど希望日に来てくれるんです。\nM: 日程が合わないと、結局ホテル代がかかるよ。長い目で見ればB社のほうが得じゃないか。\nW: そうですよね。じゃあB社にお願いします。",
-  "audio_url": null,
-  "explanation_vi": "ホテル代を考えるとB社が得、という助言を受け入れた。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-d5",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "女の人が言いたいことは何ですか。",
-  "choices": [
-   "500円は高すぎる",
-   "自分よりましだと思いなさい",
-   "貸し出し停止は厳しすぎる",
-   "図書館を利用するな"
-  ],
-  "answer": 1,
-  "transcript": "M: 図書館の本を返すのを忘れていて、延滞金が500円かかってしまったんです。\nW: 500円ならまだいいよ。私なんて1か月も延滞して、貸し出し停止になったことがあるんだから。\nM: え、そんな罰則があるんですか。気をつけます。",
-  "audio_url": null,
-  "explanation_vi": "自分の失敗談で「500円ならまだいい」と慰めている。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-d6",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "女の人はどんなパソコンを選びますか。",
-  "choices": [
-   "軽いもの",
-   "性能がいいもの",
-   "安いもの",
-   "小さいもの"
-  ],
-  "answer": 1,
-  "transcript": "W: 新しいパソコンを買いたいんですが、軽いのと性能がいいのと、どちらを優先すべきでしょうか。\nM: 持ち歩くことが多いなら軽さだね。ただ、動画編集をするなら性能は譲れないよ。\nW: 持ち歩きはほとんどしないので、性能重視で選びます。",
-  "audio_url": null,
-  "explanation_vi": "持ち歩かない→軽さ不要→性能重視、という結論。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-d7",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "女の人が勧めているのは何ですか。",
-  "choices": [
-   "すぐに薬を飲むこと",
-   "まず食生活を見直すこと",
-   "すぐに受診すること",
-   "運動を始めること"
-  ],
-  "answer": 1,
-  "transcript": "M: 健康診断の結果、コレステロール値が高いって出てしまって。\nW: それは心配ね。でも、薬に頼る前に、まず食生活を見直してみたら。3か月続けて変わらなければ、受診すればいいわ。\nM: そうですね。まずは自分で努力してみます。",
-  "audio_url": null,
-  "explanation_vi": "「薬に頼る前に、まず食生活を見直して」が助言。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-d8",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "女の人が京都だけに行くことにした理由は何ですか。",
-  "choices": [
-   "移動に時間がかかるから",
-   "奈良に興味がないから",
-   "日程が延びたから",
-   "費用が高いから"
-  ],
-  "answer": 0,
-  "transcript": "W: 旅行の計画を立てているんですが、3泊4日で京都と奈良を回りたいんです。\nM: 欲張りすぎだよ。移動だけで半日つぶれるんだから、どちらかに絞ったほうが楽しめるよ。\nW: 確かにそうですね。じゃあ今回は京都だけにします。",
-  "audio_url": null,
-  "explanation_vi": "移動だけで半日つぶれるから、どちらかに絞ったほうがいい、という助言に従った。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-d9",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "女の人が同行を許可した理由は何ですか。",
-  "choices": [
-   "人手が足りないから",
-   "男の人が納期を守ると約束したから",
-   "出張先が近いから",
-   "部長が頼まれたから"
-  ],
-  "answer": 1,
-  "transcript": "M: 部長、来週の出張に同行させていただけないでしょうか。\nW: 君の今の仕事が片付くならいいけど、納期は大丈夫なの。\nM: 納期には間に合うよう、残業してでも仕上げます。\nW: そこまで言うなら、許可しましょう。",
-  "audio_url": null,
-  "explanation_vi": "納期を守る約束を条件に許可した。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-d10",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "女の人が納得した理由は何ですか。",
-  "choices": [
-   "材料にこだわっているから",
-   "値段が安いから",
-   "駅前より近いから",
-   "評判がいいから"
-  ],
-  "answer": 0,
-  "transcript": "W: この店のケーキはおいしいと評判ですが、値段が少し高めですよね。\nM: 確かに安くはないけど、材料にこだわっているからね。安さだけ求めるなら、駅前の店のほうがいいよ。\nW: 材料にこだわっているなら納得です。今日はここで買います。",
-  "audio_url": null,
-  "explanation_vi": "材料へのこだわりを知って納得し、この店で買うことにした。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e1",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "女の人はこれから何をしますか。",
-  "choices": [
-   "飛行機とホテルを予約する",
-   "資料を仕上げて発表の練習をする",
-   "会議の日程を調整する",
-   "部長と打ち合わせをする"
-  ],
-  "answer": 1,
-  "transcript": "W: 部長、来月の出張の件ですが、飛行機とホテルの予約は済ませました。\nM: ありがとう。会議の資料の準備はどうなっている。\nW: 資料は金曜日までに仕上げます。発表の練習もしておきます。\nM: わかった。練習には私も付き合うよ。",
-  "audio_url": null,
-  "explanation_vi": "予約は済み→残りは資料と練習。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e2",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "女の人はどうしますか。",
-  "choices": [
-   "打ち合わせを中止する",
-   "開始を30分遅らせる",
-   "田中を待たずに始める",
-   "電車の状況を確認する"
-  ],
-  "answer": 1,
-  "transcript": "M: もしもし、田中ですが。明日の打ち合わせなんですが、少し遅れそうです。\nW: どのくらい遅れますか。\nM: 電車が止まっていて、30分ほど遅れると思います。\nW: わかりました。では、開始を30分ずらしますね。",
-  "audio_url": null,
-  "explanation_vi": "30分遅れ→開始を30分ずらす。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e3",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "男の人が提案したことは何か。",
-  "choices": [
-   "価格を下げること",
-   "理由を調査すること",
-   "アンケートをやめること",
-   "満足度を上げること"
-  ],
-  "answer": 1,
-  "transcript": "W: このアンケートの結果を見ると、満足度は上がっているのに、リピート率が下がっていますね。\nM: 満足はしているが、価格が高いと感じているのかもしれないね。\nW: では、価格の見直しを検討しましょうか。\nM: いや、まずは理由を聞き取る調査をしよう。",
-  "audio_url": null,
-  "explanation_vi": "「まずは理由を聞き取る調査」が提案。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e4",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "二人が決めたことは何か。",
-  "choices": [
-   "会議をなくすこと",
-   "会議を30分以内にすること",
-   "資料をなくすこと",
-   "残業を禁止すること"
-  ],
-  "answer": 1,
-  "transcript": "M: 残業が多い原因を調べてみたんだけど、会議の長さが問題らしいよ。\nW: 1時間の会議が2時間になることもありますからね。\nM: そこで、会議は30分以内というルールを作ろうと思うんだ。\nW: 賛成です。資料は事前に読んでおくことにしましょう。",
-  "audio_url": null,
-  "explanation_vi": "「30分以内というルール」で合意。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
   "id": "li-g1",
   "level": "N1",
   "section": "listening",
@@ -341,7 +19,9 @@
   "tags": [
    "dialogue-long",
    "bank:curated",
-   "gloss:vi"
+   "gloss:vi",
+   "trap:change-of-mind",
+   "diff:medium"
   ]
  },
  {
@@ -364,7 +44,9 @@
   "tags": [
    "dialogue-long",
    "bank:curated",
-   "gloss:vi"
+   "gloss:vi",
+   "trap:change-of-mind",
+   "diff:medium"
   ]
  },
  {
@@ -387,30 +69,9 @@
   "tags": [
    "dialogue-long",
    "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-g4",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "男の人はどう指示したか。",
-  "choices": [
-   "飛行機をキャンセル待ちする",
-   "当日朝の新幹線で行く",
-   "前泊で新幹線と駅前のホテルを取る",
-   "会議を延期する"
-  ],
-  "answer": 2,
-  "transcript": "W: 来月の大阪出張ですが、飛行機の予約がいっぱいで取れないんです。\nM: 新幹線では間に合わないのか。\nW: 朝一番の新幹線でも、会議の開始にはぎりぎりなんです。\nM: 困ったね。前の日に行って泊まるしかないか。\nW: 前泊なら新幹線でも大丈夫です。ホテルは駅前のビジネスホテルが空いています。\nM: わかった。では、前泊で新幹線と駅前のホテルを押さえてくれ。",
-  "audio_url": null,
-  "explanation_vi": "飛行機×→前泊＋新幹線＋駅前ホテル。",
-  "tags": [
-   "dialogue-long",
-   "bank:curated",
-   "gloss:vi"
+   "gloss:vi",
+   "trap:change-of-mind",
+   "diff:medium"
   ]
  },
  {
@@ -433,76 +94,9 @@
   "tags": [
    "dialogue-long",
    "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-g6",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "二人が決めた方向性は何か。",
-  "choices": [
-   "若者向けの派手なデザイン",
-   "40代向けの落ち着いたデザイン",
-   "落ち着いた見た目に若者向け機能をつける",
-   "企画自体を見送る"
-  ],
-  "answer": 2,
-  "transcript": "M: 新商品の企画なんですが、若者向けの派手なデザインでいきたいんです。\nW: 派手さは目を引きますが、うちの客層は40代が中心です。落ち着いた路線の方がいいのでは。\nM: 確かに。では、落ち着いたデザインに若者向けの機能をつけるのはどうでしょう。\nW: 両方取るということですね。コストは上がりますが、売れ筋は狙えます。\nM: よし、その方向で試作品を作ってみよう。",
-  "audio_url": null,
-  "explanation_vi": "両案を組み合わせた第三案で合意。",
-  "tags": [
-   "dialogue-long",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-g7",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "医者が勧めたことは何か。",
-  "choices": [
-   "すぐに薬を飲むこと",
-   "入院して検査すること",
-   "散歩と夜食を控えて3か月様子を見ること",
-   "何もしないこと"
-  ],
-  "answer": 2,
-  "transcript": "W: 先生、先日の検査で再検査と言われたんですが、どうすればいいでしょうか。\nM: 数値が少し高いだけだから、すぐに薬を出すほどではないよ。まずは3か月、食事と運動を見直してみよう。\nW: 運動は苦手なんですが。\nM: 無理な運動はいらないよ。毎日の散歩と、夜食を控えるだけでいい。3か月後にまた測ろう。\nW: わかりました。まず生活を見直してみます。",
-  "audio_url": null,
-  "explanation_vi": "薬ではなく生活改善＋3か月後再測定。",
-  "tags": [
-   "dialogue-long",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-g8",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "二人が長野に決めた理由は何か。",
-  "choices": [
-   "海より安いから。",
-   "台風の心配がなく涼しく過ごせるから。",
-   "温泉が有名だから。",
-   "去年も行ったから。"
-  ],
-  "answer": 1,
-  "transcript": "M: 夏休みは海に行こうと思ってるんだ。沖縄なんかどうかな。\nW: いいね。でも、8月は台風が多いよ。去年も飛行機が飛ばなかったんでしょう。\nM: 確かに心配だね。では、山の方はどうだろう。長野なら涼しいし、温泉もあるよ。\nW: それいいね。台風の心配もないし、のんびりできそう。\nM: 決まりだね。長野の温泉旅行にしよう。",
-  "audio_url": null,
-  "explanation_vi": "台風回避＋涼しさが決め手。",
-  "tags": [
-   "dialogue-long",
-   "bank:curated",
-   "gloss:vi"
+   "gloss:vi",
+   "trap:verbatim",
+   "diff:medium"
   ]
  },
  {
@@ -1058,190 +652,6 @@
   ]
  },
  {
-  "id": "li-e5",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "女の人はこれからどうしますか。",
-  "choices": [
-   "環境問題全般の資料を完成させる",
-   "食品ロスに絞って資料を作り直す",
-   "発表を取りやめる",
-   "テーマをさらに広げる"
-  ],
-  "answer": 1,
-  "transcript": "W: 先生、来週のゼミの発表なんですが、資料がまだ半分しかできていません。\nM: テーマが広すぎるんじゃないか。絞った方がいいよ。\nW: 環境問題全般を扱おうと思っていたんですが。\nM: それでは1回の発表では収まらない。食品ロスだけに絞ってみたらどうかな。\nW: わかりました。食品ロスに絞って作り直します。",
-  "audio_url": null,
-  "explanation_vi": "テーマを食品ロスに絞って作り直す。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e6",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "どのように予約することにしたか。",
-  "choices": [
-   "離れた旅館に素泊まりで",
-   "駅前のビジネスホテルに朝食付きで",
-   "駅前のビジネスホテルに素泊まりで",
-   "まだ決めていない"
-  ],
-  "answer": 1,
-  "transcript": "M: 来月の出張のホテルなんですが、駅前のビジネスホテルと少し離れた旅館、どちらにしますか。\nW: 旅館は静かでいいですが、朝の移動が心配です。\nM: 会議は9時開始ですからね。駅前なら歩いて行けます。\nW: では、駅前のビジネスホテルにしてください。朝食付きのプランでお願いします。\nM: わかりました。朝食付きで押さえます。",
-  "audio_url": null,
-  "explanation_vi": "移動優先で駅前＋朝食付き。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e7",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "どこで開くことにしたか。",
-  "choices": [
-   "市民グラウンド",
-   "校庭",
-   "体育館",
-   "まだ決まっていない"
-  ],
-  "answer": 1,
-  "transcript": "W: 運動会の場所なんですが、校庭と市民グラウンドで迷っています。\nM: 校庭は狭いですが、準備が楽ですね。\nW: グラウンドは広いですが、借りるのにお金がかかります。\nM: 予算は厳しいからな。人数は何人だっけ。\nW: 300人です。校庭でも何とか入ります。\nM: では、校庭にしよう。費用をかけずに済む。",
-  "audio_url": null,
-  "explanation_vi": "予算優先で校庭に決定。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e8",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "課題理解",
-  "stem": "どうすることにしたか。",
-  "choices": [
-   "A社に保証1年で頼む",
-   "B社に保証3年で頼む",
-   "両社に頼む",
-   "見送る"
-  ],
-  "answer": 1,
-  "transcript": "M: 新しいパソコンの見積もりなんですが、A社は安いが保証が1年、B社は高いが保証が3年です。\nW: パソコンは長く使いますから、保証は大事ですね。\nM: 使い方を考えると、3年は安心だね。\nW: では、B社にしましょう。納期は確認しましたか。\nM: 来週の金曜だそうです。\nW: わかりました。B社で進めてください。",
-  "audio_url": null,
-  "explanation_vi": "保証重視でB社に決定。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e9",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "離職の主な原因は何か。",
-  "choices": [
-   "給料の低さ",
-   "人間関係",
-   "仕事のきつさ",
-   "通勤時間"
-  ],
-  "answer": 1,
-  "transcript": "W: 最近、若い社員の離職が多いんですが、何が原因でしょう。\nM: 給料の問題だと思っていたが、アンケートでは人間関係が1位だったよ。\nW: そうなんですか。てっきり待遇だと思っていました。\nM: 上司との面談を増やすことから始めようか。\nW: 賛成です。まずは話を聞く場を作りましょう。",
-  "audio_url": null,
-  "explanation_vi": "アンケートで人間関係が1位。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e10",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "客が増えない理由として考えられるのは何か。",
-  "choices": [
-   "味が悪いから",
-   "場所がわかりにくく宣伝不足だから",
-   "値段が高いから",
-   "駅から遠いから"
-  ],
-  "answer": 1,
-  "transcript": "M: この店は味はいいのに、客が増えないんだよな。\nW: 場所がわかりにくいんです。看板も小さいですし。\nM: 確かに。駅から5分なのに、案内が何もない。\nW: SNSで宣伝して、地図をわかりやすくするのはどうでしょう。\nM: それだね。まずは知ってもらうことが先決だ。",
-  "audio_url": null,
-  "explanation_vi": "場所＋宣伝不足が原因。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e11",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "女の人が求めているのは何か。",
-  "choices": [
-   "毎月の食材一覧",
-   "調味料まで含めた詳細な表",
-   "アレルギーの検査",
-   "給食の中止"
-  ],
-  "answer": 1,
-  "transcript": "W: 子どものアレルギーが心配で、給食の内容を確認したいんですが。\nM: 使う食材の一覧は毎月配っていますよ。\nW: それは見ていますが、調味料まではわからなくて。\nM: 調味料まで含めた詳細な表も用意できます。職員室にありますよ。\nW: ありがとうございます。では、そちらを見せてください。",
-  "audio_url": null,
-  "explanation_vi": "調味料まで含めた詳細表を求めている。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-e12",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "どう対応することにしたか。",
-  "choices": [
-   "締め切りを延ばす",
-   "延ばさずにリマインドを増やす",
-   "注意する",
-   "何もしない"
-  ],
-  "answer": 1,
-  "transcript": "M: 書類の提出が遅れている人が多いんだ。締め切りを延ばすべきかな。\nW: 延ばすと、かえって後回しにする人が増えますよ。\nM: 確かに。では、延ばさずに、リマインドを増やすのはどうだろう。\nW: 締め切り3日前と前日に送りましょう。\nM: よし、それでいこう。",
-  "audio_url": null,
-  "explanation_vi": "延長せずリマインド増で対応。",
-  "tags": [
-   "dialogue",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
   "id": "li-h1",
   "level": "N1",
   "section": "listening",
@@ -1261,7 +671,9 @@
   "tags": [
    "dialogue-hard",
    "bank:curated",
-   "gloss:vi"
+   "gloss:vi",
+   "trap:change-of-mind",
+   "diff:hard"
   ]
  },
  {
@@ -1284,7 +696,9 @@
   "tags": [
    "dialogue-hard",
    "bank:curated",
-   "gloss:vi"
+   "gloss:vi",
+   "trap:numbers",
+   "diff:hard"
   ]
  },
  {
@@ -1307,7 +721,9 @@
   "tags": [
    "dialogue-hard",
    "bank:curated",
-   "gloss:vi"
+   "gloss:vi",
+   "trap:numbers",
+   "diff:hard"
   ]
  },
  {
@@ -1330,7 +746,9 @@
   "tags": [
    "dialogue-hard",
    "bank:curated",
-   "gloss:vi"
+   "gloss:vi",
+   "trap:change-of-mind",
+   "diff:hard"
   ]
  },
  {
@@ -1353,53 +771,9 @@
   "tags": [
    "dialogue-hard",
    "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-h6",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "男の人が提案した狙いは何か。",
-  "choices": [
-   "新人を叱って直すこと。",
-   "新人の速さを落とさせること。",
-   "仕事を減らすこと。",
-   "速さを保ったままミスだけ減らすこと。"
-  ],
-  "answer": 3,
-  "transcript": "W: 新人の田中さんなんですが、仕事は早いのに、ミスが多いんです。\nM: 早さはいいことだが、確認が足りないのかもしれないね。\nW: 注意すると萎縮して、余計に遅くなる気もして。\nM: 叱るのではなく、チェックリストを渡してみたらどうかな。\nW: 自分で確認できる仕組みですね。\nM: そう。速さを殺さず、ミスだけ減らす。それが狙いだよ。\nW: 早速作ってみます。",
-  "audio_url": null,
-  "explanation_vi": "「速さを殺さず、ミスだけ減らす」が狙い。",
-  "tags": [
-   "dialogue-hard",
-   "bank:curated",
-   "gloss:vi"
-  ]
- },
- {
-  "id": "li-h7",
-  "level": "N1",
-  "section": "listening",
-  "qtype": "choice",
-  "mondai": "ポイント理解",
-  "stem": "定時退社日が効かなかった理由は何か。",
-  "choices": [
-   "定時が早すぎたから。",
-   "社員が協力しなかったから。",
-   "会議が多すぎたから。",
-   "仕事量が変わらず持ち帰りが増えたから。"
-  ],
-  "answer": 3,
-  "transcript": "M: 残業を減らそうと、定時退社日を設けたんですが、効果がありません。\nW: 仕事量が変わらなければ、曜日を決めても意味がありませんよね。\nM: 確かに。持ち帰り残業が増えたという報告もある。\nW: では、会議を半分にして、集中時間を作るのはどうでしょう。\nM: 会議半減か。それなら作業時間が生まれるね。\nW: まずは1か月試して、残業時間の変化を見ましょう。\nM: よし、それでいこう。",
-  "audio_url": null,
-  "explanation_vi": "量不変＋持ち帰り増が原因。会議半減が次の手。",
-  "tags": [
-   "dialogue-hard",
-   "bank:curated",
-   "gloss:vi"
+   "gloss:vi",
+   "trap:verbatim",
+   "diff:hard"
   ]
  },
  {
@@ -1422,7 +796,9 @@
   "tags": [
    "dialogue-hard",
    "bank:curated",
-   "gloss:vi"
+   "gloss:vi",
+   "trap:verbatim",
+   "diff:hard"
   ]
  }
 ]
