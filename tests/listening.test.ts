@@ -7,7 +7,7 @@ it("listening seed has >=6 valid questions with transcripts (3 mondai)", () => {
   for (const q of arr) validateQuestion(q);
   expect((arr as any[]).every((q) => q.section === "listening" && typeof q.transcript === "string" && q.transcript.trim().length > 0)).toBe(true);
   const mondai = new Set((seed as any[]).map((q) => q.mondai));
-  for (const m of ["課題理解", "ポイント理解", "聞き取り", "即時応答"]) expect(mondai.has(m)).toBe(true);
+  for (const m of ["課題理解", "ポイント理解", "即時応答"]) expect(mondai.has(m)).toBe(true);
 });
 it("listening seed has no duplicate ids/stems and varied answers", () => {
   const arr = seed as any[];
