@@ -55,3 +55,23 @@ it("buildN1Paper on short bank takes what exists without crashing", () => {
   expect(paper.sections[0].questions.length).toBeGreaterThanOrEqual(1);
   expect(paper.coverage.vocab.have).toBe(1);
 });
+
+it("real listening seed fills 2 full papers without short transcripts", async () => {
+  const seed = (await import("../data/seed-n1-listening.json")).default as Question[];
+  const arr = bank();
+  for (const l of seed) arr.push(l);
+  for (let p = 0; p < 2; p++) {
+    const paper = buildN1Paper(arr);
+    const s2 = paper.sections.find((s) => s.key === "s2")!;
+    expect(s2.questions).toHaveLength(34);
+    for (const [m, k] of Object.entries(N1_LISTENING)) {
+      const got = s2.questions.filter((x) => x.section === "listening" && x.mondai === m);
+      expect(got).toHaveLength(k);
+      for (const x of got) expect((x.transcript ?? "").trim().length).toBeGreaterThanOrEqual(1);
+    }
+  }
+  for (const [m, k] of Object.entries(N1_LISTENING)) {
+    const have = seed.filter((x) => x.mondai === m).length;
+    expect(have).toBeGreaterThanOrEqual(k * 2);
+  }
+});

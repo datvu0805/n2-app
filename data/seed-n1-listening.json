@@ -2225,5 +2225,97 @@
    "trap:numbers",
    "diff:hard"
   ]
+ },
+ {
+  "id": "li-t25",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答25】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "いいえ、無事で何よりです。",
+   "いいえ、迷惑です。",
+   "はい、心配しました。",
+   "どうもお先に。"
+  ],
+  "answer": 0,
+  "transcript": "ご心配をおかけして、申し訳ありませんでした。",
+  "audio_url": null,
+  "explanation_vi": "心配をかけた詫びには安堵の言葉で返す。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t26",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答26】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "はい、辞めなさい。",
+   "どうもごちそうさま。",
+   "そうですか。新天地でのご活躍をお祈りします。",
+   "いいえ、退職ではありません。"
+  ],
+  "answer": 2,
+  "transcript": "今月末で退職することになりました。",
+  "audio_url": null,
+  "explanation_vi": "退職報告には門出を祝う言葉。引き止めはNG。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t27",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答27】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "はい、紹介してあげますね。",
+   "いいえ、山田です。",
+   "どうもお待たせ。",
+   "はい、ご紹介します。先方にご都合を確認します。"
+  ],
+  "answer": 3,
+  "transcript": "山田さんをぜひご紹介いただきたいのですが。",
+  "audio_url": null,
+  "explanation_vi": "紹介依頼には受諾＋先方確認。「してあげる」は上から目線で×。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
+ },
+ {
+  "id": "li-t28",
+  "level": "N1",
+  "section": "listening",
+  "qtype": "choice",
+  "mondai": "即時応答",
+  "stem": "【即時応答28】この言葉かけに対する最もよい返事はどれか。",
+  "choices": [
+   "はい、無理です。",
+   "どうもお疲れさま。",
+   "申し訳ありませんが、今日は先約がありまして。明日でしたら対応できます。",
+   "いいえ、仕上げません。"
+  ],
+  "answer": 2,
+  "transcript": "今日中に仕上げてくれないか。無理かな。",
+  "audio_url": null,
+  "explanation_vi": "無理な依頼は丁寧な断り＋代案が定型。即答の「無理です」は×。",
+  "tags": [
+   "sokuji-hard",
+   "bank:curated",
+   "gloss:vi"
+  ]
  }
 ]
