@@ -21,4 +21,8 @@ it("has >=30 valid N1 listening questions", () => {
   expect(long("課題理解")).toBeGreaterThanOrEqual(20);
   expect(long("ポイント理解")).toBeGreaterThanOrEqual(20);
   expect(long("概要理解")).toBeGreaterThanOrEqual(15);
+  expect(long("統合理解")).toBeGreaterThanOrEqual(12);
+  for (const q of seed as any[]) {
+    if (q.mondai !== "即時応答") expect(q.transcript.trim().length).toBeGreaterThanOrEqual(200);
+  }
 });
