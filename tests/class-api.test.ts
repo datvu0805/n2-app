@@ -1,0 +1,33 @@
+// API lớp N1: spawn server thật, không cần DATABASE_URL.
+import { it, expect, beforeAll, afterAll } from "vitest";
+import { spawn, type ChildProcess } from "node:child_process";
+
+const PORT = 3764;
+let srv: ChildProcess | null = null;
+
+beforeAll(async () => {
+  srv = spawn("node", ["server.js"], {
+    env: { ...process.env, PORT: String(PORT) },
+    stdio: "pipe",
+  });
+  for (let i = 0; i < 60; i++) {
+    try {
+      const r = await fetch(`http://127.0.0.1:${PORT}/health`);
+      if (r.ok) return;
+    } catch { /* chưa lên */ }
+    await new Promise((r) => setTimeout(r, 250));
+  }
+  throw new Error("server không boot kịp cho test class");
+}, 30000);
+
+afterAll(() => { srv?.kill(); });
+
+it("GET /api/curriculum không token → bị chặn ở cổng auth/DB (401/503, không 404/500)", async () => {
+  const r = await fetch(`http://127.0.0.1:${PORT}/api/curriculum`);
+  expect([401, 503]).toContain(r.status);
+});
+
+it("GET /api/curriculum token bừa → 401 hoặc 503, không 500", async () => {
+  const r = await fetch(`http://127.0.0.1:${PORT}/api/curriculum?token=bua`);
+  expect([401, 503]).toContain(r.status);
+});

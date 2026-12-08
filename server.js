@@ -42,6 +42,12 @@ try {
 } catch { genGrammarN2 = []; }
 clean(seedN2, "n2-phase1"); clean(readingN2, "n2-reading"); clean(listeningN2, "n2-listening");
 clean(genN2, "n2-gen"); clean(genGrammarN2, "n2-gen-grammar");
+// Lộ trình lớp N1: sai shape → log + rỗng (không crash server).
+let curriculum = [];
+try {
+  const { loadCurriculum } = await import("./lib/curriculum.ts");
+  curriculum = loadCurriculum("data/curriculum-n1.json");
+} catch (e) { console.error("curriculum:", e.message); curriculum = []; }
 const vocabPoolN2 = [...seedN2.filter((q) => q.section === "vocab"), ...genN2.filter((q) => q.section === "vocab")];
 const grammarPoolN2 = [...seedN2.filter((q) => q.section === "grammar"), ...genGrammarN2.filter((q) => q.section === "grammar")];
 const grammarPool = [...seed.filter((q) => q.section === "grammar")];
@@ -67,6 +73,9 @@ async function migrate(pool) {
     "do $$ begin alter table users add constraint users_nickname_norm_unique unique (nickname_norm); exception when duplicate_object then null; end $$",
     "alter table scores add column if not exists level text not null default 'n2'",
     "create index if not exists scores_mode_level_score_idx on scores(mode, level, score desc)",
+    "create table if not exists class_progress (user_id uuid references users(id), lesson_id text not null, status text not null default 'open', hw_score int not null default 0, hw_total int not null default 0, weak_tags text[] not null default '{}', updated_at timestamptz not null default now(), primary key (user_id, lesson_id))",
+    "create table if not exists class_chat (id uuid primary key default gen_random_uuid(), user_id uuid references users(id), lesson_id text not null, role text not null, content text not null, created_at timestamptz not null default now())",
+    "create index if not exists class_chat_user_lesson_idx on class_chat(user_id, lesson_id, created_at desc)",
   ];
   for (const s of stmts) {
     try { await pool.query(s); }
@@ -328,6 +337,23 @@ const server = http.createServer(async (req, res) => {
         mode: x.mode, level: x.level || "n2", score: x.score, total: x.total, duration_sec: x.duration_sec,
         created_at: new Date(x.created_at).toISOString(),
       })));
+      return;
+    }
+    if (url.pathname === "/api/curriculum" && req.method === "GET") {
+      const pool = await needDb(res); if (!pool) return;
+      const userId = await tokenUser(pool, url.searchParams.get("token") || null);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      let done = new Set();
+      try {
+        const r = await pool.query("select lesson_id from class_progress where user_id = $1 and status = 'done'", [userId]);
+        done = new Set(r.rows.map((x) => x.lesson_id));
+      } catch { done = new Set(); }
+      send(res, 200, {
+        lessons: curriculum.map((l, i) => ({
+          id: l.id, index: l.index, title: l.title, section: l.section,
+          status: done.has(l.id) ? "done" : (i === 0 || done.has(curriculum[i - 1].id) ? "open" : "locked"),
+        })),
+      });
       return;
     }
     if (url.pathname === "/api/audio" && req.method === "POST") {
