@@ -9,7 +9,9 @@ it("reading seed has >=10 valid reading questions with passages", () => {
 });
 it("reading seed has no duplicate ids/stems and varied answers", () => {
   const arr = seed as any[];
+  // Đề N1 dùng lại khung stem chung (vd「内容と合っているものはどれか」) cho nhiều đoạn
+  // khác nhau nên stem đơn lẻ không unique — cặp (stem + passage) mới là câu hỏi.
   expect(new Set(arr.map((q) => q.id)).size).toBe(arr.length);
-  expect(new Set(arr.map((q) => q.stem)).size).toBe(arr.length);
+  expect(new Set(arr.map((q) => q.stem + "\n" + q.passage)).size).toBe(arr.length);
   for (const p of [0, 1, 2, 3]) expect(arr.filter((q) => q.answer === p).length).toBeGreaterThan(0);
 });

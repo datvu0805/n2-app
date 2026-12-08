@@ -18,18 +18,27 @@ function clean(arr, name) {
 const seed = JSON.parse(fs.readFileSync("data/seed-n1-phase1.json", "utf8"));
 let readingSeed = [];
 try { readingSeed = JSON.parse(fs.readFileSync("data/seed-n1-reading.json", "utf8")); } catch { readingSeed = []; }
+// Bank đọc dài N1 (đoạn cỡ A4: 長文 ~1000字, 主張 ~700, 中文 ~550): thiếu file thì thôi.
+try { readingSeed = [...readingSeed, ...JSON.parse(fs.readFileSync("data/seed-n1-reading-long.json", "utf8"))]; } catch { /* chưa có bank đọc dài N1 */ }
 let listeningSeed = [];
 try { listeningSeed = JSON.parse(fs.readFileSync("data/seed-n1-listening.json", "utf8")); } catch { listeningSeed = []; }
 // Nghe M3/M5 (概要理解 10 + 統合理解 8): file riêng, chưa gộp vào phase1.
 let lm5Seed = [];
 try { lm5Seed = JSON.parse(fs.readFileSync("data/seed-n1-lm5.json", "utf8")); } catch { lm5Seed = []; }
 clean(seed, "phase1"); clean(readingSeed, "reading"); clean(listeningSeed, "listening"); clean(lm5Seed, "lm5");
+const bankN1ById = new Map();
+for (const q of [...seed, ...readingSeed, ...listeningSeed, ...lm5Seed]) {
+  if (q && q.id && !bankN1ById.has(q.id)) bankN1ById.set(q.id, q);
+}
+const bankN1 = [...bankN1ById.values()];
 const vocabPool = [...seed.filter((q) => q.section === "vocab")];
 // Bank N2 (phòng riêng): phase1 + đọc/nghe/gen như pipeline N2 cũ.
 const seedN2 = JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"));
 let readingN2 = [], listeningN2 = [], genN2 = [], genGrammarN2 = [];
 try { readingN2 = JSON.parse(fs.readFileSync("data/seed-n2-reading.json", "utf8")); } catch { readingN2 = []; }
 try { listeningN2 = JSON.parse(fs.readFileSync("data/seed-n2-listening.json", "utf8")); } catch { listeningN2 = []; }
+// Bank đọc dài N2 (đoạn cỡ A4: 中文 400-600字, 長文 600-700字): thiếu file thì thôi.
+try { readingN2 = [...readingN2, ...JSON.parse(fs.readFileSync("data/seed-n2-reading-long.json", "utf8"))]; } catch { /* chưa có bank đọc dài */ }
 try {
   genN2 = JSON.parse(fs.readFileSync("data/seed-n2-gen.json", "utf8"))
     .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
@@ -40,8 +49,15 @@ try {
     .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
       && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && q.section === "grammar");
 } catch { genGrammarN2 = []; }
+// Bank sắp xếp khó N2 (bẫy ngữ pháp: ばかりか・ばほど・つつある・連体修飾・授受・使役…).
+let orderHardN2 = [];
+try {
+  orderHardN2 = JSON.parse(fs.readFileSync("data/seed-n2-order-hard.json", "utf8"))
+    .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
+      && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && q.section === "grammar" && Array.isArray(q.order));
+} catch { orderHardN2 = []; }
 clean(seedN2, "n2-phase1"); clean(readingN2, "n2-reading"); clean(listeningN2, "n2-listening");
-clean(genN2, "n2-gen"); clean(genGrammarN2, "n2-gen-grammar");
+clean(genN2, "n2-gen"); clean(genGrammarN2, "n2-gen-grammar"); clean(orderHardN2, "n2-order-hard");
 // Lộ trình lớp N1: sai shape → log + rỗng (không crash server).
 let curriculum = [];
 try {
@@ -49,7 +65,7 @@ try {
   curriculum = loadCurriculum("data/curriculum-n1.json");
 } catch (e) { console.error("curriculum:", e.message); curriculum = []; }
 const vocabPoolN2 = [...seedN2.filter((q) => q.section === "vocab"), ...genN2.filter((q) => q.section === "vocab")];
-const grammarPoolN2 = [...seedN2.filter((q) => q.section === "grammar"), ...genGrammarN2.filter((q) => q.section === "grammar")];
+const grammarPoolN2 = [...seedN2.filter((q) => q.section === "grammar"), ...genGrammarN2.filter((q) => q.section === "grammar"), ...orderHardN2];
 const grammarPool = [...seed.filter((q) => q.section === "grammar")];
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json" };
 
@@ -195,7 +211,7 @@ const server = http.createServer(async (req, res) => {
       const { isN1Mondai } = await import("./lib/exam.ts");
       // Quiz luyện dùng chung toàn bộ bank với thi (gốc + sinh + đọc + nghe).
       const quizBaseN1 = [...seed, ...readingSeed, ...listeningSeed, ...lm5Seed];
-      const quizBaseN2 = [...seedN2, ...genN2, ...genGrammarN2, ...readingN2, ...listeningN2];
+      const quizBaseN2 = [...seedN2, ...genN2, ...genGrammarN2, ...orderHardN2, ...readingN2, ...listeningN2];
       const quizBase = qLevel === "n2" ? quizBaseN2 : quizBaseN1;
       const scoped = (qLevel === "n2" || mode === "all") ? quizBase : quizBase.filter((q) => isN1Mondai(q.section, q.mondai));
       const pool = section === "all" ? scoped : scoped.filter((q) => q.section === section);
@@ -354,6 +370,115 @@ const server = http.createServer(async (req, res) => {
           status: done.has(l.id) ? "done" : (i === 0 || done.has(curriculum[i - 1].id) ? "open" : "locked"),
         })),
       });
+      return;
+    }
+    if (url.pathname === "/api/lesson" && req.method === "GET") {
+      const pool = await needDb(res); if (!pool) return;
+      const userId = await tokenUser(pool, url.searchParams.get("token") || null);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      const { isUnlocked, pickHomework } = await import("./lib/class.ts");
+      const lesson = curriculum.find((l) => l.id === url.searchParams.get("id"));
+      if (!lesson) { send(res, 404, { error_vi: "Không thấy buổi này." }); return; }
+      let done = new Set();
+      try {
+        const r = await pool.query("select lesson_id from class_progress where user_id = $1 and status = 'done'", [userId]);
+        done = new Set(r.rows.map((x) => x.lesson_id));
+      } catch { done = new Set(); }
+      if (!isUnlocked(done, curriculum, lesson.index)) {
+        send(res, 403, { error_vi: "Học xong buổi trước để mở buổi này." }); return;
+      }
+      let prevRatio = null, seenWeak = [];
+      try {
+        const r = await pool.query(
+          "select hw_score, hw_total, weak_tags from class_progress where user_id = $1 order by updated_at desc limit 1", [userId]);
+        if (r.rows[0]) {
+          if (r.rows[0].hw_total > 0) prevRatio = r.rows[0].hw_score / r.rows[0].hw_total;
+          seenWeak = r.rows[0].weak_tags || [];
+        }
+      } catch { /* không có tiến độ cũ → học từ đầu */ }
+      const homeworkFull = pickHomework(bankN1, lesson.homework, new Set(), seenWeak, prevRatio);
+      const homework = homeworkFull.map(({ answer, explanation_vi, ...q }) => q); // ẩn đáp án + giải thích
+      const examples = (lesson.example_ids || []).map((id) => bankN1ById.get(id)).filter(Boolean);
+      const myRow = await pool.query("select status, hw_score, hw_total from class_progress where user_id = $1 and lesson_id = $2", [userId, lesson.id]).catch(() => ({ rows: [] }));
+      send(res, 200, {
+        lesson, examples, homework,
+        status: done.has(lesson.id) ? "done" : "open",
+        last_score: myRow.rows[0] || null,
+      });
+      return;
+    }
+    if (url.pathname === "/api/lesson/homework" && req.method === "POST") {
+      const pool = await needDb(res); if (!pool) return;
+      const body = await readBody(req);
+      const userId = await tokenUser(pool, body.token);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      const { submitHomework } = await import("./lib/class.ts");
+      let done = new Set();
+      try {
+        const r = await pool.query("select lesson_id from class_progress where user_id = $1 and status = 'done'", [userId]);
+        done = new Set(r.rows.map((x) => x.lesson_id));
+      } catch { done = new Set(); }
+      const g = submitHomework(bankN1, curriculum, done, body.lesson_id, body.question_ids, body.answers);
+      if (g.status !== 200) { send(res, g.status, g.body); return; }
+      const lesson = curriculum.find((l) => l.id === body.lesson_id);
+      const weak = g.body.weak;
+      try {
+        const cur = await pool.query("select weak_tags from class_progress where user_id = $1 and lesson_id = $2", [userId, lesson.id]);
+        const merged = [...new Set([...(cur.rows[0]?.weak_tags || []), ...weak])].slice(0, 20);
+        await pool.query(
+          `insert into class_progress(user_id, lesson_id, status, hw_score, hw_total, weak_tags, updated_at)
+           values($1,$2,'done',$3,$4,$5,now())
+           on conflict (user_id, lesson_id) do update set status='done', hw_score=$3, hw_total=$4, weak_tags=$5, updated_at=now()`,
+          [userId, lesson.id, g.body.score, g.body.total, merged]);
+      } catch { send(res, 503, { error_vi: "Không lưu được bài, thử nộp lại." }); return; }
+      // Mảng đáp án/giải thích cùng độ dài + cùng thứ tự với question_ids client gửi
+      // (id lạ → null giữ chỗ, frontend không lệch).
+      const byId = bankN1ById;
+      send(res, 200, { score: g.body.score, total: g.body.total, perQuestion: g.body.perQuestion, weak_tags: weak, unlocked_next: true,
+        answers: body.question_ids.map((id) => byId.get(String(id))?.answer ?? null),
+        explanations: body.question_ids.map((id) => byId.get(String(id))?.explanation_vi ?? null) });
+      return;
+    }
+    if (url.pathname === "/api/lesson/chat" && req.method === "POST") {
+      const pool = await needDb(res); if (!pool) return;
+      const body = await readBody(req);
+      const userId = await tokenUser(pool, body.token);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      const { isUnlocked, buildChatContext } = await import("./lib/class.ts");
+      const { chatLesson } = await import("./lib/ai.ts");
+      const lesson = curriculum.find((l) => l.id === body.lesson_id);
+      if (!lesson) { send(res, 404, { error_vi: "Không thấy buổi này." }); return; }
+      const msg = typeof body.message === "string" ? body.message.trim() : "";
+      if (!msg || msg.length > 2000) {
+        send(res, 400, { error_vi: msg ? "Tin nhắn quá dài (tối đa 2000 ký tự)." : "Chưa nhập câu hỏi." }); return;
+      }
+      let done = new Set();
+      try {
+        const r = await pool.query("select lesson_id from class_progress where user_id = $1 and status = 'done'", [userId]);
+        done = new Set(r.rows.map((x) => x.lesson_id));
+      } catch { done = new Set(); }
+      if (!isUnlocked(done, curriculum, lesson.index)) {
+        send(res, 403, { error_vi: "Học xong buổi trước để mở buổi này." }); return;
+      }
+      try {
+        const c = await pool.query(
+          "select count(*)::int as n from class_chat where user_id = $1 and role = 'user' and created_at > now() - interval '1 day'", [userId]);
+        if (c.rows[0].n >= 30) { send(res, 429, { error_vi: "Hôm nay bạn hỏi nhiều rồi, mai hỏi tiếp nhé." }); return; }
+      } catch { /* đếm lỗi thì cho qua, không chặn học */ }
+      let weak = [], recent = [];
+      try {
+        const w = await pool.query("select weak_tags from class_progress where user_id = $1 order by updated_at desc limit 1", [userId]);
+        weak = w.rows[0]?.weak_tags || [];
+        const h = await pool.query(
+          "select role, content from class_chat where user_id = $1 and lesson_id = $2 order by created_at desc limit 10", [userId, lesson.id]);
+        recent = h.rows.reverse();
+      } catch { /* ngữ cảnh thiếu thì chat chay */ }
+      const ans = await chatLesson(buildChatContext(lesson, weak, recent), msg);
+      try {
+        await pool.query("insert into class_chat(user_id, lesson_id, role, content) values($1,$2,'user',$3)", [userId, lesson.id, msg]);
+        await pool.query("insert into class_chat(user_id, lesson_id, role, content) values($1,$2,'ai',$3)", [userId, lesson.id, ans.text]);
+      } catch { /* lưu lịch sử lỗi thì vẫn trả lời */ }
+      send(res, 200, ans);
       return;
     }
     if (url.pathname === "/api/audio" && req.method === "POST") {
