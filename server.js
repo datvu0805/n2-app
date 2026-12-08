@@ -18,6 +18,8 @@ function clean(arr, name) {
 const seed = JSON.parse(fs.readFileSync("data/seed-n1-phase1.json", "utf8"));
 let readingSeed = [];
 try { readingSeed = JSON.parse(fs.readFileSync("data/seed-n1-reading.json", "utf8")); } catch { readingSeed = []; }
+// Bank đọc dài N1 (đoạn cỡ A4: 長文 ~1000字, 主張 ~700, 中文 ~550): thiếu file thì thôi.
+try { readingSeed = [...readingSeed, ...JSON.parse(fs.readFileSync("data/seed-n1-reading-long.json", "utf8"))]; } catch { /* chưa có bank đọc dài N1 */ }
 let listeningSeed = [];
 try { listeningSeed = JSON.parse(fs.readFileSync("data/seed-n1-listening.json", "utf8")); } catch { listeningSeed = []; }
 // Nghe M3/M5 (概要理解 10 + 統合理解 8): file riêng, chưa gộp vào phase1.
@@ -35,6 +37,8 @@ const seedN2 = JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"));
 let readingN2 = [], listeningN2 = [], genN2 = [], genGrammarN2 = [];
 try { readingN2 = JSON.parse(fs.readFileSync("data/seed-n2-reading.json", "utf8")); } catch { readingN2 = []; }
 try { listeningN2 = JSON.parse(fs.readFileSync("data/seed-n2-listening.json", "utf8")); } catch { listeningN2 = []; }
+// Bank đọc dài N2 (đoạn cỡ A4: 中文 400-600字, 長文 600-700字): thiếu file thì thôi.
+try { readingN2 = [...readingN2, ...JSON.parse(fs.readFileSync("data/seed-n2-reading-long.json", "utf8"))]; } catch { /* chưa có bank đọc dài */ }
 try {
   genN2 = JSON.parse(fs.readFileSync("data/seed-n2-gen.json", "utf8"))
     .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
@@ -45,8 +49,15 @@ try {
     .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
       && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && q.section === "grammar");
 } catch { genGrammarN2 = []; }
+// Bank sắp xếp khó N2 (bẫy ngữ pháp: ばかりか・ばほど・つつある・連体修飾・授受・使役…).
+let orderHardN2 = [];
+try {
+  orderHardN2 = JSON.parse(fs.readFileSync("data/seed-n2-order-hard.json", "utf8"))
+    .filter((q) => q && typeof q.id === "string" && Array.isArray(q.choices) && q.choices.length === 4
+      && Number.isInteger(q.answer) && q.answer >= 0 && q.answer <= 3 && q.section === "grammar" && Array.isArray(q.order));
+} catch { orderHardN2 = []; }
 clean(seedN2, "n2-phase1"); clean(readingN2, "n2-reading"); clean(listeningN2, "n2-listening");
-clean(genN2, "n2-gen"); clean(genGrammarN2, "n2-gen-grammar");
+clean(genN2, "n2-gen"); clean(genGrammarN2, "n2-gen-grammar"); clean(orderHardN2, "n2-order-hard");
 // Lộ trình lớp N1: sai shape → log + rỗng (không crash server).
 let curriculum = [];
 try {
@@ -54,7 +65,7 @@ try {
   curriculum = loadCurriculum("data/curriculum-n1.json");
 } catch (e) { console.error("curriculum:", e.message); curriculum = []; }
 const vocabPoolN2 = [...seedN2.filter((q) => q.section === "vocab"), ...genN2.filter((q) => q.section === "vocab")];
-const grammarPoolN2 = [...seedN2.filter((q) => q.section === "grammar"), ...genGrammarN2.filter((q) => q.section === "grammar")];
+const grammarPoolN2 = [...seedN2.filter((q) => q.section === "grammar"), ...genGrammarN2.filter((q) => q.section === "grammar"), ...orderHardN2];
 const grammarPool = [...seed.filter((q) => q.section === "grammar")];
 const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json" };
 
@@ -200,7 +211,7 @@ const server = http.createServer(async (req, res) => {
       const { isN1Mondai } = await import("./lib/exam.ts");
       // Quiz luyện dùng chung toàn bộ bank với thi (gốc + sinh + đọc + nghe).
       const quizBaseN1 = [...seed, ...readingSeed, ...listeningSeed, ...lm5Seed];
-      const quizBaseN2 = [...seedN2, ...genN2, ...genGrammarN2, ...readingN2, ...listeningN2];
+      const quizBaseN2 = [...seedN2, ...genN2, ...genGrammarN2, ...orderHardN2, ...readingN2, ...listeningN2];
       const quizBase = qLevel === "n2" ? quizBaseN2 : quizBaseN1;
       const scoped = (qLevel === "n2" || mode === "all") ? quizBase : quizBase.filter((q) => isN1Mondai(q.section, q.mondai));
       const pool = section === "all" ? scoped : scoped.filter((q) => q.section === section);
@@ -386,7 +397,7 @@ const server = http.createServer(async (req, res) => {
         }
       } catch { /* không có tiến độ cũ → học từ đầu */ }
       const homeworkFull = pickHomework(bankN1, lesson.homework, new Set(), seenWeak, prevRatio);
-      const homework = homeworkFull.map(({ answer, ...q }) => q); // ẩn đáp án
+      const homework = homeworkFull.map(({ answer, explanation_vi, ...q }) => q); // ẩn đáp án + giải thích
       const examples = (lesson.example_ids || []).map((id) => bankN1ById.get(id)).filter(Boolean);
       const myRow = await pool.query("select status, hw_score, hw_total from class_progress where user_id = $1 and lesson_id = $2", [userId, lesson.id]).catch(() => ({ rows: [] }));
       send(res, 200, {
@@ -401,23 +412,16 @@ const server = http.createServer(async (req, res) => {
       const body = await readBody(req);
       const userId = await tokenUser(pool, body.token);
       if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
-      const { isUnlocked, gradeHomework, extractWeakTags } = await import("./lib/class.ts");
-      const lesson = curriculum.find((l) => l.id === body.lesson_id);
-      if (!lesson) { send(res, 404, { error_vi: "Không thấy buổi này." }); return; }
-      if (!Array.isArray(body.question_ids) || !Array.isArray(body.answers)) {
-        send(res, 400, { error_vi: "Thiếu bài làm, thử nộp lại." }); return;
-      }
+      const { submitHomework } = await import("./lib/class.ts");
       let done = new Set();
       try {
         const r = await pool.query("select lesson_id from class_progress where user_id = $1 and status = 'done'", [userId]);
         done = new Set(r.rows.map((x) => x.lesson_id));
       } catch { done = new Set(); }
-      if (!isUnlocked(done, curriculum, lesson.index)) {
-        send(res, 403, { error_vi: "Học xong buổi trước để mở buổi này." }); return;
-      }
-      const g = gradeHomework(bankN1, body.question_ids.map(String), body.answers);
-      const gradedQs = g.gradedIds.map((id) => bankN1ById.get(id)).filter(Boolean);
-      const weak = extractWeakTags(gradedQs, g.perQuestion);
+      const g = submitHomework(bankN1, curriculum, done, body.lesson_id, body.question_ids, body.answers);
+      if (g.status !== 200) { send(res, g.status, g.body); return; }
+      const lesson = curriculum.find((l) => l.id === body.lesson_id);
+      const weak = g.body.weak;
       try {
         const cur = await pool.query("select weak_tags from class_progress where user_id = $1 and lesson_id = $2", [userId, lesson.id]);
         const merged = [...new Set([...(cur.rows[0]?.weak_tags || []), ...weak])].slice(0, 20);
@@ -425,11 +429,14 @@ const server = http.createServer(async (req, res) => {
           `insert into class_progress(user_id, lesson_id, status, hw_score, hw_total, weak_tags, updated_at)
            values($1,$2,'done',$3,$4,$5,now())
            on conflict (user_id, lesson_id) do update set status='done', hw_score=$3, hw_total=$4, weak_tags=$5, updated_at=now()`,
-          [userId, lesson.id, g.score, g.total, merged]);
+          [userId, lesson.id, g.body.score, g.body.total, merged]);
       } catch { send(res, 503, { error_vi: "Không lưu được bài, thử nộp lại." }); return; }
-      send(res, 200, { score: g.score, total: g.total, perQuestion: g.perQuestion, weak_tags: weak, unlocked_next: true,
-        answers: g.gradedIds.map((id) => bankN1ById.get(id).answer),
-        explanations: g.gradedIds.map((id) => bankN1ById.get(id).explanation_vi || "") });
+      // Mảng đáp án/giải thích cùng độ dài + cùng thứ tự với question_ids client gửi
+      // (id lạ → null giữ chỗ, frontend không lệch).
+      const byId = bankN1ById;
+      send(res, 200, { score: g.body.score, total: g.body.total, perQuestion: g.body.perQuestion, weak_tags: weak, unlocked_next: true,
+        answers: body.question_ids.map((id) => byId.get(String(id))?.answer ?? null),
+        explanations: body.question_ids.map((id) => byId.get(String(id))?.explanation_vi ?? null) });
       return;
     }
     if (url.pathname === "/api/lesson/chat" && req.method === "POST") {

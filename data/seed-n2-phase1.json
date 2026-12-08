@@ -20757,7 +20757,7 @@
   "section": "vocab",
   "qtype": "choice",
   "mondai": "文脈規定",
-  "stem": "（　）に合うのは？\nそこを右に＿＿がって。（Turn right there.）",
+  "stem": "（　）に合うのは？\nそこを右に＿＿がって。(Rẽ phải ở chỗ đó.)",
   "choices": [
    "曲",
    "議席",
@@ -20765,7 +20765,7 @@
    "鋭意"
   ],
   "answer": 0,
-  "explanation_vi": "そこを右に「曲」がって。 = きょく (composition / piece of music)",
+  "explanation_vi": "「曲がる」(まがる) nghĩa là rẽ/quẹo. Câu này nghĩa là: Hãy rẽ phải ở chỗ đó.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",

@@ -202,6 +202,12 @@ async function startQuiz() {
   if (!qs.length) { box.innerHTML = `<div class="card"><p>Hết câu hỏi mất rồi 😅</p></div>`; return; }
 
   let idx = 0, score = 0, timeLeft = 30, locked = false;
+  // Thời gian theo kỹ năng: đọc tính theo độ dài đoạn văn (đoạn cỡ A4 không thể 30s),
+  // sắp xếp 60s (4 mảnh cần suy luận), nghe 90s (nghe + trả lời), còn lại 30s.
+  const timeFor = (q) => q.section === "reading"
+    ? Math.min(240, Math.round(75 + (q.passage || "").length / 6))
+    : q.qtype === "order" ? 60
+    : q.section === "listening" ? 90 : 30;
   box.innerHTML = `<div class="card">
     <div class="q-top"><span class="q-count" id="qc"></span><span class="timer" id="t"></span></div>
     <div class="progress"><div id="pf"></div></div>
@@ -221,7 +227,7 @@ async function startQuiz() {
   timer = setInterval(tick, 1000);
 
   function show() {
-    locked = false; timeLeft = 30; drawTimer();
+    locked = false; timeLeft = timeFor(qs[idx]); drawTimer();
     const q = qs[idx];
     qc.textContent = `Câu ${idx + 1}/${qs.length}`;
     pf.style.width = (idx / qs.length * 100) + "%";
