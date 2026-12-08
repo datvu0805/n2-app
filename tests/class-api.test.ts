@@ -31,3 +31,17 @@ it("GET /api/curriculum token bừa → 401 hoặc 503, không 500", async () =>
   const r = await fetch(`http://127.0.0.1:${PORT}/api/curriculum?token=bua`);
   expect([401, 503]).toContain(r.status);
 });
+
+it("POST /api/lesson/homework không token → bị chặn ở cổng (401/503, không 500)", async () => {
+  const r = await fetch(`http://127.0.0.1:${PORT}/api/lesson/homework`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ token: "bua", lesson_id: "n1-l01", question_ids: [], answers: [] }),
+  });
+  expect([401, 503]).toContain(r.status);
+});
+
+it("GET /api/lesson không token → bị chặn ở cổng (401/503, không 500)", async () => {
+  const r = await fetch(`http://127.0.0.1:${PORT}/api/lesson?id=n1-l01`);
+  expect([401, 503]).toContain(r.status);
+});

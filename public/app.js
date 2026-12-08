@@ -21,12 +21,13 @@ function xpFloat(text) {
 }
 
 // Tabs (bottom nav, one-thumb)
-const TABS = ["user", "luyen", "mock", "exam", "board", "srs", "profile"];
+const TABS = ["user", "luyen", "mock", "exam", "lop", "lesson", "board", "srs", "profile"];
 function showTab(t) {
   $$(".bottomnav button").forEach((x) => x.classList.toggle("active", x.dataset.tab === t));
   TABS.forEach((k) => { const el = $("#tab-" + k); if (el) el.hidden = k !== t; });
   if (t === "srs") renderProgress();
   if (t === "board") renderBoard();
+  if (t === "lop") renderLop();
 }
 $$(".bottomnav button").forEach((b) => b.onclick = () => {
   stopTimer();
@@ -801,6 +802,84 @@ function boardHtml(top, myRank) {
   else if (myRank) h += `<p class="my-rank">Bạn đứng thứ ${myRank}! 🎉</p>`;
   return h;
 }
+// ---- Lớp học N1 ----
+const SEC_ICON = { vocab: "🈷️", grammar: "🧩", reading: "📖", listening: "🎧" };
+async function renderLop() {
+  const box = $("#lopList");
+  box.innerHTML = `<p class="board-empty">⏳ Đang tải lộ trình…</p>`;
+  try {
+    const r = await fetch(`/api/curriculum?token=${encodeURIComponent(myToken())}`);
+    if (r.status === 503) { box.innerHTML = `<p class="board-empty">Database chưa bật.<br>Báo admin nhé.</p>`; return; }
+    if (!r.ok) throw new Error("http " + r.status);
+    const j = await r.json();
+    box.innerHTML = (j.lessons || []).map((l) => {
+      const icon = l.status === "done" ? "✅" : l.status === "open" ? "▶️" : "🔒";
+      return `<button class="les-item" data-id="${l.id}" ${l.status === "locked" ? "disabled" : ""}>
+        <span class="les-ico">${icon}</span>
+        <span class="les-main"><b>Buổi ${l.index}: ${l.title}</b>
+        <small>${SEC_ICON[l.section] || ""} ${l.section}</small></span>
+      </button>`;
+    }).join("");
+    box.querySelectorAll(".les-item:not([disabled])").forEach((b) => b.onclick = () => openLesson(b.dataset.id));
+  } catch { box.innerHTML = `<p class="board-empty">📡 Mất mạng rồi — bấm "Tải lại" để thử lại.</p>`; }
+}
+let lesHw = [];
+async function openLesson(id) {
+  showTab("lesson");
+  const box = $("#lesson");
+  $("#lesChat").innerHTML = "";
+  box.innerHTML = `<p class="board-empty">⏳ Đang mở bài…</p>`;
+  try {
+    const r = await fetch(`/api/lesson?id=${encodeURIComponent(id)}&token=${encodeURIComponent(myToken())}`);
+    if (!r.ok) { const j = await r.json().catch(() => ({})); box.innerHTML = `<p class="board-empty">${j.error_vi || "Không mở được bài."}</p>`; return; }
+    const j = await r.json();
+    lesHw = j.homework || [];
+    const goals = (j.lesson.goals_vi || []).map((g) => `<li>${g}</li>`).join("");
+    const examples = (j.examples || []).map((q, i) =>
+      `<p class="q"><b>Vd ${i + 1}:</b> ${q.stem}<br>→ <b>${q.choices[q.answer]}</b> — ${q.explanation_vi || ""}</p>`).join("");
+    const hw = lesHw.map((q, i) =>
+      `<div class="hw-q" data-i="${i}"><p class="q"><b>Câu ${i + 1}:</b> ${q.passage ? `<br><span class="passage">${q.passage}</span><br>` : ""}${q.transcript ? `<br><span class="transcript">🎧 ${q.transcript}</span><br>` : ""}${q.stem}</p>` +
+      q.choices.map((c, k) => `<label class="hw-opt"><input type="radio" name="hw${i}" value="${k}"> ${c}</label>`).join("") +
+      `<p class="hint hw-exp" hidden></p></div>`).join("");
+    box.innerHTML = `
+      <p class="hello">${j.lesson.title}</p>
+      <p class="hint">Buổi ${j.lesson.index} · ${SEC_ICON[j.lesson.section] || ""} ${j.lesson.section}${j.last_score ? ` · lần trước: <b>${j.last_score.hw_score}/${j.last_score.hw_total}</b>` : ""}</p>
+      <h2>🎯 Mục tiêu</h2><ul class="les-goals">${goals}</ul>
+      <h2>📖 Bài giảng</h2><p class="les-body">${j.lesson.lesson_vi}</p>
+      <h2>💡 Ví dụ</h2>${examples || `<p class="hint">Buổi này không có ví dụ riêng.</p>`}
+      <h2>🏠 Bài tập về nhà (${lesHw.length} câu)</h2>${hw}
+      <div class="q-actions"><button class="btn-next" id="hwSubmit">Nộp bài</button></div>
+      <p class="reg-err" id="hwErr" hidden></p><div id="hwResult"></div>`;
+    $("#hwSubmit").onclick = submitHomework.bind(null, j.lesson.id);
+  } catch { box.innerHTML = `<p class="board-empty">📡 Mất mạng rồi — quay lại thử sau.</p>`; }
+}
+async function submitHomework(lessonId) {
+  const err = $("#hwErr"), btn = $("#hwSubmit");
+  err.hidden = true;
+  const answers = lesHw.map((_, i) => {
+    const c = document.querySelector(`input[name="hw${i}"]:checked`);
+    return c ? Number(c.value) : null;
+  });
+  btn.disabled = true;
+  try {
+    const r = await fetch("/api/lesson/homework", { method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ token: myToken(), lesson_id: lessonId, question_ids: lesHw.map((q) => q.id), answers }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.error_vi || "Lỗi, thử lại sau.");
+    lesHw.forEach((q, i) => {
+      const exp = document.querySelector(`.hw-q[data-i="${i}"] .hw-exp`);
+      if (!exp) return;
+      exp.hidden = false;
+      const right = q.choices[j.answers[i]];
+      exp.innerHTML = j.perQuestion[i] ? "✅ Đúng!" : `❌ Sai — đáp án: <b>${right}</b>. ${j.explanations[i] || ""}`;
+    });
+    $("#hwResult").innerHTML = `<div class="card fun-card"><h2>📊 ${j.score}/${j.total}</h2>
+      <p class="hint">${j.score === j.total ? "Tuyệt đối! 🎉" : j.score / j.total >= 0.7 ? "Khá lắm, chữa kỹ câu sai nhé!" : "Chưa vững — đọc lại bài giảng rồi hỏi AI nhé."}</p>
+      ${j.unlocked_next ? `<p class="hint">🔓 Đã mở buổi tiếp theo!</p>` : ""}</div>`;
+  } catch (e) { err.textContent = e.message; err.hidden = false; }
+  btn.disabled = false;
+}
 async function renderBoard() {
   const box = $("#board");
   const level = levelBySeg.levelSegBoard || "n2";
@@ -843,6 +922,8 @@ $("#startBtn").onclick = startQuiz;
 $("#mockBtn").onclick = startMock;
 $("#examBtn").onclick = startExam;
 $("#boardReload").onclick = renderBoard;
+$("#lopReload").onclick = renderLop;
+$("#lesBack").onclick = () => showTab("lop");
 $("#regBtn").onclick = register;
 $("#loginBtn").onclick = login;
 function doLogout() { localStorage.removeItem("n2_token"); localStorage.removeItem("n2_name"); boot(); }

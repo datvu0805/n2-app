@@ -2,6 +2,7 @@
   --bg:#FFF7E8; --card:#ffffff; --ink:#25304a; --muted:#5b6478;
   --green:#15803d; --green-bg:#dcfce7; --red:#b91c1c; --red-bg:#fee2e2;
   --brand:#ff5d5d; --brand-dark:#c73e3e; --yellow:#ffb703; --blue:#2563eb;
+  --line:#e5dec9;
   --radius:20px;
 }
 *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
@@ -190,6 +191,20 @@ body{
 .board-row .pts{font-weight:800;white-space:nowrap}
 .board-row.me{background:#fff7d6;border-color:var(--yellow);box-shadow:0 2px 0 var(--yellow)}
 .board-empty{text-align:center;color:var(--muted);font-size:14px;padding:12px}
+/* Lớp học N1 */
+.les-item{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:#fff;
+  border:2px solid var(--line);border-radius:14px;padding:12px;margin:8px 0;font-size:15px;cursor:pointer}
+.les-item:disabled{opacity:.55;cursor:not-allowed}
+.les-ico{font-size:20px}
+.les-main{flex:1;display:flex;flex-direction:column;gap:2px}
+.les-main small{color:var(--muted);font-size:13px}
+.les-goals{margin:8px 0 8px 20px;font-size:15px}
+.les-body{font-size:15px;line-height:1.7;white-space:pre-line}
+.hw-q{border-top:1px dashed var(--line);padding:10px 0}
+.hw-opt{display:block;padding:10px 12px;margin:6px 0;border:2px solid var(--line);border-radius:12px;font-size:15px}
+.hw-opt input{margin-right:8px;min-width:20px;min-height:20px}
+.hw-exp{margin-top:6px}
+.passage,.transcript{display:block;background:#f8fafc;border-radius:10px;padding:8px;font-size:14px;margin:6px 0}
 .my-rank{margin-top:8px;font-size:15px;font-weight:800;text-align:center}
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 .badge{background:#fff7d6;border:2px solid var(--yellow);border-radius:14px;padding:8px 12px;font-size:14px;font-weight:700}

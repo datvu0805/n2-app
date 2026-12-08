@@ -24,6 +24,11 @@ try { listeningSeed = JSON.parse(fs.readFileSync("data/seed-n1-listening.json", 
 let lm5Seed = [];
 try { lm5Seed = JSON.parse(fs.readFileSync("data/seed-n1-lm5.json", "utf8")); } catch { lm5Seed = []; }
 clean(seed, "phase1"); clean(readingSeed, "reading"); clean(listeningSeed, "listening"); clean(lm5Seed, "lm5");
+const bankN1ById = new Map();
+for (const q of [...seed, ...readingSeed, ...listeningSeed, ...lm5Seed]) {
+  if (q && q.id && !bankN1ById.has(q.id)) bankN1ById.set(q.id, q);
+}
+const bankN1 = [...bankN1ById.values()];
 const vocabPool = [...seed.filter((q) => q.section === "vocab")];
 // Bank N2 (phòng riêng): phase1 + đọc/nghe/gen như pipeline N2 cũ.
 const seedN2 = JSON.parse(fs.readFileSync("data/seed-n2-phase1.json", "utf8"));
@@ -354,6 +359,77 @@ const server = http.createServer(async (req, res) => {
           status: done.has(l.id) ? "done" : (i === 0 || done.has(curriculum[i - 1].id) ? "open" : "locked"),
         })),
       });
+      return;
+    }
+    if (url.pathname === "/api/lesson" && req.method === "GET") {
+      const pool = await needDb(res); if (!pool) return;
+      const userId = await tokenUser(pool, url.searchParams.get("token") || null);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      const { isUnlocked, pickHomework } = await import("./lib/class.ts");
+      const lesson = curriculum.find((l) => l.id === url.searchParams.get("id"));
+      if (!lesson) { send(res, 404, { error_vi: "Không thấy buổi này." }); return; }
+      let done = new Set();
+      try {
+        const r = await pool.query("select lesson_id from class_progress where user_id = $1 and status = 'done'", [userId]);
+        done = new Set(r.rows.map((x) => x.lesson_id));
+      } catch { done = new Set(); }
+      if (!isUnlocked(done, curriculum, lesson.index)) {
+        send(res, 403, { error_vi: "Học xong buổi trước để mở buổi này." }); return;
+      }
+      let prevRatio = null, seenWeak = [];
+      try {
+        const r = await pool.query(
+          "select hw_score, hw_total, weak_tags from class_progress where user_id = $1 order by updated_at desc limit 1", [userId]);
+        if (r.rows[0]) {
+          if (r.rows[0].hw_total > 0) prevRatio = r.rows[0].hw_score / r.rows[0].hw_total;
+          seenWeak = r.rows[0].weak_tags || [];
+        }
+      } catch { /* không có tiến độ cũ → học từ đầu */ }
+      const homeworkFull = pickHomework(bankN1, lesson.homework, new Set(), seenWeak, prevRatio);
+      const homework = homeworkFull.map(({ answer, ...q }) => q); // ẩn đáp án
+      const examples = (lesson.example_ids || []).map((id) => bankN1ById.get(id)).filter(Boolean);
+      const myRow = await pool.query("select status, hw_score, hw_total from class_progress where user_id = $1 and lesson_id = $2", [userId, lesson.id]).catch(() => ({ rows: [] }));
+      send(res, 200, {
+        lesson, examples, homework,
+        status: done.has(lesson.id) ? "done" : "open",
+        last_score: myRow.rows[0] || null,
+      });
+      return;
+    }
+    if (url.pathname === "/api/lesson/homework" && req.method === "POST") {
+      const pool = await needDb(res); if (!pool) return;
+      const body = await readBody(req);
+      const userId = await tokenUser(pool, body.token);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      const { isUnlocked, gradeHomework, extractWeakTags } = await import("./lib/class.ts");
+      const lesson = curriculum.find((l) => l.id === body.lesson_id);
+      if (!lesson) { send(res, 404, { error_vi: "Không thấy buổi này." }); return; }
+      if (!Array.isArray(body.question_ids) || !Array.isArray(body.answers)) {
+        send(res, 400, { error_vi: "Thiếu bài làm, thử nộp lại." }); return;
+      }
+      let done = new Set();
+      try {
+        const r = await pool.query("select lesson_id from class_progress where user_id = $1 and status = 'done'", [userId]);
+        done = new Set(r.rows.map((x) => x.lesson_id));
+      } catch { done = new Set(); }
+      if (!isUnlocked(done, curriculum, lesson.index)) {
+        send(res, 403, { error_vi: "Học xong buổi trước để mở buổi này." }); return;
+      }
+      const g = gradeHomework(bankN1, body.question_ids.map(String), body.answers);
+      const gradedQs = g.gradedIds.map((id) => bankN1ById.get(id)).filter(Boolean);
+      const weak = extractWeakTags(gradedQs, g.perQuestion);
+      try {
+        const cur = await pool.query("select weak_tags from class_progress where user_id = $1 and lesson_id = $2", [userId, lesson.id]);
+        const merged = [...new Set([...(cur.rows[0]?.weak_tags || []), ...weak])].slice(0, 20);
+        await pool.query(
+          `insert into class_progress(user_id, lesson_id, status, hw_score, hw_total, weak_tags, updated_at)
+           values($1,$2,'done',$3,$4,$5,now())
+           on conflict (user_id, lesson_id) do update set status='done', hw_score=$3, hw_total=$4, weak_tags=$5, updated_at=now()`,
+          [userId, lesson.id, g.score, g.total, merged]);
+      } catch { send(res, 503, { error_vi: "Không lưu được bài, thử nộp lại." }); return; }
+      send(res, 200, { score: g.score, total: g.total, perQuestion: g.perQuestion, weak_tags: weak, unlocked_next: true,
+        answers: g.gradedIds.map((id) => bankN1ById.get(id).answer),
+        explanations: g.gradedIds.map((id) => bankN1ById.get(id).explanation_vi || "") });
       return;
     }
     if (url.pathname === "/api/audio" && req.method === "POST") {

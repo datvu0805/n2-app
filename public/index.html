@@ -168,6 +168,25 @@
       </div>
     </section>
 
+    <!-- LỚP HỌC N1 -->
+    <section id="tab-lop" hidden>
+      <div class="card fun-card">
+        <h2>🎓 Lớp học N1 của bạn</h2>
+        <p class="hint">30 buổi · học xong buổi trước mới mở buổi sau · mỗi người một tiến độ riêng.</p>
+        <div id="lopList"></div>
+        <button id="lopReload" class="btn-ghost">Tải lại</button>
+      </div>
+    </section>
+
+    <!-- BÀI HỌC -->
+    <section id="tab-lesson" hidden>
+      <div class="card">
+        <div class="q-actions"><button class="btn-skip" id="lesBack">← Danh sách buổi</button></div>
+        <div id="lesson"></div>
+        <div id="lesChat"></div>
+      </div>
+    </section>
+
     <!-- TIẾN ĐỘ -->
     <section id="tab-srs" hidden>
       <div class="card fun-card">
@@ -185,6 +204,7 @@
     <button data-tab="luyen" class="active"><span>✏️</span>Luyện</button>
     <button data-tab="mock"><span>⏱️</span>Thi thử</button>
     <button data-tab="exam"><span>⛩️</span>Phòng thi</button>
+    <button data-tab="lop"><span>🎓</span>Lớp học</button>
     <button data-tab="board"><span>🏆</span>Bảng</button>
     <button data-tab="srs"><span>📊</span>Tiến độ</button>
   </nav>
