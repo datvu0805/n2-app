@@ -45,3 +45,12 @@ it("GET /api/lesson không token → bị chặn ở cổng (401/503, không 500
   const r = await fetch(`http://127.0.0.1:${PORT}/api/lesson?id=n1-l01`);
   expect([401, 503]).toContain(r.status);
 });
+
+it("POST /api/lesson/chat không token → bị chặn ở cổng (401/503, không 500)", async () => {
+  const r = await fetch(`http://127.0.0.1:${PORT}/api/lesson/chat`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ token: "bua", lesson_id: "n1-l01", message: "xin chào" }),
+  });
+  expect([401, 503]).toContain(r.status);
+});

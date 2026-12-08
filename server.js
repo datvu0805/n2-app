@@ -432,6 +432,48 @@ const server = http.createServer(async (req, res) => {
         explanations: g.gradedIds.map((id) => bankN1ById.get(id).explanation_vi || "") });
       return;
     }
+    if (url.pathname === "/api/lesson/chat" && req.method === "POST") {
+      const pool = await needDb(res); if (!pool) return;
+      const body = await readBody(req);
+      const userId = await tokenUser(pool, body.token);
+      if (!userId) { send(res, 401, { error_vi: "Phiên hết hạn, đăng nhập lại." }); return; }
+      const { isUnlocked, buildChatContext } = await import("./lib/class.ts");
+      const { chatLesson } = await import("./lib/ai.ts");
+      const lesson = curriculum.find((l) => l.id === body.lesson_id);
+      if (!lesson) { send(res, 404, { error_vi: "Không thấy buổi này." }); return; }
+      const msg = typeof body.message === "string" ? body.message.trim() : "";
+      if (!msg || msg.length > 2000) {
+        send(res, 400, { error_vi: msg ? "Tin nhắn quá dài (tối đa 2000 ký tự)." : "Chưa nhập câu hỏi." }); return;
+      }
+      let done = new Set();
+      try {
+        const r = await pool.query("select lesson_id from class_progress where user_id = $1 and status = 'done'", [userId]);
+        done = new Set(r.rows.map((x) => x.lesson_id));
+      } catch { done = new Set(); }
+      if (!isUnlocked(done, curriculum, lesson.index)) {
+        send(res, 403, { error_vi: "Học xong buổi trước để mở buổi này." }); return;
+      }
+      try {
+        const c = await pool.query(
+          "select count(*)::int as n from class_chat where user_id = $1 and role = 'user' and created_at > now() - interval '1 day'", [userId]);
+        if (c.rows[0].n >= 30) { send(res, 429, { error_vi: "Hôm nay bạn hỏi nhiều rồi, mai hỏi tiếp nhé." }); return; }
+      } catch { /* đếm lỗi thì cho qua, không chặn học */ }
+      let weak = [], recent = [];
+      try {
+        const w = await pool.query("select weak_tags from class_progress where user_id = $1 order by updated_at desc limit 1", [userId]);
+        weak = w.rows[0]?.weak_tags || [];
+        const h = await pool.query(
+          "select role, content from class_chat where user_id = $1 and lesson_id = $2 order by created_at desc limit 10", [userId, lesson.id]);
+        recent = h.rows.reverse();
+      } catch { /* ngữ cảnh thiếu thì chat chay */ }
+      const ans = await chatLesson(buildChatContext(lesson, weak, recent), msg);
+      try {
+        await pool.query("insert into class_chat(user_id, lesson_id, role, content) values($1,$2,'user',$3)", [userId, lesson.id, msg]);
+        await pool.query("insert into class_chat(user_id, lesson_id, role, content) values($1,$2,'ai',$3)", [userId, lesson.id, ans.text]);
+      } catch { /* lưu lịch sử lỗi thì vẫn trả lời */ }
+      send(res, 200, ans);
+      return;
+    }
     if (url.pathname === "/api/audio" && req.method === "POST") {
       const body = await readBody(req);
       try {

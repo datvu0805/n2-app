@@ -853,6 +853,46 @@ async function openLesson(id) {
     $("#hwSubmit").onclick = submitHomework.bind(null, j.lesson.id);
   } catch { box.innerHTML = `<p class="board-empty">📡 Mất mạng rồi — quay lại thử sau.</p>`; }
 }
+// ---- Chat hỏi đáp AI trong buổi (khung #lesChat do openLesson để sẵn) ----
+let lesId = null;
+const _openLesson = openLesson;
+openLesson = async function (id) {
+  lesId = id;
+  renderChatShell();
+  await _openLesson(id);
+};
+function renderChatShell() {
+  $("#lesChat").innerHTML = `
+    <h2>💬 Hỏi đáp với AI</h2>
+    <p class="hint">Hỏi tự do trong phạm vi bài này — như chat với gia sư.</p>
+    <div id="chatBox"></div>
+    <div class="chat-row">
+      <input id="chatIn" maxlength="2000" placeholder="vd: ざるを得ない khác gì ないわけにはいかない?" autocomplete="off">
+      <button class="btn-next" id="chatSend">Hỏi</button>
+    </div>
+    <p class="hint" id="chatHint"></p>`;
+  $("#chatSend").onclick = sendChat;
+  $("#chatIn").onkeydown = (e) => { if (e.key === "Enter") sendChat(); };
+}
+async function sendChat() {
+  const inp = $("#chatIn"), hint = $("#chatHint"), box = $("#chatBox");
+  const msg = inp.value.trim();
+  if (!msg) return;
+  inp.value = "";
+  box.insertAdjacentHTML("beforeend", `<p class="chat-u">🧑‍🎓 ${msg}</p>`);
+  hint.textContent = "🤖 AI đang nghĩ…";
+  try {
+    const r = await fetch("/api/lesson/chat", { method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ token: myToken(), lesson_id: lesId, message: msg }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.error_vi || "Lỗi, thử lại sau.");
+    box.insertAdjacentHTML("beforeend",
+      `<p class="chat-a">🤖 ${j.text}<br><small>${j.fallback ? "⚠️ AI chưa sẵn sàng — câu trả lời dự phòng, đối chiếu bài giảng nhé." : "⚠️ AI giải thích (có thể sai, đối chiếu bài giảng nhé)."}</small></p>`);
+    hint.textContent = "";
+  } catch (e) { hint.textContent = e.message; }
+  box.scrollTop = box.scrollHeight;
+}
 async function submitHomework(lessonId) {
   const err = $("#hwErr"), btn = $("#hwSubmit");
   err.hidden = true;

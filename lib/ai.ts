@@ -111,3 +111,29 @@ export async function generateVariant(q: Question, opts?: AiOpts): Promise<Quest
     return q;
   }
 }
+
+// Chat hỏi đáp trong buổi học: system = ngữ cảnh buổi (Task 2 dựng),
+// user = câu hỏi học viên. Không bao giờ throw — lỗi/timeout/rỗng
+// thì fallback true kèm câu hướng dẫn đọc lại bài giảng.
+export async function chatLesson(
+  ctx: string,
+  message: string,
+  opts?: AiOpts,
+): Promise<{ text: string; fallback: boolean }> {
+  const timeoutMs = opts?.timeoutMs ?? TIMEOUT_MS;
+  const fallbackText =
+    "AI chưa trả lời được lúc này (máy AI tắt hoặc bận). " +
+    "Bạn đọc lại phần bài giảng phía trên, rồi hỏi lại sau nhé.";
+  try {
+    const data = (await postJson("/api/generate", {
+      model: OLLAMA_MODEL,
+      system: ctx,
+      prompt: message,
+      stream: false,
+    }, timeoutMs)) as { response?: unknown };
+    if (typeof data.response !== "string" || !data.response.trim()) return { text: fallbackText, fallback: true };
+    return { text: data.response.trim(), fallback: false };
+  } catch {
+    return { text: fallbackText, fallback: true };
+  }
+}
