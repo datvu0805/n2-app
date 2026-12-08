@@ -2,7 +2,7 @@ services:
   - type: web
     name: n2-app
     runtime: node
-    branch: exam-room
+    branch: main
     buildCommand: npm install --no-audit --no-fund
     startCommand: node --experimental-strip-types server.js
     healthCheckPath: /health
