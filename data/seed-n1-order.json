@@ -19,11 +19,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "ハムレットは誰が書いたのですか。 (Who wrote Hamlet?)",
+  "explanation_vi": "ハムレットは誰が書いたのですか。 (Ai đã viết Hamlet?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -47,11 +47,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムはアドバイスが欲しいんだよ。 (Tom wants advice.)",
+  "explanation_vi": "トムはアドバイスが欲しいんだよ。 (Tom muốn lời khuyên.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -75,11 +75,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "男だって泣くことくらいあるさ。 (Men cry, too.)",
+  "explanation_vi": "男だって泣くことくらいあるさ。 (Đàn ông cũng khóc.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -103,11 +103,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムはダンスが大嫌いなんだよ。 (Tom hates dancing.)",
+  "explanation_vi": "トムはダンスが大嫌いなんだよ。 (Tom ghét vũ vũ.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -187,11 +187,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "彼女は故郷が恋しくてたまらなかった。 (She was homesick.)",
+  "explanation_vi": "彼女は故郷が恋しくてたまらなかった。 (Cô ấy nhớ nhà.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -215,11 +215,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "車はかなりの汚染を引き起こします。 (Cars pollute a lot.)",
+  "explanation_vi": "車はかなりの汚染を引き起こします。 (Ô tô gây ô nhiễm rất nhiều.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -243,11 +243,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "私のマグカップを取ってくれる？ (Hand me my mug.)",
+  "explanation_vi": "私のマグカップを取ってくれる？ (Đưa tôi cốc của tôi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -272,11 +272,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "あなたは家に帰ってもよろしい。 (You may go home.)",
+  "explanation_vi": "あなたは家に帰ってもよろしい。 (Bạn có thể về nhà.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -359,11 +359,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "メーターの数字を読んでください。 (Read the meter.)",
+  "explanation_vi": "メーターの数字を読んでください。 (Đọc đồng hồ.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -388,11 +388,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "彼は帽子をかぶってはいなかった。 (He had no hat on.)",
+  "explanation_vi": "彼は帽子をかぶってはいなかった。 (Anh ấy không mũm mĩm.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -417,11 +417,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "そう言っていただけると嬉しいです。 (I'm flattered.)",
+  "explanation_vi": "そう言っていただけると嬉しいです。 (Tôi rất hãnh diện.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -446,11 +446,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "トムはカントリーミュージックが好きだ。 (Tom likes country.)",
+  "explanation_vi": "トムはカントリーミュージックが好きだ。 (Tom thích đất nước.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -475,11 +475,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムは私の息子じゃないんですよ。 (Tom is not my son.)",
+  "explanation_vi": "トムは私の息子じゃないんですよ。 (Tom không phải phản bội tôi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -504,11 +504,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "もうすぐ彼はここに来るでしょう。 (He'll be here soon.)",
+  "explanation_vi": "もうすぐ彼はここに来るでしょう。 (Anh ấy sẽ đến đây sớm thôi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -533,11 +533,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "彼はコートを羽織ってなかったよ。 (He had no coat on.)",
+  "explanation_vi": "彼はコートを羽織ってなかったよ。 (Anh ấy không có áo khoác trên người.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -562,7 +562,7 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "こいつ、ちょっと引っ込み思案なんだ。 (Anh ấy hơi nhút nhát.)",
+  "explanation_vi": "こいつ、ちょっと引っ込み思案なんだ。 (Anh ấy hơi thở nhẹ nhàng.)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -591,11 +591,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "彼とは、めったに会わないんです。 (I seldom see him.)",
+  "explanation_vi": "彼とは、めったに会わないんです。 (Tôi tò mò khi gặp anh ấy.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -620,11 +620,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムはそれを買いはしなかった。 (Tom didn't buy it.)",
+  "explanation_vi": "トムはそれを買いはしなかった。 (Tom đã không mua nó.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -707,11 +707,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "気に入ってもらえるといいんだが。 (I hope you like it.)",
+  "explanation_vi": "気に入ってもらえるといいんだが。 (Tôi hy vọng bạn thích nó.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -794,11 +794,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムは酔っ払ってるようだった。 (Tom sounded drunk.)",
+  "explanation_vi": "トムは酔っ払ってるようだった。 (Tom có ​​​​vẻ nói rượu.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -823,7 +823,7 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムは怖がっているようだった。 (Tom có ​​vẻ sợ hãi.)",
+  "explanation_vi": "トムは怖がっているようだった。 (Tom có ​​​​sự sợ hãi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -881,11 +881,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムはボストンの出身なんですか？ (Is Tom from Boston?)",
+  "explanation_vi": "トムはボストンの出身なんですか？ (Tom đến từ Boston phải không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -910,11 +910,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "なんと言ったらいいのか・・・。 (What should I say?)",
+  "explanation_vi": "なんと言ったらいいのか・・・。 (Tôi nên nói gì đây?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -968,11 +968,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "彼女はアンティークが大好きなんだ。 (She loves antiques.)",
+  "explanation_vi": "彼女はアンティークが大好きなんだ。 (Cô ấy yêu đồ cổ.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -997,11 +997,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムはストーブに火をつけました。 (Tom lit the stove.)",
+  "explanation_vi": "トムはストーブに火をつけました。 (Tom đốt lò.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1055,11 +1055,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "それはわたしの落ち度ではなかった。 (It wasn't my fault.)",
+  "explanation_vi": "それはわたしの落ち度ではなかった。 (Đó không phải lỗi của tôi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1084,11 +1084,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "たいしたことではない。心配するな。 (Never mind!)",
+  "explanation_vi": "たいしたことではない。心配するな。 (Đừng bận tâm!)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1113,11 +1113,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "インフルエンザの予防接種をしました。 (I had a flu shot.)",
+  "explanation_vi": "インフルエンザの予防接種をしました。 (Tôi đã tiêm phòng cúm.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1142,11 +1142,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "それはわたしのせいではなかった。 (It wasn't my fault.)",
+  "explanation_vi": "それはわたしのせいではなかった。 (Đó không phải lỗi của tôi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1171,11 +1171,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムはボストンが恋しいんだよ。 (Tom misses Boston.)",
+  "explanation_vi": "トムはボストンが恋しいんだよ。 (Tom nhớ Boston.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1200,11 +1200,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "あなたも新しく入った方ですか？ (Are you new, too?)",
+  "explanation_vi": "あなたも新しく入った方ですか？ (Bạn cũng là người mới à?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1229,11 +1229,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "彼なら、さっき出掛けたところです。 (He left just now.)",
+  "explanation_vi": "彼なら、さっき出掛けたところです。 (Anh ấy vừa đi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1258,11 +1258,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "どうぞおかけになってください。 (Sit down, please.)",
+  "explanation_vi": "どうぞおかけになってください。 (Mời ngồi xuống.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1287,11 +1287,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "いいえ、体調は良くないんです。 (No, I'm not well.)",
+  "explanation_vi": "いいえ、体調は良くないんです。 (Không, tôi không khỏe.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1316,11 +1316,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "僕はトムみたいな人間ではない。 (I'm not like Tom.)",
+  "explanation_vi": "僕はトムみたいな人間ではない。 (Tôi không giống Tom.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1345,11 +1345,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "しょっちゅう旅行に行ってるよ。 (I often travel.)",
+  "explanation_vi": "しょっちゅう旅行に行ってるよ。 (Tôi thường xuyên đi du lịch.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1374,11 +1374,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "私は間違っているかもしれない。 (I may be wrong.)",
+  "explanation_vi": "私は間違っているかもしれない。 (Tôi có thể sai.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1403,11 +1403,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムがあなたを手伝ってくれるだろう。 (Tom will help you.)",
+  "explanation_vi": "トムがあなたを手伝ってくれるだろう。 (Tom sẽ giúp bạn.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1432,11 +1432,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "僕は、あいつには我慢できない。 (I can't stand him.)",
+  "explanation_vi": "僕は、あいつには我慢できない。 (Tôi không thể chịu được anh ta.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1461,11 +1461,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "アプリをアップデートしてください。 (Update the app.)",
+  "explanation_vi": "アプリをアップデートしてください。 (Cập nhật ứng dụng.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1490,7 +1490,7 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "彼は自分のおもちゃを投げました。 (Anh ta ném đồ chơi của mình.)",
+  "explanation_vi": "彼は自分のおもちゃを投げました。 (Anh ném đồ chơi của mình.)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -1519,11 +1519,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムは恥ずかしがり屋ではない。 (Tom isn't shy.)",
+  "explanation_vi": "トムは恥ずかしがり屋ではない。 (Tom không im lặng.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1548,11 +1548,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "クラッチペダルを壊してしまいました。 (I broke the clutch.)",
+  "explanation_vi": "クラッチペダルを壊してしまいました。 (Tôi đã phá vỡ ly hợp.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1606,11 +1606,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムによろしく言っておいてよ。 (Tell Tom I said hi.)",
+  "explanation_vi": "トムによろしく言っておいてよ。 (Nói với Tom là tôi đã gửi lời chào.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1664,11 +1664,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムはメアリーが大好きなんだ。 (Tom loves Mary.)",
+  "explanation_vi": "トムはメアリーが大好きなんだ。 (Tom yêu Mary.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1693,11 +1693,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "みんなトムのことが好きだった。 (Everyone liked Tom.)",
+  "explanation_vi": "みんなトムのことが好きだった。 (Mọi người đều thích Tom.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1751,11 +1751,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "ちょっと話がわからないんですが。 (I can't follow you.)",
+  "explanation_vi": "ちょっと話がわからないんですが。 (Tôi không thể theo dõi bạn.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1809,11 +1809,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トイレはどこにあるのでしょうか。 (Where's the loo?)",
+  "explanation_vi": "トイレはどこにあるのでしょうか。 (Nhà vệ sinh ở đâu?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1838,7 +1838,7 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムはメアリーをこちょこちょした。 (Tom cù Mary.)",
+  "explanation_vi": "トムはメアリーをこちょこちょした。 (Tom với Mary.)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -1867,7 +1867,7 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムはハムスターを飼っています。 (Tom có ​​một con hamster.)",
+  "explanation_vi": "トムはハムスターを飼っています。 (Tom có ​​​​một con hamster.)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -1896,11 +1896,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "あなたはだれに会ったのですか。 (Who did you meet?)",
+  "explanation_vi": "あなたはだれに会ったのですか。 (Bạn đã gặp ai?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1954,11 +1954,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "私は勉強しなければならないですか。 (Do I have to study?)",
+  "explanation_vi": "私は勉強しなければならないですか。 (Tôi có phải học không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -1983,11 +1983,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "私は彼女に向かってしゃべった。 (I talked to her.)",
+  "explanation_vi": "私は彼女に向かってしゃべった。 (Tôi đã nói chuyện với cô ấy.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2041,11 +2041,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "メアリーはトムにビンタをした。 (Mary slapped Tom.)",
+  "explanation_vi": "メアリーはトムにビンタをした。 (Mary đập Tom.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2070,11 +2070,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "彼は彼女からお金をだまし取った。 (He swindled her.)",
+  "explanation_vi": "彼は彼女からお金をだまし取った。 (Anh đã lừa dối cô.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2099,11 +2099,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "どうしてわたしが知ってようか。 (How should I know?)",
+  "explanation_vi": "どうしてわたしが知ってようか。 (Làm sao tôi biết được?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2128,11 +2128,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "ウサギは泳ぐことができますか？ (Can rabbits swim?)",
+  "explanation_vi": "ウサギは泳ぐことができますか？ (Thỏ có biết bơi không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2157,11 +2157,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "ノーと言うことができませんでした。 (I couldn't say no.)",
+  "explanation_vi": "ノーと言うことができませんでした。 (Tôi không thể nói không.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2186,11 +2186,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "彼は音楽がたいへん好きである。 (He loves music.)",
+  "explanation_vi": "彼は音楽がたいへん好きである。 (Anh ấy yêu âm nhạc.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2215,11 +2215,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "決して嘘をついてはいけません。 (Never tell lies.)",
+  "explanation_vi": "決して嘘をついてはいけません。 (Đừng bao giờ nói dối.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2244,11 +2244,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "惜しい！あともうちょっとだったのに！ (We almost had it.)",
+  "explanation_vi": "惜しい！あともうちょっとだったのに！ (Chúng tôi gần như đã có nó.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2273,11 +2273,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "どちらに転ぶか、微妙なところです。 (It's touch and go.)",
+  "explanation_vi": "どちらに転ぶか、微妙なところです。 (Đó là chạm và đi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2302,11 +2302,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "タイヤから空気がもれています。 (The tire leaks air.)",
+  "explanation_vi": "タイヤから空気がもれています。 (Lốp bị rò rỉ không khí.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2331,11 +2331,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "そろそろおいとましなければなりません。 (I must get going.)",
+  "explanation_vi": "そろそろおいとましなければなりません。 (Tôi phải đi đây.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2360,11 +2360,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "我々には何の恩義がありますか？ (What do we owe?)",
+  "explanation_vi": "我々には何の恩義がありますか？ (Chúng ta nợ gì?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2389,11 +2389,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "わたしはあなたの夢を見ました。 (I dreamt about you.)",
+  "explanation_vi": "わたしはあなたの夢を見ました。 (Tôi đã mơ về bạn.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2418,11 +2418,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "ガスを切っておいてちょうだい。 (Turn off the gas.)",
+  "explanation_vi": "ガスを切っておいてちょうだい。 (Tắt gas.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2447,11 +2447,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムね、インフルエンザにかかってるの。 (Tom has influenza.)",
+  "explanation_vi": "トムね、インフルエンザにかかってるの。 (Tom cụm.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2476,7 +2476,7 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "あいつはちょっとシャイなんだ。 (Anh ấy hơi nhút nhát.)",
+  "explanation_vi": "あいつはちょっとシャイなんだ。 (Anh ấy hơi thở nhẹ nhàng.)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -2505,11 +2505,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムは何が欲しかったのですか。 (What did Tom want?)",
+  "explanation_vi": "トムは何が欲しかったのですか。 (Tom muốn gì?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2534,11 +2534,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "私は賛同しなければならなかった。 (I had to agree.)",
+  "explanation_vi": "私は賛同しなければならなかった。 (Tôi đã phải đồng ý.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2563,11 +2563,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "ひょっとして、これって恋かしら？ (Is this love?)",
+  "explanation_vi": "ひょっとして、これって恋かしら？ (Đây có phải là tình yêu?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2592,11 +2592,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "私は帰宅しなければいけません。 (I must go home.)",
+  "explanation_vi": "私は帰宅しなければいけません。 (Tôi phải về nhà.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2621,11 +2621,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムはフランス語が大好きなんだよ。 (Tom loves French.)",
+  "explanation_vi": "トムはフランス語が大好きなんだよ。 (Tom yêu tiếng Pháp.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2650,11 +2650,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "私はそれほど幸せではありません。 (I'm not so happy.)",
+  "explanation_vi": "私はそれほど幸せではありません。 (Tôi không vui lắm.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2679,11 +2679,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "わたし達はたくさん歩きました。 (We walked a lot.)",
+  "explanation_vi": "わたし達はたくさん歩きました。 (Chúng tôi đã đi bộ rất nhiều.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2708,11 +2708,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "ドーナツ、３つも食べちゃった。 (I ate three donuts.)",
+  "explanation_vi": "ドーナツ、３つも食べちゃった。 (Tôi đã ăn ba miếng bánh rán.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2737,11 +2737,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムがポップコーンを食べたんだよ。 (Tom ate popcorn.)",
+  "explanation_vi": "トムがポップコーンを食べたんだよ。 (Tom đã ăn ngô.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2824,11 +2824,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムはピストルを持ってたんだ。 (Tom had a pistol.)",
+  "explanation_vi": "トムはピストルを持ってたんだ。 (Tom có ​​​​một lục súng khẩu.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2853,11 +2853,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "彼女は危うく溺れるところだった。 (She almost drowned.)",
+  "explanation_vi": "彼女は危うく溺れるところだった。 (Cô gần như bị chết đuối.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2882,11 +2882,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "また近いうちにお会いましょう。 (See you again soon.)",
+  "explanation_vi": "また近いうちにお会いましょう。 (Hẹn gặp lại sớm.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2911,11 +2911,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムがデートに誘ってくれたの。 (Tom asked me out.)",
+  "explanation_vi": "トムがデートに誘ってくれたの。 (Tom mời tôi đi chơi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2940,11 +2940,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "ここでタバコを吸ってもいいですか。 (May I smoke here?)",
+  "explanation_vi": "ここでタバコを吸ってもいいですか。 (Tôi có thể hút thuốc ở đây được không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -2998,11 +2998,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "オブラートに包んだ言い方はしないで。 (Don't sugarcoat it.)",
+  "explanation_vi": "オブラートに包んだ言い方はしないで。 (Đừng che phủ đường đi cho nó.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3056,11 +3056,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "死んでいたら良かったのにと思うよ。 (I wish I was dead.)",
+  "explanation_vi": "死んでいたら良かったのにと思うよ。 (Tôi ước gì tôi đã chết.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3085,11 +3085,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "私はファイアフォックスを使っています。 (I use Firefox.)",
+  "explanation_vi": "私はファイアフォックスを使っています。 (Tôi sử dụng Firefox.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3114,11 +3114,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "そんなこと、分かるわけないでしょう。 (How should I know?)",
+  "explanation_vi": "そんなこと、分かるわけないでしょう。 (Làm sao tôi biết được?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3143,11 +3143,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "あなたに嘘をいったりなんかしないわ。 (I won't lie to you.)",
+  "explanation_vi": "あなたに嘘をいったりなんかしないわ。 (Tôi sẽ không nói dối bạn.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3172,7 +3172,7 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムはメアリーにちょっかいを出した。 (Tom trêu chọc Mary.)",
+  "explanation_vi": "トムはメアリーにちょっかいを出した。 (Tom trêu Mary.)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -3201,11 +3201,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムはキャップをかぶっていた。 (Tom wore a cap.)",
+  "explanation_vi": "トムはキャップをかぶっていた。 (Tom đội một mùa xuân.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3259,11 +3259,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "私は少々の事ではあきらめない。 (I'm no quitter.)",
+  "explanation_vi": "私は少々の事ではあきらめない。 (Tôi không phải là người bỏ cuộc.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3317,11 +3317,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "もう、すっかり目が覚めました。 (Now I'm wide awake.)",
+  "explanation_vi": "もう、すっかり目が覚めました。 (Bây giờ tôi hoàn toàn tỉnh táo.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3346,11 +3346,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "このコップ、使ってもいいですか？ (May I use this cup?)",
+  "explanation_vi": "このコップ、使ってもいいですか？ (Tôi có thể dùng cốc này được không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3375,11 +3375,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "バスはちょうど行ったとこだよ。 (The bus just left.)",
+  "explanation_vi": "バスはちょうど行ったとこだよ。 (Xe buýt vừa rời đi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3404,11 +3404,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "クラッチペダルが壊れてしまった。 (I broke the clutch.)",
+  "explanation_vi": "クラッチペダルが壊れてしまった。 (Tôi đã phá vỡ ly hợp.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3433,11 +3433,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "このカップ、使ってもいいですか？ (May I use this cup?)",
+  "explanation_vi": "このカップ、使ってもいいですか？ (Tôi có thể dùng cốc này được không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3462,11 +3462,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "トムはメアリーを平手打ちした。 (Tom slapped Mary.)",
+  "explanation_vi": "トムはメアリーを平手打ちした。 (Tom đánh Mary.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3549,11 +3549,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "トムは滅多にいびきをかかない。 (Tom seldom snores.)",
+  "explanation_vi": "トムは滅多にいびきをかかない。 (Tom hiếm khi độc.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3578,11 +3578,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "彼女はフランス人かもしれないよ。 (She may be French.)",
+  "explanation_vi": "彼女はフランス人かもしれないよ。 (Cô ấy có thể là người Pháp.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3607,11 +3607,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "私は楽しいひとときを過ごしました。 (I had a good time.)",
+  "explanation_vi": "私は楽しいひとときを過ごしました。 (Tôi đã có một khoảng thời gian vui vẻ.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3636,11 +3636,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムは私の上司ではありません。 (Tom isn't my boss.)",
+  "explanation_vi": "トムは私の上司ではありません。 (Tom không phải là chủ nhà của tôi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3665,11 +3665,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムがあなたのキャンディを食べました。 (Tom ate your candy.)",
+  "explanation_vi": "トムがあなたのキャンディを食べました。 (Tom đã ăn bánh của bạn rồi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3694,11 +3694,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムって、幽霊が見えるんだよ。 (Tom can see ghosts.)",
+  "explanation_vi": "トムって、幽霊が見えるんだよ。 (Tom có ​​​​thể nhìn thấy ma.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3752,11 +3752,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "そこをもう一度やってください。 (Go over it again.)",
+  "explanation_vi": "そこをもう一度やってください。 (Đi qua nó một lần nữa.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3781,11 +3781,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムのことが気に食わなかった。 (I didn't like Tom.)",
+  "explanation_vi": "トムのことが気に食わなかった。 (Tôi không thích Tom.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3810,11 +3810,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムはボストンが大好きなんだよ。 (Tom loves Boston.)",
+  "explanation_vi": "トムはボストンが大好きなんだよ。 (Tom yêu Boston.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3839,11 +3839,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "あなたの言う通りかもしれません。 (You may be right.)",
+  "explanation_vi": "あなたの言う通りかもしれません。 (Bạn có thể đúng.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3868,11 +3868,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "料金はここでお支払いください。 (Pay your fare here.)",
+  "explanation_vi": "料金はここでお支払いください。 (Trả tiền vé của bạn ở đây.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3897,11 +3897,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "必ずということではありません。 (I made no promises.)",
+  "explanation_vi": "必ずということではありません。 (Tôi không hứa gì cả.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3926,11 +3926,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "今でなければ一体いつなんだよ？ (If not now, when?)",
+  "explanation_vi": "今でなければ一体いつなんだよ？ (Nếu không phải bây giờ thì khi nào?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -3984,11 +3984,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "彼女は怒っているにちがいない。 (She must be angry.)",
+  "explanation_vi": "彼女は怒っているにちがいない。 (Cô ấy chắc chắn đang giận dữ.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4013,11 +4013,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "僕は彼女の好みのタイプではない。 (I'm not her type.)",
+  "explanation_vi": "僕は彼女の好みのタイプではない。 (Tôi không phải mẫu người của cô ấy.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4042,11 +4042,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムね、ネズミを捕まえたんだ。 (Tom caught a mouse.)",
+  "explanation_vi": "トムね、ネズミを捕まえたんだ。 (Tom đã bắt được một con chuột.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4071,11 +4071,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "こちらをクリックしてください。 (Please click here.)",
+  "explanation_vi": "こちらをクリックしてください。 (Xin vui lòng nhấn vào đây.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4100,11 +4100,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "鳥がピーチクパーチクいってるよ。 (Birds are chirping.)",
+  "explanation_vi": "鳥がピーチクパーチクいってるよ。 (Chim đang hót lo.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4129,11 +4129,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "彼は帽子をかぶったままだった。 (He kept his hat on.)",
+  "explanation_vi": "彼は帽子をかぶったままだった。 (Anh ấy vẫn mũm mĩm.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4216,11 +4216,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "パスワードを入力してください。 (Enter the password.)",
+  "explanation_vi": "パスワードを入力してください。 (Nhập mật khẩu.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4274,11 +4274,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "こちらで召し上がりますか、それともお持ち帰りですか。 (Here or to go?)",
+  "explanation_vi": "こちらで召し上がりますか、それともお持ち帰りですか。 (Ở đây hay đi?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4332,11 +4332,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムはゆっくりと体を起こした。 (Tom slowly sat up.)",
+  "explanation_vi": "トムはゆっくりと体を起こした。 (Tom từ ngồi dậy.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4361,11 +4361,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "クラッチペダル、壊しちゃった。 (I broke the clutch.)",
+  "explanation_vi": "クラッチペダル、壊しちゃった。 (Tôi đã phá vỡ ly hợp.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4390,7 +4390,7 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "トムはトラブルを抱えているの？ (Tom có ​​gặp rắc rối không?)",
+  "explanation_vi": "トムはトラブルを抱えているの？ (Tom có ​​chuỗi rối không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -4448,11 +4448,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "トムは私に話してくれなかった。 (Tom didn't tell me.)",
+  "explanation_vi": "トムは私に話してくれなかった。 (Tom đã không nói chuyện với tôi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4477,11 +4477,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "どこを見物すればいいでしょうか。 (What should I see?)",
+  "explanation_vi": "どこを見物すればいいでしょうか。 (Tôi nên xem gì?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4506,11 +4506,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "ノートパソコンが壊れちゃった。 (My laptop broke.)",
+  "explanation_vi": "ノートパソコンが壊れちゃった。 (Máy tính xách tay của tôi bị hỏng.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4535,7 +4535,7 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "あいつ、ぐでんぐでんになってるぞ。 (Anh ấy say khướt rồi.)",
+  "explanation_vi": "あいつ、ぐでんぐでんになってるぞ。 (Anh ấy nói khướt rồi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -4564,11 +4564,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "トムはお茶でもてなしてくれた。 (Tom served us tea.)",
+  "explanation_vi": "トムはお茶でもてなしてくれた。 (Tom phục vụ trà cho chúng tôi.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4593,7 +4593,7 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "これにアイロンをかけてください。 (Xin vui lòng ủi cái này.)",
+  "explanation_vi": "これにアイロンをかけてください。 (Xin vui lòng nhấn cái này.)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -4622,7 +4622,7 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムって、あまり笑わないんだ。 (Tom hiếm khi cười.)",
+  "explanation_vi": "トムって、あまり笑わないんだ。 (Tom than thở khi cười.)",
   "tags": [
    "narabe",
    "bank:tanaka",
@@ -4709,11 +4709,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "わたしがいなくて淋しいと思った？ (Did you miss me?)",
+  "explanation_vi": "わたしがいなくて淋しいと思った？ (Bạn có nhớ tôi không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4738,11 +4738,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "未だにあなたのことが大好きです。 (I still love you.)",
+  "explanation_vi": "未だにあなたのことが大好きです。 (Anh vẫn yêu em.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4796,11 +4796,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "私の猫はおもちゃが大好きなの。 (My cat loves toys.)",
+  "explanation_vi": "私の猫はおもちゃが大好きなの。 (Con mèo của tôi thích chơi đồ họa.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4912,11 +4912,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "素敵な時間をお過ごしください。 (Have a great time.)",
+  "explanation_vi": "素敵な時間をお過ごしください。 (Chúc bạn có một thời gian vui vẻ.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4941,11 +4941,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムはボストンが大好きだったんだ。 (Tom loved Boston.)",
+  "explanation_vi": "トムはボストンが大好きだったんだ。 (Tom yêu Boston.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4970,11 +4970,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "ちょっとした冗談のつもりで言っただけです。 (It was just a joke.)",
+  "explanation_vi": "ちょっとした冗談のつもりで言っただけです。 (Đó chỉ là một trò đùa.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -4999,11 +4999,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "トムはシマウマが好きなんだよ。 (Tom likes zebras.)",
+  "explanation_vi": "トムはシマウマが好きなんだよ。 (Tom thích sọc.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -5028,11 +5028,11 @@
    3
   ],
   "answer": 0,
-  "explanation_vi": "私はあなたのお手伝いさんじゃありません。 (I'm not your maid.)",
+  "explanation_vi": "私はあなたのお手伝いさんじゃありません。 (Tôi không phải là người giúp việc của bạn.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -5057,11 +5057,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "このペンを使ってもいいですか。 (May I use this pen?)",
+  "explanation_vi": "このペンを使ってもいいですか。 (Tôi có thể sử dụng cây bút này được không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -5086,11 +5086,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "トムは大きなうめき声を発した。 (Tom groaned loudly.)",
+  "explanation_vi": "トムは大きなうめき声を発した。 (Tom Internet Internet.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -5115,11 +5115,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "この席はどなたかいらっしゃいますか。 (Is this seat taken?)",
+  "explanation_vi": "この席はどなたかいらっしゃいますか。 (Chỗ này có người ngồi chưa?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -5144,11 +5144,11 @@
    2
   ],
   "answer": 0,
-  "explanation_vi": "そんなつもりではなかったんだ。 (I didn't mean it.)",
+  "explanation_vi": "そんなつもりではなかったんだ。 (Tôi không có ý đó.)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -5173,11 +5173,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "あなたのお父さんはどこにいますか。 (Where's your dad?)",
+  "explanation_vi": "あなたのお父さんはどこにいますか。 (Bố cậu đâu?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -5202,11 +5202,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "ちょっと休憩してもいいですか？ (Can I rest a bit?)",
+  "explanation_vi": "ちょっと休憩してもいいですか？ (Tôi có thể nghỉ ngơi một chút được không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -5231,11 +5231,11 @@
    0
   ],
   "answer": 0,
-  "explanation_vi": "トムはどうしてイラついてるの？ (Why is Tom upset?)",
+  "explanation_vi": "トムはどうしてイラついてるの？ (Tại sao Tom lại khó chịu?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]
@@ -5260,11 +5260,11 @@
    1
   ],
   "answer": 0,
-  "explanation_vi": "それって、そんなに変なことなの？ (Is that so strange?)",
+  "explanation_vi": "それって、そんなに変なことなの？ (Điều đó có lạ lắm không?)",
   "tags": [
    "narabe",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard",
    "import:seed-n1-order.json"
   ]

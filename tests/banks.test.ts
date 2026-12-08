@@ -6,6 +6,8 @@ import readingLong from "../data/seed-n2-reading-long.json";
 import orderHard from "../data/seed-n2-order-hard.json";
 import readingLongN1 from "../data/seed-n1-reading-long.json";
 import readingN1 from "../data/seed-n1-reading.json";
+import phase1N1 from "../data/seed-n1-phase1.json";
+import phase1N2 from "../data/seed-n2-phase1.json";
 
 const EN_GLOSS = /\([A-Za-z][^)]*\)/;
 
@@ -67,5 +69,11 @@ it("n1-reading cũ: đã lột prefix Tàu khỏi đề, tag trap đã Việt h�
     for (const t of q.tags as string[]) {
       expect(t, q.id).not.toMatch(/^trap:[一-鿿]/);
     }
+  }
+});
+
+it("bank chính N1/N2: không còn tag gloss:en (đã Việt hóa hết)", () => {
+  for (const q of [...(phase1N1 as any[]), ...(phase1N2 as any[])]) {
+    expect(q.tags, q.id).not.toContain("gloss:en");
   }
 });

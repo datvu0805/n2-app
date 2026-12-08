@@ -7,15 +7,20 @@ import fs from "node:fs";
 
 const MAP_PATH = "data/raw/gloss-vi.json";
 const TARGETS = [
+  "data/seed-n1-phase1.json",
   "data/seed-n2-phase1.json",
   "data/seed-n2-hard.json",
+  "data/seed-n1-hard.json",
   "data/seed-n2-jmdict.json",
+  "data/seed-n1-jmdict.json",
   "data/seed-n2-order.json",
+  "data/seed-n1-order.json",
 ];
+// Cụm chứa tiếng Nhật (kana/kanji, vd trợ từ (は)) thì không dịch — giữ nguyên.
 const APPLY = process.argv.includes("--apply");
 const LIM_I = process.argv.indexOf("--limit");
 const LIMIT = LIM_I >= 0 ? Number(process.argv[LIM_I + 1]) : Infinity;
-const CONCURRENCY = 5;
+const CONCURRENCY = Math.max(1, Number(process.env.CONCURRENCY ?? 5));
 
 // Mọi cụm (...) trong chuỗi (kể cả giữa câu, vd "... (EN) — coi chừng ...").
 // Chỉ lấy cụm trong cùng (không chứa ngoặc khác) để dịch chắc ăn.
@@ -42,6 +47,48 @@ function trail(s) {
 const trailRe = { exec: (s) => { const t = trail(s); return t === null ? null : [t, t]; } };
 const hasViet = (s) =>
   /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(s || "");
+const hasJa = (s) => /[぀-ヿ一-鿿]/.test(s || "");
+// Cụm ngoặc NGOÀI CÙNG (chịu lồng nhau) — để vét lớp vỏ sau khi lớp trong đã dịch.
+// vd "(drunk person / (a) drunk)" → round 1 dịch "(a)", round 2 phải bắt được cả vỏ.
+function outerGroups(s) {
+  const str = String(s || "");
+  const out = [];
+  let i = 0;
+  while (i < str.length) {
+    if (str[i] === "(") {
+      let depth = 0, j = i;
+      while (j < str.length) {
+        if (str[j] === "(") depth++;
+        else if (str[j] === ")") { depth--; if (depth === 0) break; }
+        j++;
+      }
+      if (j < str.length) out.push(str.slice(i + 1, j));
+      i = j + 1;
+    } else i++;
+  }
+  return out;
+}
+// Chuẩn hóa khoảng trắng (bank cũ căn lề bằng nhiều space, vd "(correction    / remedy)")
+// để key map khớp. Chỉ gộp space/tab thường, giữ nguyên xuống dòng.
+const normWs = (s) => String(s || "").replace(/[ \t]{2,}/g, " ");
+// Câu ví dụ tiếng Anh đứng trần (không ngoặc, vd "= 手紙をもらった。 — I got a letter.").
+// Chỉ lấy cụm ASCII dài có khoảng trắng (câu), bỏ qua romaji读音 ngắn.
+const bareRe = /[A-Za-z][A-Za-z0-9\s'\-,;:.!?/$%\"-]{9,}/g;
+function bareGroups(s) {
+  // Ngoặc -> ký tự \x00 (không phải chữ/cách) để cụm trần không bao giờ
+  // "nhảy qua" ngoặc mà nối chữ hai bên (vd "Edo (...) / Yedo" không tạo "Edo / Yedo").
+  const str = String(s || "").replace(/\([^()]*\)/g, (m) => "\0".repeat(m.length));
+  const out = [];
+  for (const m of str.matchAll(bareRe)) {
+    const t = m[0].trim();
+    if (!t.includes(" ") || hasViet(t) || hasJa(t)) continue;
+    const prev = m.index > 0 ? str[m.index - 1] : " ";
+    const next = str[m.index + m[0].length] || " ";
+    if (/[\p{L}]/u.test(prev) || /[\p{L}]/u.test(next)) continue;
+    out.push(t);
+  }
+  return out;
+}
 
 let map = {};
 try { map = JSON.parse(fs.readFileSync(MAP_PATH, "utf8")); } catch { map = {}; }
@@ -57,13 +104,28 @@ for (const f of TARGETS) {
       const groups = t !== null ? [t] : [];
       for (const g of allGroups(s)) if (g !== t) groups.push(g);
       for (const g of groups) {
-        if (g && !hasViet(g) && !map[g]) need.add(g);
+        const gk = normWs(g).trim();
+        if (gk && !hasViet(gk) && !hasJa(gk) && !map[gk]) need.add(gk);
+      }
+      // Lớp vỏ ngoặc ngoài (có thể đã lẫn Việt do round trước) — chỉ lấy khi còn chữ Anh.
+      for (const g of outerGroups(s)) {
+        const gk = normWs(g).trim();
+        if (gk && /[A-Za-z]{3,}/.test(gk) && !map[gk]) need.add(gk);
+      }
+      for (const b of bareGroups(s)) {
+        const bk = normWs(b).trim();
+        if (bk && !map[bk]) need.add(bk);
       }
     }
   }
 }
 let items = [...need];
-console.log(`can dich: ${items.length} (da co map: ${Object.keys(map).length})`);
+console.log(`can dich: ${items.length} (da co map: ${Object.keys(map).size || Object.keys(map).length})`);
+if (process.env.LIST_NEED) {
+  fs.writeFileSync("data/raw/need-list.json", JSON.stringify(items, null, 1) + "\n");
+  console.log("da ghi need-list.json");
+  process.exit(0);
+}
 if (LIMIT < items.length) { items = items.slice(0, LIMIT); console.log(`gioi han chay nay: ${items.length}`); }
 
 async function translate(en, attempt = 1) {
@@ -110,20 +172,37 @@ console.log(`xong dich. map: ${Object.keys(map).length} muc, loi: ${fail}.`);
 
 if (APPLY) {
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const viValues = new Set(Object.values(map).map((s) => String(s)));
   for (const f of TARGETS) {
     let arr;
     try { arr = JSON.parse(fs.readFileSync(f, "utf8")); } catch { continue; }
     let changed = 0;
     const applyStr = (s) => {
-      let out = String(s || ""), n = 0;
+      let out = normWs(String(s || "")), n = 0;
       // Thay mọi cụm (...) đã có trong map (cuối câu trước, giữa câu sau — thay hết mọi chỗ).
       const t = trail(out);
-      if (t !== null && map[t]) {
+      const tk = t !== null ? normWs(t).trim() : null;
+      if (tk !== null && map[tk]) {
         const re = new RegExp(`\\(${esc(t)}\\)\\s*$`);
-        if (re.test(out)) { out = out.replace(re, `(${map[t]})`); n++; }
+        if (re.test(out)) { out = out.replace(re, `(${map[tk]})`); n++; }
+      }
+      // Cụm vỏ ngoài trước (dài trước), rồi mới tới cụm trong — để vét ngoặc lồng.
+      const outers = [...new Set(outerGroups(out))].sort((a, b) => b.length - a.length);
+      for (const g of outers) {
+        const gk = normWs(g).trim();
+        if (map[gk] && gk !== tk) {
+          const pat = `(${g})`;
+          if (out.includes(pat)) { out = out.split(pat).join(`(${map[gk]})`); n++; }
+        }
       }
       for (const g of allGroups(out)) {
-        if (map[g] && g !== t) { out = out.split(`(${g})`).join(`(${map[g]})`); n++; }
+        const gk = normWs(g).trim();
+        if (map[gk] && gk !== tk) { out = out.split(`(${g})`).join(`(${map[gk]})`); n++; }
+      }
+      // Câu trần tiếng Anh: thay sau cụm ngoặc (ngoặc đã Việt hóa nên không dính lại).
+      for (const b of bareGroups(out)) {
+        const bk = normWs(b).trim();
+        if (map[bk]) { out = out.split(b).join(map[bk]); n++; }
       }
       return [out, n];
     };
@@ -133,9 +212,10 @@ if (APPLY) {
         if (n) { q[k] = out; changed += n; }
       }
       if (Array.isArray(q.tags) && q.tags.includes("gloss:en")) {
-        // Còn cụm EN nào (không dấu) trong câu thì giữ tag, sạch hết mới đổi.
-        const rest = [...allGroups(q.stem), ...allGroups(q.explanation_vi)].concat([trail(q.explanation_vi) || ""]);
-        if (!rest.some((g) => g && !hasViet(g))) q.tags = q.tags.map((t) => (t === "gloss:en" ? "gloss:vi" : t));
+        // Còn cụm EN nào (không dấu, không tiếng Nhật) trong đề + giải thích thì giữ tag, sạch hết mới đổi.
+        // Cụm đã Việt hóa nhưng không dấu (vd "chua / axit", "mua/mua") thì nhận diện qua map values.
+        const rest = [...allGroups(q.stem), ...allGroups(q.explanation_vi), ...bareGroups(q.stem), ...bareGroups(q.explanation_vi)].concat([trail(q.explanation_vi) || ""]);
+        if (!rest.some((g) => g && !hasViet(g) && !hasJa(g) && !viValues.has(g))) q.tags = q.tags.map((t) => (t === "gloss:en" ? "gloss:vi" : t));
       }
     }
     fs.writeFileSync(f, JSON.stringify(arr, null, 1) + "\n");

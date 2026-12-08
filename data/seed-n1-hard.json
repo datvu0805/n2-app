@@ -13,11 +13,11 @@
    "後ろ姿"
   ],
   "answer": 1,
-  "explanation_vi": "私は「後」からついていきます。 = のち (later / afterwards) — I'll follow.",
+  "explanation_vi": "私は「後」からついていきます。 = のち (sau đó/sau đó) — Tôi sẽ làm theo.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -35,11 +35,11 @@
    "大丈夫"
   ],
   "answer": 3,
-  "explanation_vi": "どちらにしても「大丈夫」だよ。 = だいじょうぶ (safe / secure) — Either way is fine.",
+  "explanation_vi": "どちらにしても「大丈夫」だよ。 = だいじょうぶ (an toàn/bảo đảm) — Cách nào cũng được.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -57,11 +57,11 @@
    "即答"
   ],
   "answer": 1,
-  "explanation_vi": "「睡眠」をとったほうがいい。 = すいみん (sleep) — You need sleep.",
+  "explanation_vi": "「睡眠」をとったほうがいい。 = すいみん (ngủ) — Bạn cần ngủ.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -79,11 +79,11 @@
    "簡素"
   ],
   "answer": 2,
-  "explanation_vi": "フランス語は「簡単」さ。 = かんたん (đơn giản/dễ dàng) — French is easy.",
+  "explanation_vi": "フランス語は「簡単」さ。 = かんたん (đơn giản/dễ dàng) — Tiếng Pháp thật dễ dàng.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -101,11 +101,11 @@
    "貴重"
   ],
   "answer": 0,
-  "explanation_vi": "どうして「貴方」は嘘を吐くの？ = あなた (you / dear) — Why do you lie?",
+  "explanation_vi": "どうして「貴方」は嘘を吐くの？ = あなた (bạn / thân yêu) — Tại sao bạn nói dối?",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -123,11 +123,11 @@
    "緊迫"
   ],
   "answer": 0,
-  "explanation_vi": "とても「緊張」してるの。 = きんちょう (tension / strain) — I'm really tense.",
+  "explanation_vi": "とても「緊張」してるの。 = きんちょう (sự căng thẳng/sự căng thẳng) — Tôi thực sự căng thẳng.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -145,11 +145,11 @@
    "いち早く"
   ],
   "answer": 1,
-  "explanation_vi": "あなたに会えて「嬉しい」です。 = うれしい (happy / glad) — I'm glad I met you.",
+  "explanation_vi": "あなたに会えて「嬉しい」です。 = うれしい (hạnh phúc/vui mừng) — Tôi rất vui vì đã gặp bạn.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -167,11 +167,11 @@
    "遠距離"
   ],
   "answer": 2,
-  "explanation_vi": "ご「遠慮」させてください。 = えんりょ (reserve / constraint) — I'd rather not.",
+  "explanation_vi": "ご「遠慮」させてください。 = えんりょ (dự trữ/hạn chế) — Tôi thà không.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -189,11 +189,11 @@
    "機雷"
   ],
   "answer": 0,
-  "explanation_vi": "トムはメアリーが「嫌い」だった。 = きらい (disliking / hating) — Tom hated Mary.",
+  "explanation_vi": "トムはメアリーが「嫌い」だった。 = きらい (không thích/ghét) — Tom ghét Mary.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -211,11 +211,11 @@
    "証拠"
   ],
   "answer": 2,
-  "explanation_vi": "それを「証明」できますか？ = しょうめい (proof / testimony) — Can you prove it?",
+  "explanation_vi": "それを「証明」できますか？ = しょうめい (bằng chứng/lời khai) — Bạn có thể chứng minh điều đó không?",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -233,11 +233,11 @@
    "帰還"
   ],
   "answer": 2,
-  "explanation_vi": "家に「帰る」んじゃないよ。 = かえる (to return / to come home) — I'm not going home.",
+  "explanation_vi": "家に「帰る」んじゃないよ。 = かえる (trở về/trở về nhà) — Tôi sẽ không về nhà.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -255,11 +255,11 @@
    "少佐"
   ],
   "answer": 2,
-  "explanation_vi": "「少し」心配しています。 = すこし (a little / a bit) — I'm a bit worried.",
+  "explanation_vi": "「少し」心配しています。 = すこし (một chút / một chút) — Tôi hơi lo lắng.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -277,11 +277,11 @@
    "大雑把"
   ],
   "answer": 1,
-  "explanation_vi": "私は政治が「大嫌い」だ。 = だいきらい (hating / strongly disliking) — I hate politics.",
+  "explanation_vi": "私は政治が「大嫌い」だ。 = だいきらい (cực kỳ ghét/ cực kỳ ghét) — Tôi ghét chính trị.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -299,11 +299,11 @@
    "帰り"
   ],
   "answer": 3,
-  "explanation_vi": "さあ家に「帰り」なさい。 = かえり (trở về/trở lại) — Now go home.",
+  "explanation_vi": "さあ家に「帰り」なさい。 = かえり (trở về/trở lại) — Bây giờ về nhà đi.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -321,11 +321,11 @@
    "足踏み"
   ],
   "answer": 0,
-  "explanation_vi": "私は「足」には自信がある。 = あし (foot / paw) — I'm a fast runner.",
+  "explanation_vi": "私は「足」には自信がある。 = あし (bàn chân / bàn chân) — Tôi là người chạy nhanh.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -343,11 +343,11 @@
    "仰天"
   ],
   "answer": 2,
-  "explanation_vi": "彼は「仰向け」になった。 = あおむけ (facing upward) — He lay on his back.",
+  "explanation_vi": "彼は「仰向け」になった。 = あおむけ (hướng lên trên) — Anh nằm ngửa.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -365,11 +365,11 @@
    "求刑"
   ],
   "answer": 2,
-  "explanation_vi": "さぁ、「休憩」をとろう。 = きゅうけい (rest / break) — Let's take a break.",
+  "explanation_vi": "さぁ、「休憩」をとろう。 = きゅうけい (nghỉ yên/nghỉ yên) — Chúng ta hãy nghỉ ngơi.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -387,11 +387,11 @@
    "掛かる"
   ],
   "answer": 0,
-  "explanation_vi": "その犬は死に「掛け」ている。 = かけ (credit / money owed on an account) — The dog is dying.",
+  "explanation_vi": "その犬は死に「掛け」ている。 = かけ (tín dụng / số tiền nợ trên tài khoản) — Con chó đang chết dần.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -409,11 +409,11 @@
    "素行"
   ],
   "answer": 2,
-  "explanation_vi": "薔薇は「素敵」な香りがするね。 = すてき (lovely / wonderful) — Roses smell nice.",
+  "explanation_vi": "薔薇は「素敵」な香りがするね。 = すてき (đáng yêu/tuyệt vời) — Hoa hồng có mùi thơm dễ chịu.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -431,11 +431,11 @@
    "我儘"
   ],
   "answer": 2,
-  "explanation_vi": "僕は、あいつには「我慢」できない。 = がまん (endurance / patience) — I can't stand him.",
+  "explanation_vi": "僕は、あいつには「我慢」できない。 = がまん (sự chịu đựng/sự kiên nhẫn) — Tôi không thể chịu đựng được anh ta.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -453,11 +453,11 @@
    "一喝"
   ],
   "answer": 2,
-  "explanation_vi": "私は「一」日中出掛けていた。 = いち (one / 1) — I was out all day.",
+  "explanation_vi": "私は「一」日中出掛けていた。 = いち (một / 1) — Tôi đã ra ngoài cả ngày.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -475,11 +475,11 @@
    "許す"
   ],
   "answer": 1,
-  "explanation_vi": "トムを「許し」てやれよ。 = ゆるし (pardon / forgiveness) — Forgive Tom.",
+  "explanation_vi": "トムを「許し」てやれよ。 = ゆるし (thứ thứ/thứ thứ) — Hãy tha thứ cho Tom.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -497,11 +497,11 @@
    "勘定"
   ],
   "answer": 3,
-  "explanation_vi": "「勘定」書を持ってきてくれ。 = かんじょう (sự tính toán/sự tính toán) — Bring me the bill.",
+  "explanation_vi": "「勘定」書を持ってきてくれ。 = かんじょう (sự tính toán/sự tính toán) — Mang hóa đơn cho tôi.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -519,11 +519,11 @@
    "雪解け"
   ],
   "answer": 0,
-  "explanation_vi": "彼はそのチームの「所属」だ。 = しょぞく (belonging to (a group, organization, etc.) / affiliation (with)) — He is on the team.",
+  "explanation_vi": "彼はそのチームの「所属」だ。 = しょぞく (thuộc (một nhóm, tổ chức, v.v.) / liên kết (với)) — Anh ấy ở trong đội.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -541,11 +541,11 @@
    "邪悪"
   ],
   "answer": 0,
-  "explanation_vi": "トムの「邪魔」をしちゃ駄目だよ。 = じゃま (hindrance / obstacle) — Đừng làm phiền Tom.",
+  "explanation_vi": "トムの「邪魔」をしちゃ駄目だよ。 = じゃま (trở ngại/trở ngại) — Đừng làm phiền Tom.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -563,11 +563,11 @@
    "鏡"
   ],
   "answer": 3,
-  "explanation_vi": "ちょっと「鏡」をみてごらんよ。 = かがみ (mirror / looking-glass) — Look in the mirror.",
+  "explanation_vi": "ちょっと「鏡」をみてごらんよ。 = かがみ (kính soi) — Nhìn vào gương.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -585,11 +585,11 @@
    "再興"
   ],
   "answer": 2,
-  "explanation_vi": "「お釣り」は取っといて！ = おつり (change (for a purchase) / toilet splashback) — Keep the change!",
+  "explanation_vi": "「お釣り」は取っといて！ = おつり (đổi (để mua hàng) / vệ sinh giật gân) — Giữ sự thay đổi!",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -607,11 +607,11 @@
    "駄菓子"
   ],
   "answer": 2,
-  "explanation_vi": "おい、行ったら「駄目」だろ。 = だめ (no good / not serving its purpose) — Hey, don't go.",
+  "explanation_vi": "おい、行ったら「駄目」だろ。 = だめ (không tốt/không phục vụ mục đích của nó) — Này, đừng đi.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -629,11 +629,11 @@
    "銃器"
   ],
   "answer": 2,
-  "explanation_vi": "私は「銃」を持っています。 = じゅう (gun / firearm) — I have a gun.",
+  "explanation_vi": "私は「銃」を持っています。 = じゅう (súng/súng cầm tay) — Tôi có một khẩu súng.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -651,11 +651,11 @@
    "楽隊"
   ],
   "answer": 1,
-  "explanation_vi": "お会いできるのを「楽しみ」にしています。 = たのしみ (enjoyment / pleasure) — I hope to see you.",
+  "explanation_vi": "お会いできるのを「楽しみ」にしています。 = たのしみ (sự hưởng thụ/sự thích thú) — Tôi hy vọng được gặp bạn.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -673,11 +673,11 @@
    "早瀬"
   ],
   "answer": 2,
-  "explanation_vi": "トムって起きるのが「早い」んだ。 = はやい (fast / quick) — Tom gets up early.",
+  "explanation_vi": "トムって起きるのが「早い」んだ。 = はやい (quick/nhanh chóng) — Tom dậy sớm.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -695,11 +695,11 @@
    "渦巻く"
   ],
   "answer": 0,
-  "explanation_vi": "私は「走る」ことができる。 = はしる (to run / to run (of a vehicle)) — I can run.",
+  "explanation_vi": "私は「走る」ことができる。 = はしる (run / run (của một chiếc xe)) — Tôi có thể chạy.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -717,11 +717,11 @@
    "孤立"
   ],
   "answer": 1,
-  "explanation_vi": "「孤独」感に苛まれていた。 = こどく (solitude / loneliness) — I felt so alone.",
+  "explanation_vi": "「孤独」感に苛まれていた。 = こどく (sự cô đơn/sự cô đơn) — Tôi cảm thấy rất cô đơn.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -739,11 +739,11 @@
    "開眼"
   ],
   "answer": 2,
-  "explanation_vi": "私の「靴」を見つけました。 = くつ (shoe / shoes) — I found my shoes.",
+  "explanation_vi": "私の「靴」を見つけました。 = くつ (giầy/giày) — Tôi đã tìm thấy đôi giày của mình.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -761,11 +761,11 @@
    "新幹線"
   ],
   "answer": 2,
-  "explanation_vi": "トムはピンチ「状態」なの？ = じょうたい (state / condition) — Tom có ​​gặp rắc rối không?",
+  "explanation_vi": "トムはピンチ「状態」なの？ = じょうたい (trạng thái/điều kiện) — Tom có ​​gặp rắc rối không?",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -783,11 +783,11 @@
    "歌壇"
   ],
   "answer": 0,
-  "explanation_vi": "「歌舞伎」ってご存知ですか？ = かぶき (kabuki) — Do you know kabuki?",
+  "explanation_vi": "「歌舞伎」ってご存知ですか？ = かぶき (kịch kabuki) — Bạn có biết kabuki không?",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -805,11 +805,11 @@
    "結納"
   ],
   "answer": 1,
-  "explanation_vi": "彼女の「時計」を盗んだんだ。 = とけい (clock / watch) — He stole her watch.",
+  "explanation_vi": "彼女の「時計」を盗んだんだ。 = とけい (đồng hồ/đồng hồ đeo tay) — Anh ta đã lấy trộm đồng hồ của cô.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -827,11 +827,11 @@
    "静か"
   ],
   "answer": 3,
-  "explanation_vi": "少し「静か」にしていなさい。 = しずか (quiet / silent) — Be quiet.",
+  "explanation_vi": "少し「静か」にしていなさい。 = しずか (im lặng/im lặng) — Be quiet.",
   "tags": [
    "bunmyaku",
    "bank:tanaka",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -849,11 +849,11 @@
    "さいけん"
   ],
   "answer": 3,
-  "explanation_vi": "債権 = さいけん (credit / claim) — coi chừng gần âm!",
+  "explanation_vi": "債権 = さいけん (tín dụng/yêu cầu) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -871,11 +871,11 @@
    "あいご"
   ],
   "answer": 1,
-  "explanation_vi": "債務 = さいむ (debt / liabilities) — coi chừng gần âm!",
+  "explanation_vi": "債務 = さいむ (nợ/nợ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -893,11 +893,11 @@
    "もよおし"
   ],
   "answer": 2,
-  "explanation_vi": "催し物 = もよおしもの ((program of) entertainments / special events) — coi chừng gần âm!",
+  "explanation_vi": "催し物 = もよおしもの ((chương trình của) giải trí/sự kiện đặc biệt) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -915,11 +915,11 @@
    "およぼす"
   ],
   "answer": 1,
-  "explanation_vi": "催す = もよおす (to hold (an event) / to give (a dinner, party, etc.)) — coi chừng gần âm!",
+  "explanation_vi": "催す = もよおす (to hold (một sự kiện) / to give (một bữa ăn tối, bữa tiệc, vv.)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -937,11 +937,11 @@
    "さいしん"
   ],
   "answer": 0,
-  "explanation_vi": "催眠 = さいみん (hypnosis) — coi chừng gần âm!",
+  "explanation_vi": "催眠 = さいみん (thôi miên) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -959,11 +959,11 @@
    "さいこう"
   ],
   "answer": 3,
-  "explanation_vi": "再興 = さいこう (revival / restoration) — coi chừng gần âm!",
+  "explanation_vi": "再興 = さいこう (sự hồi phục/sự phục hồi) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -981,11 +981,11 @@
    "さいきん"
   ],
   "answer": 1,
-  "explanation_vi": "再審 = さいしん (retrial / reopening of a case) — coi chừng gần âm!",
+  "explanation_vi": "再審 = さいしん (xét xử lại/mở lại vụ án) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1003,11 +1003,11 @@
    "いちょう"
   ],
   "answer": 0,
-  "explanation_vi": "最高潮 = さいこうちょう (climax / peak) — coi chừng gần âm!",
+  "explanation_vi": "最高潮 = さいこうちょう (cực điểm/đỉnh điểm) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1025,11 +1025,11 @@
    "さいこうさい"
   ],
   "answer": 2,
-  "explanation_vi": "最高峰 = さいこうほう (highest peak / highest mountain) — coi chừng gần âm!",
+  "explanation_vi": "最高峰 = さいこうほう (đỉnh cao nhất/ngọn núi cao nhất) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1047,11 +1047,11 @@
    "あいしょう"
   ],
   "answer": 1,
-  "explanation_vi": "宰相 = さいしょう (prime minister / premier) — coi chừng gần âm!",
+  "explanation_vi": "宰相 = さいしょう (thủ tướng/thủ tướng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1069,11 +1069,11 @@
    "いろどり"
   ],
   "answer": 2,
-  "explanation_vi": "彩る = いろどる (to colour / to color) — coi chừng gần âm!",
+  "explanation_vi": "彩る = いろどる (tô màu/làm màu) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1091,11 +1091,11 @@
    "わざわい"
   ],
   "answer": 3,
-  "explanation_vi": "災い = わざわい (disaster / calamity) — coi chừng gần âm!",
+  "explanation_vi": "災い = わざわい (thảm họa/tai họa) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1113,11 +1113,11 @@
    "くさく"
   ],
   "answer": 0,
-  "explanation_vi": "砕く = くだく (to break (into pieces) / to smash) — coi chừng gần âm!",
+  "explanation_vi": "砕く = くだく (đập vỡ (thành từng mảnh) / đập vỡ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1135,11 +1135,11 @@
    "さいてん"
   ],
   "answer": 3,
-  "explanation_vi": "祭典 = さいてん (festival) — coi chừng gần âm!",
+  "explanation_vi": "祭典 = さいてん (lễ hội) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1157,11 +1157,11 @@
    "さんじょう"
   ],
   "answer": 2,
-  "explanation_vi": "斎場 = さいじょう (funeral hall / ceremony site) — coi chừng gần âm!",
+  "explanation_vi": "斎場 = さいじょう (nhà tang lễ/nơi tổ chức lễ tang) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1179,11 +1179,11 @@
    "さいほう"
   ],
   "answer": 0,
-  "explanation_vi": "細胞 = さいぼう (cell / cell (in an organization, esp. a communist party)) — coi chừng gần âm!",
+  "explanation_vi": "細胞 = さいぼう (tế bào / tế bào (trong một tổ chức, đặc biệt. một đảng cộng sản)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1201,11 +1201,11 @@
    "さじき"
   ],
   "answer": 1,
-  "explanation_vi": "裁き = さばき (judgment / judgement) — coi chừng gần âm!",
+  "explanation_vi": "裁き = さばき (sự phán xét/sự phán xét) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1223,11 +1223,11 @@
    "おつ"
   ],
   "answer": 1,
-  "explanation_vi": "裁つ = たつ (to cut (cloth)) — coi chừng gần âm!",
+  "explanation_vi": "裁つ = たつ (cắt (vải)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1245,11 +1245,11 @@
    "さいばんかん"
   ],
   "answer": 3,
-  "explanation_vi": "裁判官 = さいばんかん (judge) — coi chừng gần âm!",
+  "explanation_vi": "裁判官 = さいばんかん (phán xét) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1267,11 +1267,11 @@
    "きい"
   ],
   "answer": 2,
-  "explanation_vi": "際どい = きわどい (risky / dangerous) — coi chừng gần âm!",
+  "explanation_vi": "際どい = きわどい (mạo hiểm/nguy hiểm) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1289,11 +1289,11 @@
    "いげん"
   ],
   "answer": 0,
-  "explanation_vi": "財源 = ざいげん (source of funds / resources) — coi chừng gần âm!",
+  "explanation_vi": "財源 = ざいげん (nguồn vốn/nguồn năng lượng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1311,11 +1311,11 @@
    "うえる"
   ],
   "answer": 1,
-  "explanation_vi": "冴える = さえる (to be clear (of a sight, sound, colour, etc.) / to be bright) — coi chừng gần âm!",
+  "explanation_vi": "冴える = さえる (rõ nét (về hình ảnh, âm thanh, màu sắc, v.v.) / tươi sáng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1333,11 +1333,11 @@
    "さき"
   ],
   "answer": 3,
-  "explanation_vi": "崎 = さき (small peninsula / cape) — coi chừng gần âm!",
+  "explanation_vi": "崎 = さき (bán đảo nhỏ/mũi đất) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1355,11 +1355,11 @@
    "つくす"
   ],
   "answer": 1,
-  "explanation_vi": "作り出す = つくりだす (to manufacture / to produce) — coi chừng gần âm!",
+  "explanation_vi": "作り出す = つくりだす (sản xuất/sản xuất) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1377,11 +1377,11 @@
    "さくい"
   ],
   "answer": 2,
-  "explanation_vi": "作詩 = さくし (versification / verse making) — coi chừng gần âm!",
+  "explanation_vi": "作詩 = さくし (làm thơ/làm thơ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1399,11 +1399,11 @@
    "さくせん"
   ],
   "answer": 3,
-  "explanation_vi": "作戦 = さくせん (tactics / strategy) — coi chừng gần âm!",
+  "explanation_vi": "作戦 = さくせん (chiến thuật/chiến lược) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1421,11 +1421,11 @@
    "かいがら"
   ],
   "answer": 0,
-  "explanation_vi": "作柄 = さくがら (crop (conditions) / harvest) — coi chừng gần âm!",
+  "explanation_vi": "作柄 = さくがら (crop (điều kiện) / harvest) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1443,11 +1443,11 @@
    "さくしゅ"
   ],
   "answer": 3,
-  "explanation_vi": "搾取 = さくしゅ (exploitation / bleeding dry) — coi chừng gần âm!",
+  "explanation_vi": "搾取 = さくしゅ (bóc lột/khô máu) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1465,11 +1465,11 @@
    "さくてい"
   ],
   "answer": 3,
-  "explanation_vi": "策定 = さくてい (formulation (of a plan, policy, etc.) / decision) — coi chừng gần âm!",
+  "explanation_vi": "策定 = さくてい (formulation (của một kế hoạch, chính sách, v.v.) / decision) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1487,11 +1487,11 @@
    "いっかつ"
   ],
   "answer": 0,
-  "explanation_vi": "錯覚 = さっかく (illusion / hallucination) — coi chừng gần âm!",
+  "explanation_vi": "錯覚 = さっかく (ảo giác/ảo giác) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1509,11 +1509,11 @@
    "かる"
   ],
   "answer": 1,
-  "explanation_vi": "撮る = とる (to take (a photograph) / to record (audio or video)) — coi chừng gần âm!",
+  "explanation_vi": "撮る = とる (chụp (một bức ảnh) / ghi (âm thanh hoặc video)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1531,11 +1531,11 @@
    "きょえい"
   ],
   "answer": 2,
-  "explanation_vi": "撮影 = さつえい (photography (still or motion) / photographing) — coi chừng gần âm!",
+  "explanation_vi": "撮影 = さつえい (photography (tĩnh hoặc chuyển động) / photographing) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1553,11 +1553,11 @@
    "こする"
   ],
   "answer": 3,
-  "explanation_vi": "擦る = こする (to rub / to scrub) — coi chừng gần âm!",
+  "explanation_vi": "擦る = こする (chà/ chà xát) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1575,11 +1575,11 @@
    "さいしょう"
   ],
   "answer": 0,
-  "explanation_vi": "殺傷 = さっしょう (killing and wounding / bloodshed) — coi chừng gần âm!",
+  "explanation_vi": "殺傷 = さっしょう (giết chóc và làm bị thương/đổ máu) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1597,11 +1597,11 @@
    "えんにち"
   ],
   "answer": 1,
-  "explanation_vi": "三が日 = さんがにち (first three days of the New Year (January 1-3)) — coi chừng gần âm!",
+  "explanation_vi": "三が日 = さんがにち (ba ngày đầu năm mới (1-3 tháng 1)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1619,11 +1619,11 @@
    "しじゅうそう"
   ],
   "answer": 2,
-  "explanation_vi": "三重奏 = さんじゅうそう (instrumental trio) — coi chừng gần âm!",
+  "explanation_vi": "三重奏 = さんじゅうそう (bộ ba nhạc cụ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1641,11 +1641,11 @@
    "きんるい"
   ],
   "answer": 1,
-  "explanation_vi": "三塁 = さんるい (third base) — coi chừng gần âm!",
+  "explanation_vi": "三塁 = さんるい (căn cứ thứ ba) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1663,11 +1663,11 @@
    "じんぐう"
   ],
   "answer": 2,
-  "explanation_vi": "参宮 = さんぐう (pilgrimage (esp. to the Ise Grand Shrine)) — coi chừng gần âm!",
+  "explanation_vi": "参宮 = さんぐう (pilgrimage (đặc biệt. đến Đại đền Ise)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1685,11 +1685,11 @@
    "かんぼう"
   ],
   "answer": 0,
-  "explanation_vi": "参謀 = さんぼう (staff officer / military staff) — coi chừng gần âm!",
+  "explanation_vi": "参謀 = さんぼう (sĩ quan/nhân viên quân sự) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1707,11 +1707,11 @@
    "わさび"
   ],
   "answer": 3,
-  "explanation_vi": "山葵 = わさび (wasabi (Wasabia japonica) / Japanese horseradish) — coi chừng gần âm!",
+  "explanation_vi": "山葵 = わさび (cây wasabi / cải ngựa Nhật) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1729,11 +1729,11 @@
    "さんぞく"
   ],
   "answer": 0,
-  "explanation_vi": "山岳 = さんがく (mountain chain / mountains) — coi chừng gần âm!",
+  "explanation_vi": "山岳 = さんがく (dãy núi/núi) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1751,11 +1751,11 @@
    "やまざくら"
   ],
   "answer": 3,
-  "explanation_vi": "山桜 = やまざくら (mountain cherry (Cerasus jamasakura)) — coi chừng gần âm!",
+  "explanation_vi": "山桜 = やまざくら (anh đào đào (anh đào núi)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1773,11 +1773,11 @@
    "さんそう"
   ],
   "answer": 3,
-  "explanation_vi": "山荘 = さんそう (mountain villa / mountain retreat) — coi chừng gần âm!",
+  "explanation_vi": "山荘 = さんそう (biệt thự trên núi / nơi nghỉ dưỡng trên núi) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1795,11 +1795,11 @@
    "やまぶし"
   ],
   "answer": 2,
-  "explanation_vi": "山並み = やまなみ (mountain range / mountain belt) — coi chừng gần âm!",
+  "explanation_vi": "山並み = やまなみ (dãy núi/vành đai núi) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1817,11 +1817,11 @@
    "あまず"
   ],
   "answer": 2,
-  "explanation_vi": "山崩れ = やまくずれ (landslide) — coi chừng gần âm!",
+  "explanation_vi": "山崩れ = やまくずれ (lở đất) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1839,11 +1839,11 @@
    "さんきゃく"
   ],
   "answer": 0,
-  "explanation_vi": "山脈 = さんみゃく (mountain range / mountain belt) — coi chừng gần âm!",
+  "explanation_vi": "山脈 = さんみゃく (dãy núi/vành đai núi) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1861,11 +1861,11 @@
    "ざんさつ"
   ],
   "answer": 3,
-  "explanation_vi": "惨殺 = ざんさつ (slaughter / massacre) — coi chừng gần âm!",
+  "explanation_vi": "惨殺 = ざんさつ (sự tàn sát/sự thảm sát) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1883,11 +1883,11 @@
    "さんじょう"
   ],
   "answer": 3,
-  "explanation_vi": "惨状 = さんじょう (disastrous scene / terrible spectacle) — coi chừng gần âm!",
+  "explanation_vi": "惨状 = さんじょう (cảnh báo nghiêm trọng/cảnh báo tăng cường biểu tượng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1905,11 +1905,11 @@
    "さんだん"
   ],
   "answer": 1,
-  "explanation_vi": "散漫 = さんまん (vague / desultory) — coi chừng gần âm!",
+  "explanation_vi": "散漫 = さんまん (mơ hồ/ rời rạc) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1927,11 +1927,11 @@
    "さんせい"
   ],
   "answer": 3,
-  "explanation_vi": "酸性 = さんせい (acidity / acidic) — coi chừng gần âm!",
+  "explanation_vi": "酸性 = さんせい (tính axit/có tính axit) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1949,11 +1949,11 @@
    "ざんぎゃく"
   ],
   "answer": 3,
-  "explanation_vi": "残虐 = ざんぎゃく (cruel / brutal) — coi chừng gần âm!",
+  "explanation_vi": "残虐 = ざんぎゃく (tàn nhẫn/tàn bạo) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1971,11 +1971,11 @@
    "おしかける"
   ],
   "answer": 1,
-  "explanation_vi": "仕掛ける = しかける (to start / to begin) — coi chừng gần âm!",
+  "explanation_vi": "仕掛ける = しかける (bắt đầu/bắt đầu) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -1993,11 +1993,11 @@
    "しんさ"
   ],
   "answer": 2,
-  "explanation_vi": "仕草 = しぐさ (gesture / movement) — coi chừng gần âm!",
+  "explanation_vi": "仕草 = しぐさ (cử chỉ/động tác) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2015,11 +2015,11 @@
    "おつり"
   ],
   "answer": 0,
-  "explanation_vi": "仕送り = しおくり (allowance / remittance) — coi chừng gần âm!",
+  "explanation_vi": "仕送り = しおくり (hỗ trợ/chuyển tiền) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2037,11 +2037,11 @@
    "かためる"
   ],
   "answer": 2,
-  "explanation_vi": "仕留める = しとめる (to bring down (an animal, opponent, etc.) / to kill) — coi chừng gần âm!",
+  "explanation_vi": "仕留める = しとめる (hạ gục (một con vật, đối thủ, v.v.) / giết) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2059,11 +2059,11 @@
    "かいたく"
   ],
   "answer": 0,
-  "explanation_vi": "使い果たす = つかいはたす (to use up / to squander) — coi chừng gần âm!",
+  "explanation_vi": "使い果たす = つかいはたす (use out/phung phí) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2081,11 +2081,11 @@
    "かいこう"
   ],
   "answer": 0,
-  "explanation_vi": "使い込む = つかいこむ (to embezzle / to misappropriate) — coi chừng gần âm!",
+  "explanation_vi": "使い込む = つかいこむ (tham ô/ sử dụng tiền) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2103,11 +2103,11 @@
    "あかい"
   ],
   "answer": 0,
-  "explanation_vi": "使い手 = つかいて (user / consumer) — coi chừng gần âm!",
+  "explanation_vi": "使い手 = つかいて (người dùng/người tiêu dùng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2125,11 +2125,11 @@
    "つかいかた"
   ],
   "answer": 0,
-  "explanation_vi": "使い切る = つかいきる (to use up / to exhaust) — coi chừng gần âm!",
+  "explanation_vi": "使い切る = つかいきる (dùng hết/ cạn kiệt) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2147,11 +2147,11 @@
    "つかいもの"
   ],
   "answer": 3,
-  "explanation_vi": "使い物 = つかいもの (useful thing / usable article) — coi chừng gần âm!",
+  "explanation_vi": "使い物 = つかいもの (điều hữu ích/bài viết có thể sử dụng được) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2169,11 +2169,11 @@
    "つかいこむ"
   ],
   "answer": 1,
-  "explanation_vi": "使い方 = つかいかた (way of using (something) / way to use) — coi chừng gần âm!",
+  "explanation_vi": "使い方 = つかいかた (cách dùng (thứ gì đó) / cách để dùng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2191,11 +2191,11 @@
    "あし"
   ],
   "answer": 2,
-  "explanation_vi": "四肢 = しし (the (four) limbs / arms and legs) — coi chừng gần âm!",
+  "explanation_vi": "四肢 = しし (the (bốn) tứ chi/cánh tay và chân) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2213,11 +2213,11 @@
    "さんじゅうそう"
   ],
   "answer": 2,
-  "explanation_vi": "四重奏 = しじゅうそう (instrumental quartet) — coi chừng gần âm!",
+  "explanation_vi": "四重奏 = しじゅうそう (tứ tấu nhạc cụ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2235,11 +2235,11 @@
    "しんさつ"
   ],
   "answer": 1,
-  "explanation_vi": "四分五裂 = しぶんごれつ (torn asunder / disrupted and disorganized) — coi chừng gần âm!",
+  "explanation_vi": "四分五裂 = しぶんごれつ (bị xé nát/bị gián đoạn và vô tổ chức) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2257,11 +2257,11 @@
    "しかん"
   ],
   "answer": 3,
-  "explanation_vi": "士官 = しかん (officer) — coi chừng gần âm!",
+  "explanation_vi": "士官 = しかん (sĩ quan) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2279,11 +2279,11 @@
    "きがい"
   ],
   "answer": 1,
-  "explanation_vi": "子飼い = こがい (rearing from infancy / training from an early age (e.g. an apprentice)) — coi chừng gần âm!",
+  "explanation_vi": "子飼い = こがい (nuôi dưỡng từ khi còn nhỏ/huấn luyện từ khi còn nhỏ (ví dụ. một người học việc)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2301,11 +2301,11 @@
    "きがい"
   ],
   "answer": 0,
-  "explanation_vi": "市街 = しがい (urban areas / the streets) — coi chừng gần âm!",
+  "explanation_vi": "市街 = しがい (khu đô thị/đường phố) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2323,11 +2323,11 @@
    "がいか"
   ],
   "answer": 1,
-  "explanation_vi": "市街地 = しがいち (town area / urban area) — coi chừng gần âm!",
+  "explanation_vi": "市街地 = しがいち (khu vực thị trấn/khu đô thị) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2345,11 +2345,11 @@
    "しえん"
   ],
   "answer": 1,
-  "explanation_vi": "師範 = しはん (instructor (esp. of martial or traditional arts) / teacher) — coi chừng gần âm!",
+  "explanation_vi": "師範 = しはん (instructor (đặc biệt. võ thuật hoặc nghệ thuật truyền thống) / teacher) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2367,11 +2367,11 @@
    "くさく"
   ],
   "answer": 1,
-  "explanation_vi": "思索 = しさく (speculation / thinking) — coi chừng gần âm!",
+  "explanation_vi": "思索 = しさく (suy đoán/suy nghĩ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2389,11 +2389,11 @@
    "いちょう"
   ],
   "answer": 1,
-  "explanation_vi": "思潮 = しちょう (trend of thought) — coi chừng gần âm!",
+  "explanation_vi": "思潮 = しちょう (xu hướng tư duy) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2411,11 +2411,11 @@
    "ぎぼ"
   ],
   "answer": 2,
-  "explanation_vi": "思慕 = しぼ (yearning / longing for) — coi chừng gần âm!",
+  "explanation_vi": "思慕 = しぼ (khao khát/khao khát) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2433,11 +2433,11 @@
    "いしょ"
   ],
   "answer": 1,
-  "explanation_vi": "思慮 = しりょ (prudence / discretion) — coi chừng gần âm!",
+  "explanation_vi": "思慮 = しりょ (sự thận trọng/sự thận trọng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2455,11 +2455,11 @@
    "しきぼう"
   ],
   "answer": 3,
-  "explanation_vi": "指揮棒 = しきぼう ((conductor's) baton / stick) — coi chừng gần âm!",
+  "explanation_vi": "指揮棒 = しきぼう ((nhạc trưởng) dùi cui / Viết) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2477,11 +2477,11 @@
    "かもん"
   ],
   "answer": 2,
-  "explanation_vi": "指紋 = しもん (fingerprint) — coi chừng gần âm!",
+  "explanation_vi": "指紋 = しもん (dấu vân tay) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2499,11 +2499,11 @@
    "ししょう"
   ],
   "answer": 3,
-  "explanation_vi": "支障 = ししょう (obstacle / hindrance) — coi chừng gần âm!",
+  "explanation_vi": "支障 = ししょう (trở ngại/trở ngại) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2521,11 +2521,11 @@
    "ほこり"
   ],
   "answer": 0,
-  "explanation_vi": "施し = ほどこし (charity / almsgiving) — coi chừng gần âm!",
+  "explanation_vi": "施し = ほどこし (từ thiện/ bố trí thí nghiệm) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2543,11 +2543,11 @@
    "おどす"
   ],
   "answer": 0,
-  "explanation_vi": "施す = ほどこす (to give (time, money, goods) / to donate) — coi chừng gần âm!",
+  "explanation_vi": "施す = ほどこす (to give (thời gian, tiền bạc, hàng hóa) / to donate) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2565,11 +2565,11 @@
    "しせつ"
   ],
   "answer": 3,
-  "explanation_vi": "施設 = しせつ (facility / facilities) — coi chừng gần âm!",
+  "explanation_vi": "施設 = しせつ (cơ sở/cơ sở vật chất) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2587,11 +2587,11 @@
    "いね"
   ],
   "answer": 1,
-  "explanation_vi": "旨 = むね (principle / aim) — coi chừng gần âm!",
+  "explanation_vi": "旨 = むね (nguyên tắc/mục đích) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2609,11 +2609,11 @@
    "やる"
   ],
   "answer": 0,
-  "explanation_vi": "止む = やむ (to cease / to stop) — coi chừng gần âm!",
+  "explanation_vi": "止む = やむ (chấm dứt/dừng lại) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2631,11 +2631,11 @@
    "かけい"
   ],
   "answer": 0,
-  "explanation_vi": "死刑 = しけい (death penalty / capital punishment) — coi chừng gần âm!",
+  "explanation_vi": "死刑 = しけい (án tử hình/hình phạt tử hình) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2653,11 +2653,11 @@
    "さとう"
   ],
   "answer": 2,
-  "explanation_vi": "死闘 = しとう (life or death struggle / mortal combat) — coi chừng gần âm!",
+  "explanation_vi": "死闘 = しとう (cuộc chiến sinh tử/cuộc chiến sinh tử) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2675,11 +2675,11 @@
    "うじこ"
   ],
   "answer": 3,
-  "explanation_vi": "氏子 = うじこ (shrine parishioner) — coi chừng gần âm!",
+  "explanation_vi": "氏子 = うじこ (giáo dân đền thờ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2697,11 +2697,11 @@
    "えんじゅく"
   ],
   "answer": 0,
-  "explanation_vi": "私塾 = しじゅく (small private school (esp. for cramming) / private school (in the Edo period, orig. run by Confucianists)) — coi chừng gần âm!",
+  "explanation_vi": "私塾 = しじゅく (trường tư thục nhỏ (đặc biệt. để thúc sau) / trường tư thục (vào thời Edo, nguồn gốc. do Nho giáo điều hành)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2719,11 +2719,11 @@
    "しかい"
   ],
   "answer": 0,
-  "explanation_vi": "私邸 = してい (private residence) — coi chừng gần âm!",
+  "explanation_vi": "私邸 = してい (nơi ở riêng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2741,11 +2741,11 @@
    "しばい"
   ],
   "answer": 0,
-  "explanation_vi": "紙芝居 = かみしばい (kamishibai / storytelling with pictures) — coi chừng gần âm!",
+  "explanation_vi": "紙芝居 = かみしばい (kamishibai / kể chuyện bằng hình ảnh) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2763,11 +2763,11 @@
    "むらさき"
   ],
   "answer": 3,
-  "explanation_vi": "紫 = むらさき (purple / violet) — coi chừng gần âm!",
+  "explanation_vi": "紫 = むらさき (màu tím/tím) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2785,11 +2785,11 @@
    "しゅうかん"
   ],
   "answer": 2,
-  "explanation_vi": "脂肪酸 = しぼうさん (fatty acid) — coi chừng gần âm!",
+  "explanation_vi": "脂肪酸 = しぼうさん (axit béo) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2807,11 +2807,11 @@
    "しかく"
   ],
   "answer": 2,
-  "explanation_vi": "至極 = しごく (very / extremely) — coi chừng gần âm!",
+  "explanation_vi": "至極 = しごく (rất / vô cùng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2829,11 +2829,11 @@
    "きせん"
   ],
   "answer": 1,
-  "explanation_vi": "視線 = しせん (one's line of sight / one's gaze) — coi chừng gần âm!",
+  "explanation_vi": "視線 = しせん (đường nhìn/ánh mắt của ai đó) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2873,11 +2873,11 @@
    "いく"
   ],
   "answer": 2,
-  "explanation_vi": "詩句 = しく (verse) — coi chừng gần âm!",
+  "explanation_vi": "詩句 = しく (thơ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2895,11 +2895,11 @@
    "しじん"
   ],
   "answer": 3,
-  "explanation_vi": "詩人 = しじん (poet) — coi chừng gần âm!",
+  "explanation_vi": "詩人 = しじん (nhà thơ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2917,11 +2917,11 @@
    "しかん"
   ],
   "answer": 2,
-  "explanation_vi": "試練 = しれん (test / trial) — coi chừng gần âm!",
+  "explanation_vi": "試練 = しれん (thử nghiệm/thử nghiệm) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2939,11 +2939,11 @@
    "しきんぐり"
   ],
   "answer": 3,
-  "explanation_vi": "資金繰り = しきんぐり (fundraising / financing) — coi chừng gần âm!",
+  "explanation_vi": "資金繰り = しきんぐり (gây quỹ/tài trợ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2961,11 +2961,11 @@
    "きげん"
   ],
   "answer": 1,
-  "explanation_vi": "資源 = しげん (resources) — coi chừng gần âm!",
+  "explanation_vi": "資源 = しげん (tài nguyên) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -2983,11 +2983,11 @@
    "かい"
   ],
   "answer": 2,
-  "explanation_vi": "飼う = かう (to keep (a pet or other animal) / to have) — coi chừng gần âm!",
+  "explanation_vi": "飼う = かう (to keep (một con vật cưng hoặc động vật khác) / to have) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3005,11 +3005,11 @@
    "しかく"
   ],
   "answer": 2,
-  "explanation_vi": "飼育 = しいく (breeding / raising) — coi chừng gần âm!",
+  "explanation_vi": "飼育 = しいく (chăn nuôi/nuôi dưỡng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3027,11 +3027,11 @@
    "じこう"
   ],
   "answer": 3,
-  "explanation_vi": "事項 = じこう (matter / item) — coi chừng gần âm!",
+  "explanation_vi": "事項 = じこう (vấn đề/món hàng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3049,11 +3049,11 @@
    "ぎてん"
   ],
   "answer": 2,
-  "explanation_vi": "事典 = じてん (encyclopedia) — coi chừng gần âm!",
+  "explanation_vi": "事典 = じてん (bách khoa toàn thư) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3071,11 +3071,11 @@
    "ひとがら"
   ],
   "answer": 0,
-  "explanation_vi": "事柄 = ことがら (matter / thing) — coi chừng gần âm!",
+  "explanation_vi": "事柄 = ことがら (vấn đề/điều) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3093,11 +3093,11 @@
    "くい"
   ],
   "answer": 1,
-  "explanation_vi": "侍医 = じい (court physician) — coi chừng gần âm!",
+  "explanation_vi": "侍医 = じい (bác sĩ tòa án) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3115,11 +3115,11 @@
    "こまく"
   ],
   "answer": 2,
-  "explanation_vi": "字幕 = じまく (subtitles / captioning) — coi chừng gần âm!",
+  "explanation_vi": "字幕 = じまく (phụ đề/chú thích) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3137,11 +3137,11 @@
    "じが"
   ],
   "answer": 2,
-  "explanation_vi": "慈悲 = じひ (mercy / compassion) — coi chừng gần âm!",
+  "explanation_vi": "慈悲 = じひ (lòng thương xót/lòng trắc ẩn) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3159,11 +3159,11 @@
    "ぎけい"
   ],
   "answer": 1,
-  "explanation_vi": "時計 = とけい (clock / watch) — coi chừng gần âm!",
+  "explanation_vi": "時計 = とけい (đồng hồ/đồng hồ đeo tay) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3181,11 +3181,11 @@
    "くよう"
   ],
   "answer": 1,
-  "explanation_vi": "滋養 = じよう (nourishment / nutrition) — coi chừng gần âm!",
+  "explanation_vi": "滋養 = じよう (dinh dưỡng/dinh dưỡng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3203,11 +3203,11 @@
    "ちゆ"
   ],
   "answer": 3,
-  "explanation_vi": "治癒 = ちゆ (healing / cure) — coi chừng gần âm!",
+  "explanation_vi": "治癒 = ちゆ (chữa bệnh/chữa bệnh) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3225,11 +3225,11 @@
    "じき"
   ],
   "answer": 3,
-  "explanation_vi": "磁器 = じき (porcelain / china) — coi chừng gần âm!",
+  "explanation_vi": "磁器 = じき (sứ/trung quốc) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3247,11 +3247,11 @@
    "いつわり"
   ],
   "answer": 2,
-  "explanation_vi": "耳障り = みみざわり (hard (on the ears) / offensive (to the ear)) — coi chừng gần âm!",
+  "explanation_vi": "耳障り = みみざわり (hard (trên tai) / offensive (đến tai)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3269,11 +3269,11 @@
    "かざり"
   ],
   "answer": 2,
-  "explanation_vi": "耳飾り = みみかざり (earring) — coi chừng gần âm!",
+  "explanation_vi": "耳飾り = みみかざり (bông tai) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3291,11 +3291,11 @@
    "じあい"
   ],
   "answer": 0,
-  "explanation_vi": "自衛 = じえい (self-defense / self-defence) — coi chừng gần âm!",
+  "explanation_vi": "自衛 = じえい (sự tự vệ/sự tự vệ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3313,11 +3313,11 @@
    "きが"
   ],
   "answer": 1,
-  "explanation_vi": "自我 = じが (ego / self) — coi chừng gần âm!",
+  "explanation_vi": "自我 = じが (cái tôi/cái tôi) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3335,11 +3335,11 @@
    "けいりゅう"
   ],
   "answer": 2,
-  "explanation_vi": "自己流 = じこりゅう (one's own style / self-taught manner) — coi chừng gần âm!",
+  "explanation_vi": "自己流 = じこりゅう (phong cách riêng/cách học) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3357,11 +3357,11 @@
    "うぬぼれる"
   ],
   "answer": 0,
-  "explanation_vi": "自惚れ = うぬぼれ (conceit / vanity) — coi chừng gần âm!",
+  "explanation_vi": "自惚れ = うぬぼれ (sự thông minh/sự thích hợp) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3379,11 +3379,11 @@
    "じゅうでん"
   ],
   "answer": 1,
-  "explanation_vi": "自叙伝 = じじょでん (autobiography) — coi chừng gần âm!",
+  "explanation_vi": "自叙伝 = じじょでん (tự động) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3401,11 +3401,11 @@
    "じえい"
   ],
   "answer": 0,
-  "explanation_vi": "自炊 = じすい (cooking for oneself / cooking one's own food) — coi chừng gần âm!",
+  "explanation_vi": "自炊 = じすい (tự nấu ăn/tự nấu đồ ăn) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3423,11 +3423,11 @@
    "かせん"
   ],
   "answer": 2,
-  "explanation_vi": "自薦 = じせん (self-recommendation / self-nomination) — coi chừng gần âm!",
+  "explanation_vi": "自薦 = じせん (tự đề cử/tự đề cử) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3445,11 +3445,11 @@
    "うえ"
   ],
   "answer": 2,
-  "explanation_vi": "蒔絵 = まきえ (gold or silver lacquer / lacquer decoration sprinkled with metal powder) — coi chừng gần âm!",
+  "explanation_vi": "蒔絵 = まきえ (trang trí sơn mài / sơn mài vàng hoặc bạc bột kim loại) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3467,11 +3467,11 @@
    "しか"
   ],
   "answer": 3,
-  "explanation_vi": "鹿 = しか (deer (esp. the sika deer, Cervus nippon) / cervid) — coi chừng gần âm!",
+  "explanation_vi": "鹿 = しか (deer (đặc biệt. hươu sao, Cervus nippon) / cervid) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3489,11 +3489,11 @@
    "かんちょう"
   ],
   "answer": 2,
-  "explanation_vi": "七面鳥 = しちめんちょう (turkey (Meleagris gallopavo)) — coi chừng gần âm!",
+  "explanation_vi": "七面鳥 = しちめんちょう (turkey (gà tây)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3511,11 +3511,11 @@
    "いっぴん"
   ],
   "answer": 0,
-  "explanation_vi": "執筆 = しっぴつ (writing / authoring) — coi chừng gần âm!",
+  "explanation_vi": "執筆 = しっぴつ (viết/tác giả) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3533,11 +3533,11 @@
    "えいよう"
   ],
   "answer": 2,
-  "explanation_vi": "執拗 = しつよう (persistent / obstinate) — coi chừng gần âm!",
+  "explanation_vi": "執拗 = しつよう (kiên trì/cố chấp) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3555,11 +3555,11 @@
    "いしゅう"
   ],
   "answer": 0,
-  "explanation_vi": "失う = うしなう (to lose / to miss (a chance, opportunity)) — coi chừng gần âm!",
+  "explanation_vi": "失う = うしなう (đánh mất/bỏ lỡ (một cơ hội, cơ hội)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3577,11 +3577,11 @@
    "しっきゃく"
   ],
   "answer": 3,
-  "explanation_vi": "失脚 = しっきゃく (losing one's position / losing one's standing) — coi chừng gần âm!",
+  "explanation_vi": "失脚 = しっきゃく (mất vị trí/mất vị thế) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3599,11 +3599,11 @@
    "しっき"
   ],
   "answer": 0,
-  "explanation_vi": "失跡 = しっせき (absconding / disappearance) — coi chừng gần âm!",
+  "explanation_vi": "失跡 = しっせき (bỏ trốn/mất tích) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3621,11 +3621,11 @@
    "うるむ"
   ],
   "answer": 1,
-  "explanation_vi": "漆 = うるし (East Asian lacquer / japan) — coi chừng gần âm!",
+  "explanation_vi": "漆 = うるし (Sơn mài Đông Á / Nhật Bản) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3643,11 +3643,11 @@
    "しっこく"
   ],
   "answer": 3,
-  "explanation_vi": "漆黒 = しっこく (pitch-black / jet-black) — coi chừng gần âm!",
+  "explanation_vi": "漆黒 = しっこく (đen tuyền/đen tuyền) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3665,11 +3665,11 @@
    "こっかん"
   ],
   "answer": 0,
-  "explanation_vi": "疾患 = しっかん (disease / illness) — coi chừng gần âm!",
+  "explanation_vi": "疾患 = しっかん (bệnh tật/bệnh tật) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3687,11 +3687,11 @@
    "しっそう"
   ],
   "answer": 3,
-  "explanation_vi": "疾走 = しっそう (sprint / dash) — coi chừng gần âm!",
+  "explanation_vi": "疾走 = しっそう (chạy nước rút/chạy nhanh) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3709,11 +3709,11 @@
    "あがる"
   ],
   "answer": 2,
-  "explanation_vi": "実る = みのる (to bear fruit / to ripen) — coi chừng gần âm!",
+  "explanation_vi": "実る = みのる (kết quả/ chín) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3731,11 +3731,11 @@
    "じゅし"
   ],
   "answer": 2,
-  "explanation_vi": "実施 = じっし (enforcement / implementation) — coi chừng gần âm!",
+  "explanation_vi": "実施 = じっし (thực thi/thực hiện) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3753,11 +3753,11 @@
    "けつじょ"
   ],
   "answer": 0,
-  "explanation_vi": "実需 = じつじゅ (actual demand / user demand) — coi chừng gần âm!",
+  "explanation_vi": "実需 = じつじゅ (nhu cầu thực tế/nhu cầu của người dùng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3775,11 +3775,11 @@
    "じったい"
   ],
   "answer": 3,
-  "explanation_vi": "実態 = じったい (true state / actual condition) — coi chừng gần âm!",
+  "explanation_vi": "実態 = じったい (trạng thái thực sự/điều kiện thực tế) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3797,11 +3797,11 @@
    "えつらん"
   ],
   "answer": 1,
-  "explanation_vi": "実弾 = じつだん (real bullet / live ammunition) — coi chừng gần âm!",
+  "explanation_vi": "実弾 = じつだん (đạn thật/đạn thật) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3819,11 +3819,11 @@
    "かんぶ"
   ],
   "answer": 2,
-  "explanation_vi": "偲ぶ = しのぶ (to recollect / to remember) — coi chừng gần âm!",
+  "explanation_vi": "偲ぶ = しのぶ (nhớ lại/nhớ lại) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3841,11 +3841,11 @@
    "しば"
   ],
   "answer": 3,
-  "explanation_vi": "芝 = しば (lawn / sod) — coi chừng gần âm!",
+  "explanation_vi": "芝 = しば (bãi cỏ/bãi cỏ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3863,11 +3863,11 @@
    "いる"
   ],
   "answer": 3,
-  "explanation_vi": "射る = いる (to shoot (an arrow, bolt, dart, etc.) / to hit (a target)) — coi chừng gần âm!",
+  "explanation_vi": "射る = いる (to shoot (một mũi tên, bu-lông, phi tiêu, v.v.) / to hit (một mục tiêu)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3885,11 +3885,11 @@
    "かんさつ"
   ],
   "answer": 0,
-  "explanation_vi": "射殺 = しゃさつ (shooting to death) — coi chừng gần âm!",
+  "explanation_vi": "射殺 = しゃさつ (bắn chết) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3907,11 +3907,11 @@
    "すてき"
   ],
   "answer": 0,
-  "explanation_vi": "捨てる = すてる (to throw away / to cast away) — coi chừng gần âm!",
+  "explanation_vi": "捨てる = すてる (vứt đi/vứt đi) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3929,11 +3929,11 @@
    "えんよう"
   ],
   "answer": 2,
-  "explanation_vi": "斜陽 = しゃよう (setting sun / decline (e.g. of industry)) — coi chừng gần âm!",
+  "explanation_vi": "斜陽 = しゃよう (mặt trời lặn/suy tàn (ví dụ. của ngành công nghiệp)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3951,11 +3951,11 @@
    "にぼし"
   ],
   "answer": 3,
-  "explanation_vi": "煮干 = にぼし ((small crunchy) dried sardines) — coi chừng gần âm!",
+  "explanation_vi": "煮干 = にぼし ((nhỏ giòn) cá mòi khô) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3973,11 +3973,11 @@
    "あがる"
   ],
   "answer": 0,
-  "explanation_vi": "謝る = あやまる (to apologize (apologise) / to refuse) — coi chừng gần âm!",
+  "explanation_vi": "謝る = あやまる (tạ lỗi / từ chối) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -3995,11 +3995,11 @@
    "えんだん"
   ],
   "answer": 0,
-  "explanation_vi": "遮断 = しゃだん (isolation / cut off) — coi chừng gần âm!",
+  "explanation_vi": "遮断 = しゃだん (sự cô lập/cắt đứt) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4017,11 +4017,11 @@
    "かげぐち"
   ],
   "answer": 2,
-  "explanation_vi": "蛇口 = じゃぐち (faucet / tap) — coi chừng gần âm!",
+  "explanation_vi": "蛇口 = じゃぐち (vòi / vòi) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4039,11 +4039,11 @@
    "ぎこう"
   ],
   "answer": 1,
-  "explanation_vi": "蛇行 = だこう (meandering / snaking) — coi chừng gần âm!",
+  "explanation_vi": "蛇行 = だこう (khiêm khúc / ngoằn ngoèo) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4061,11 +4061,11 @@
    "よこづな"
   ],
   "answer": 0,
-  "explanation_vi": "邪 = よこしま (wicked / evil) — coi chừng gần âm!",
+  "explanation_vi": "邪 = よこしま (độc ác/ác độc) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4083,11 +4083,11 @@
    "かぶけん"
   ],
   "answer": 1,
-  "explanation_vi": "邪険 = じゃけん (cruel / hard-hearted) — coi chừng gần âm!",
+  "explanation_vi": "邪険 = じゃけん (tàn nhẫn/cứng lòng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4105,11 +4105,11 @@
    "いっかん"
   ],
   "answer": 1,
-  "explanation_vi": "借款 = しゃっかん (loan (esp. between governments)) — coi chừng gần âm!",
+  "explanation_vi": "借款 = しゃっかん (loan (đặc biệt. giữa các chính phủ)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4127,11 +4127,11 @@
    "しごく"
   ],
   "answer": 0,
-  "explanation_vi": "尺 = しゃく (shaku (unit of distance approximately equal to 30.3 cm) / rule) — coi chừng gần âm!",
+  "explanation_vi": "尺 = しゃく (shaku (đơn vị khoảng cách xấp xỉ bằng 30,3 cm) / rule) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4149,11 +4149,11 @@
    "しおくり"
   ],
   "answer": 2,
-  "explanation_vi": "尺度 = しゃくど (gauge / standard) — coi chừng gần âm!",
+  "explanation_vi": "尺度 = しゃくど (máy đo/tiêu chuẩn) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4171,11 +4171,11 @@
    "ぎゃくたい"
   ],
   "answer": 0,
-  "explanation_vi": "釈明 = しゃくめい (explanation / vindication) — coi chừng gần âm!",
+  "explanation_vi": "釈明 = しゃくめい (lời giải thích/chứng minh) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4193,11 +4193,11 @@
    "あかし"
   ],
   "answer": 2,
-  "explanation_vi": "若布 = わかめ (wakame (species of edible brown seaweed, Undaria pinnatifida)) — coi chừng gần âm!",
+  "explanation_vi": "若布 = わかめ (wakame (loài rong nâu ăn được Undaria pinnatifida)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4215,11 +4215,11 @@
    "じゃっかん"
   ],
   "answer": 3,
-  "explanation_vi": "弱冠 = じゃっかん (twenty years of age / youth) — coi chừng gần âm!",
+  "explanation_vi": "弱冠 = じゃっかん (hai tuổi tuổi/tuổi trẻ) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4237,11 +4237,11 @@
    "くし"
   ],
   "answer": 0,
-  "explanation_vi": "弱視 = じゃくし (amblyopia / weak sight) — coi chừng gần âm!",
+  "explanation_vi": "弱視 = じゃくし (nhược thị/thị lực yếu) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4259,11 +4259,11 @@
    "しゅかん"
   ],
   "answer": 3,
-  "explanation_vi": "主幹 = しゅかん (chief editor / managing editor) — coi chừng gần âm!",
+  "explanation_vi": "主幹 = しゅかん (tổng biên tập/tổng ​​biên tập) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4281,11 +4281,11 @@
    "しゅがん"
   ],
   "answer": 3,
-  "explanation_vi": "主眼 = しゅがん (main purpose / chief aim) — coi chừng gần âm!",
+  "explanation_vi": "主眼 = しゅがん (mục đích chính/mục đích chính) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4303,11 +4303,11 @@
    "しゅひん"
   ],
   "answer": 3,
-  "explanation_vi": "主賓 = しゅひん (main guest / guest of honor) — coi chừng gần âm!",
+  "explanation_vi": "主賓 = しゅひん (khách chính/khách mời danh dự) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4325,11 +4325,11 @@
    "あつかう"
   ],
   "answer": 1,
-  "explanation_vi": "取り扱う = とりあつかう (to handle / to operate (a machine, etc.)) — coi chừng gần âm!",
+  "explanation_vi": "取り扱う = とりあつかう (xử lý/vận hành (một cái máy, v.v.)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4347,11 +4347,11 @@
    "さしかかる"
   ],
   "answer": 2,
-  "explanation_vi": "取り掛かる = とりかかる (to begin (doing) / to start) — coi chừng gần âm!",
+  "explanation_vi": "取り掛かる = とりかかる (to begin (đang làm) / to start) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4369,11 +4369,11 @@
    "とりえ"
   ],
   "answer": 3,
-  "explanation_vi": "取り柄 = とりえ (worth / merit) — coi chừng gần âm!",
+  "explanation_vi": "取り柄 = とりえ (giá trị/công đức) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4391,11 +4391,11 @@
    "かいこう"
   ],
   "answer": 0,
-  "explanation_vi": "手の甲 = てのこう (back of the hand) — coi chừng gần âm!",
+  "explanation_vi": "手の甲 = てのこう (mu bàn tay) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4413,11 +4413,11 @@
    "うける"
   ],
   "answer": 1,
-  "explanation_vi": "手がける = てがける (to handle / to manage) — coi chừng gần âm!",
+  "explanation_vi": "手がける = てがける (xử lý/quản lý) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4435,11 +4435,11 @@
    "えんたい"
   ],
   "answer": 0,
-  "explanation_vi": "手堅い = てがたい (sound / sure) — coi chừng gần âm!",
+  "explanation_vi": "手堅い = てがたい (âm thanh / chắc chắn) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4457,11 +4457,11 @@
    "てびかえ"
   ],
   "answer": 3,
-  "explanation_vi": "手控え = てびかえ (note / memorandum) — coi chừng gần âm!",
+  "explanation_vi": "手控え = てびかえ (ghi chú/ghi nhớ biên bản) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4479,11 +4479,11 @@
    "たづな"
   ],
   "answer": 3,
-  "explanation_vi": "手綱 = たづな (reins / bridle) — coi chừng gần âm!",
+  "explanation_vi": "手綱 = たづな (dây cương/ dây cương) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4501,11 +4501,11 @@
    "てぶり"
   ],
   "answer": 3,
-  "explanation_vi": "手振り = てぶり ((hand) gesture / movement of the hand) — coi chừng gần âm!",
+  "explanation_vi": "手振り = てぶり ((tay) cử chỉ/động tác của bàn tay) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4523,11 +4523,11 @@
    "いさく"
   ],
   "answer": 0,
-  "explanation_vi": "手提げ = てさげ (handbag / purse) — coi chừng gần âm!",
+  "explanation_vi": "手提げ = てさげ (túi xách/ví) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4545,11 +4545,11 @@
    "きびょう"
   ],
   "answer": 0,
-  "explanation_vi": "手拍子 = てびょうし (beating time with one's hands / clapping to the beat) — coi chừng gần âm!",
+  "explanation_vi": "手拍子 = てびょうし (thời gian đánh bằng tay/vỗ tay theo nhịp) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4567,11 +4567,11 @@
    "しゅりょう"
   ],
   "answer": 2,
-  "explanation_vi": "殊勝 = しゅしょう (admirable / laudable) — coi chừng gần âm!",
+  "explanation_vi": "殊勝 = しゅしょう (Đáng ngưỡng mộ/đáng khen) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4589,11 +4589,11 @@
    "かんりゅう"
   ],
   "answer": 2,
-  "explanation_vi": "狩人 = かりゅうど (hunter) — coi chừng gần âm!",
+  "explanation_vi": "狩人 = かりゅうど (thợ săn) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4611,11 +4611,11 @@
    "しんりょう"
   ],
   "answer": 1,
-  "explanation_vi": "狩猟 = しゅりょう (hunting) — coi chừng gần âm!",
+  "explanation_vi": "狩猟 = しゅりょう (săn bắn) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4633,11 +4633,11 @@
    "いくびょう"
   ],
   "answer": 2,
-  "explanation_vi": "種苗 = しゅびょう (seeds and seedlings / eggs and hatchlings) — coi chừng gần âm!",
+  "explanation_vi": "種苗 = しゅびょう (hạt giống và cây con/trứng và con non) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4655,11 +4655,11 @@
    "はかる"
   ],
   "answer": 0,
-  "explanation_vi": "腫れる = はれる (to swell (from inflammation) / to become swollen) — coi chừng gần âm!",
+  "explanation_vi": "腫れる = はれる (sưng (do viêm) / sưng lên) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4677,11 +4677,11 @@
    "おどろき"
   ],
   "answer": 0,
-  "explanation_vi": "趣 = おもむき (meaning / tenor) — coi chừng gần âm!",
+  "explanation_vi": "趣 = おもむき (ý nghĩa/giọng nam cao) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4699,11 +4699,11 @@
    "じゅたく"
   ],
   "answer": 1,
-  "explanation_vi": "儒学 = じゅがく (Confucianism) — coi chừng gần âm!",
+  "explanation_vi": "儒学 = じゅがく (Nho giáo) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4721,11 +4721,11 @@
    "じゅみょう"
   ],
   "answer": 0,
-  "explanation_vi": "儒教 = じゅきょう (Confucianism) — coi chừng gần âm!",
+  "explanation_vi": "儒教 = じゅきょう (Nho giáo) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4743,11 +4743,11 @@
    "うけあう"
   ],
   "answer": 2,
-  "explanation_vi": "受け取る = うけとる (to receive / to get) — coi chừng gần âm!",
+  "explanation_vi": "受け取る = うけとる (nhận / nhận được) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4765,11 +4765,11 @@
    "じゅたい"
   ],
   "answer": 2,
-  "explanation_vi": "受刑 = じゅけい (punishment) — coi chừng gần âm!",
+  "explanation_vi": "受刑 = じゅけい (hình phạt) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4787,11 +4787,11 @@
    "じゅばく"
   ],
   "answer": 3,
-  "explanation_vi": "呪縛 = じゅばく (spell (that restricts one's movements) / binding spell) — coi chừng gần âm!",
+  "explanation_vi": "呪縛 = じゅばく (bùa chú (điều hạn chế chuyển động của một người) / bùa trói buộc) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4809,11 +4809,11 @@
    "じゅし"
   ],
   "answer": 1,
-  "explanation_vi": "樹皮 = じゅひ (bark (of a tree, etc.)) — coi chừng gần âm!",
+  "explanation_vi": "樹皮 = じゅひ (bark (của một cái cây, v.v.)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4831,11 +4831,11 @@
    "じゅもく"
   ],
   "answer": 3,
-  "explanation_vi": "樹木 = じゅもく (tree / trees and shrubs) — coi chừng gần âm!",
+  "explanation_vi": "樹木 = じゅもく (cây/cây và bụi cây) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4853,11 +4853,11 @@
    "えいよう"
   ],
   "answer": 1,
-  "explanation_vi": "需要 = じゅよう (demand / need) — coi chừng gần âm!",
+  "explanation_vi": "需要 = じゅよう (nhu cầu/nhu cầu) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4875,11 +4875,11 @@
    "おちいる"
   ],
   "answer": 1,
-  "explanation_vi": "収まる = おさまる (to fit into (a box, frame, category, etc.) / to be contained within) — coi chừng gần âm!",
+  "explanation_vi": "収まる = おさまる (vừa vào (một hộp, khung, danh mục, v.v.) / được chứa bên trong) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4897,11 +4897,11 @@
    "きゅうげき"
   ],
   "answer": 0,
-  "explanation_vi": "収益 = しゅうえき (earnings / proceeds) — coi chừng gần âm!",
+  "explanation_vi": "収益 = しゅうえき (thu nhập / tiền thu được) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4919,11 +4919,11 @@
    "しゅうかん"
   ],
   "answer": 3,
-  "explanation_vi": "収監 = しゅうかん (imprisonment) — coi chừng gần âm!",
+  "explanation_vi": "収監 = しゅうかん (bỏ tù) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4941,11 +4941,11 @@
    "きゅうしゅう"
   ],
   "answer": 1,
-  "explanation_vi": "収縮 = しゅうしゅく (contraction / shrinking) — coi chừng gần âm!",
+  "explanation_vi": "収縮 = しゅうしゅく (sự co lại/sự co lại) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4963,11 +4963,11 @@
    "しゅうだつ"
   ],
   "answer": 3,
-  "explanation_vi": "収奪 = しゅうだつ (plundering / exploitation) — coi chừng gần âm!",
+  "explanation_vi": "収奪 = しゅうだつ (cướp bóc/bóc lột) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -4985,11 +4985,11 @@
    "しゅうもん"
   ],
   "answer": 3,
-  "explanation_vi": "宗門 = しゅうもん ((religious) denomination / sect) — coi chừng gần âm!",
+  "explanation_vi": "宗門 = しゅうもん ((tôn giáo) giáo phái/giáo phái) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5007,11 +5007,11 @@
    "しゅうふく"
   ],
   "answer": 0,
-  "explanation_vi": "就学 = しゅうがく (entering school / school attendance) — coi chừng gần âm!",
+  "explanation_vi": "就学 = しゅうがく (vào trường/đi học) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5029,11 +5029,11 @@
    "きゅうじょう"
   ],
   "answer": 1,
-  "explanation_vi": "就業 = しゅうぎょう (starting work (for the day) / employment) — coi chừng gần âm!",
+  "explanation_vi": "就業 = しゅうぎょう (bắt đầu làm việc (trong ngày) / việc làm) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5051,11 +5051,11 @@
    "しゅうのう"
   ],
   "answer": 1,
-  "explanation_vi": "就航 = しゅうこう (entering service (on a route; of a plane or ship) / going into commission) — coi chừng gần âm!",
+  "explanation_vi": "就航 = しゅうこう (đi vào hoạt động (trên một tuyến đường; của máy bay hoặc tàu) / đi vào hoạt động) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5073,11 +5073,11 @@
    "きゅうきょく"
   ],
   "answer": 1,
-  "explanation_vi": "就職 = しゅうしょく (finding employment / getting a job) — coi chừng gần âm!",
+  "explanation_vi": "就職 = しゅうしょく (tìm việc làm/có việc làm) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5095,11 +5095,11 @@
    "しゅうかん"
   ],
   "answer": 1,
-  "explanation_vi": "就任 = しゅうにん (assumption (of office) / taking up (a post)) — coi chừng gần âm!",
+  "explanation_vi": "就任 = しゅうにん (giả định (văn phòng) / chiếm (một bài đăng)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5117,11 +5117,11 @@
    "しゅうのう"
   ],
   "answer": 1,
-  "explanation_vi": "就労 = しゅうろう (working / being employed) — coi chừng gần âm!",
+  "explanation_vi": "就労 = しゅうろう (đang làm việc/đang được tuyển dụng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5139,11 +5139,11 @@
    "しゅうそ"
   ],
   "answer": 2,
-  "explanation_vi": "修士 = しゅうし (master's (degree)) — coi chừng gần âm!",
+  "explanation_vi": "修士 = しゅうし (thạc sĩ (bằng cấp)) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5161,11 +5161,11 @@
    "しゅういん"
   ],
   "answer": 0,
-  "explanation_vi": "修繕 = しゅうぜん (repair / mending) — coi chừng gần âm!",
+  "explanation_vi": "修繕 = しゅうぜん (sửa chữa/sửa chữa) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5183,11 +5183,11 @@
    "しゅうふく"
   ],
   "answer": 3,
-  "explanation_vi": "修復 = しゅうふく (restoration / repair) — coi chừng gần âm!",
+  "explanation_vi": "修復 = しゅうふく (phục hồi/sửa chữa) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5205,11 +5205,11 @@
    "しゅういん"
   ],
   "answer": 0,
-  "explanation_vi": "秀逸 = しゅういつ (excellent / superb) — coi chừng gần âm!",
+  "explanation_vi": "秀逸 = しゅういつ (xuất sắc/tuyệt vời) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5227,11 +5227,11 @@
    "しゅうめい"
   ],
   "answer": 1,
-  "explanation_vi": "秀才 = しゅうさい (bright person / talented student) — coi chừng gần âm!",
+  "explanation_vi": "秀才 = しゅうさい (người thông minh/học sinh tài năng) — coi chừng gần âm!",
   "tags": [
    "kanji-reading",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5249,11 +5249,11 @@
    "催促"
   ],
   "answer": 2,
-  "explanation_vi": "大徳 = だいとく (great virtue / virtuous priest) — coi chừng đồng âm!",
+  "explanation_vi": "大徳 = だいとく (đức hạnh lớn/linh mục đức hạnh) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5271,11 +5271,11 @@
    "濁り"
   ],
   "answer": 0,
-  "explanation_vi": "濁る = にごる (to become muddy / to become cloudy) — coi chừng đồng âm!",
+  "explanation_vi": "濁る = にごる (trở nên lầy lội/ trở nên u ám) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5293,11 +5293,11 @@
    "諾否"
   ],
   "answer": 3,
-  "explanation_vi": "諾否 = だくひ (consent or refusal / yes or no) — coi chừng đồng âm!",
+  "explanation_vi": "諾否 = だくひ (đồng ý hay từ chối/có hoặc không) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5315,11 +5315,11 @@
    "大柄"
   ],
   "answer": 2,
-  "explanation_vi": "大筋 = おおすじ (outline / summary) — coi chừng đồng âm!",
+  "explanation_vi": "大筋 = おおすじ (đề cương/tóm tắt) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5337,11 +5337,11 @@
    "影響"
   ],
   "answer": 1,
-  "explanation_vi": "胎教 = たいきょう (prenatal influence of the mother on her unborn baby / teaching one's unborn baby (e.g. by playing music, etc.)) — coi chừng đồng âm!",
+  "explanation_vi": "胎教 = たいきょう (ảnh hưởng trước khi sinh của người mẹ đối với thái nhi / dạy dỗ thái nhi (ví dụ. bằng cách chơi nhạc, v.v.)) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5381,11 +5381,11 @@
    "宣教"
   ],
   "answer": 2,
-  "explanation_vi": "染料 = せんりょう (dye / dyestuff) — coi chừng đồng âm!",
+  "explanation_vi": "染料 = せんりょう (thuốc nhuộm/thuốc nhuộm) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5403,11 +5403,11 @@
    "盛り込む"
   ],
   "answer": 2,
-  "explanation_vi": "潜り込む = もぐりこむ (to slip into / to crawl into (under)) — coi chừng đồng âm!",
+  "explanation_vi": "潜り込む = もぐりこむ (lẻn vào/trườn vào (dưới)) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5425,11 +5425,11 @@
    "先輩"
   ],
   "answer": 1,
-  "explanation_vi": "繊維 = せんい (fibre / fiber) — coi chừng đồng âm!",
+  "explanation_vi": "繊維 = せんい (chất xơ/sợi) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5447,11 +5447,11 @@
    "供養"
   ],
   "answer": 1,
-  "explanation_vi": "即応 = そくおう (compliance / conformance) — coi chừng đồng âm!",
+  "explanation_vi": "即応 = そくおう (sự tuân thủ/sự tuân thủ) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5469,11 +5469,11 @@
    "甲冑"
   ],
   "answer": 0,
-  "explanation_vi": "折衷 = せっちゅう (compromise / cross) — coi chừng đồng âm!",
+  "explanation_vi": "折衷 = せっちゅう (thỏa hiệp/chéo) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5491,11 +5491,11 @@
    "創業"
   ],
   "answer": 2,
-  "explanation_vi": "大仰 = おおぎょう (exaggerated / overblown) — coi chừng đồng âm!",
+  "explanation_vi": "大仰 = おおぎょう (phóng đại/thổi phồng quá mức) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5513,11 +5513,11 @@
    "ヶ月"
   ],
   "answer": 1,
-  "explanation_vi": "打撃 = だげき (blow / shock) — coi chừng đồng âm!",
+  "explanation_vi": "打撃 = だげき (đòn/sốc) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5535,11 +5535,11 @@
    "士気"
   ],
   "answer": 0,
-  "explanation_vi": "染み = しみ (stain / spot) — coi chừng đồng âm!",
+  "explanation_vi": "染み = しみ (vết/đốm) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5557,11 +5557,11 @@
    "跡継ぎ"
   ],
   "answer": 3,
-  "explanation_vi": "跡継ぎ = あとつぎ (heir / inheritor) — coi chừng đồng âm!",
+  "explanation_vi": "跡継ぎ = あとつぎ (người thừa kế/người thừa kế) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5579,11 +5579,11 @@
    "壮大"
   ],
   "answer": 0,
-  "explanation_vi": "藻類 = そうるい (seaweeds / algae) — coi chừng đồng âm!",
+  "explanation_vi": "藻類 = そうるい (rong biển/tảo) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5601,11 +5601,11 @@
    "相撲"
   ],
   "answer": 3,
-  "explanation_vi": "相撲 = すもう (sumo (wrestling) / sumo wrestler) — coi chừng đồng âm!",
+  "explanation_vi": "相撲 = すもう (sumo (đấu vật) / đô vật sumo) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5623,11 +5623,11 @@
    "施し"
   ],
   "answer": 0,
-  "explanation_vi": "滞り = とどこおり (stagnation / hindrance) — coi chừng đồng âm!",
+  "explanation_vi": "滞り = とどこおり (sự trì trệ/trở ngại) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5645,11 +5645,11 @@
    "政敵"
   ],
   "answer": 1,
-  "explanation_vi": "大敵 = たいてき (great rival / powerful enemy) — coi chừng đồng âm!",
+  "explanation_vi": "大敵 = たいてき (đối thủ lớn/kẻ thù mạnh mẽ) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5667,11 +5667,11 @@
    "寂"
   ],
   "answer": 0,
-  "explanation_vi": "沢 = さわ (mountain stream / valley) — coi chừng đồng âm!",
+  "explanation_vi": "沢 = さわ (suối/thung lũng trên núi) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5689,11 +5689,11 @@
    "総称"
   ],
   "answer": 0,
-  "explanation_vi": "装飾 = そうしょく (ornament / decoration) — coi chừng đồng âm!",
+  "explanation_vi": "装飾 = そうしょく (đồ trang trí/trang trí) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5711,11 +5711,11 @@
    "騒がしい"
   ],
   "answer": 3,
-  "explanation_vi": "騒がしい = さわがしい (noisy / boisterous) — coi chừng đồng âm!",
+  "explanation_vi": "騒がしい = さわがしい (ồn ào/ náo nhiệt) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5733,11 +5733,11 @@
    "先駆"
   ],
   "answer": 2,
-  "explanation_vi": "選択 = せんたく (choice / selection) — coi chừng đồng âm!",
+  "explanation_vi": "選択 = せんたく (sự lựa chọn/sự lựa chọn) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5755,11 +5755,11 @@
    "騎手"
   ],
   "answer": 0,
-  "explanation_vi": "喪主 = もしゅ (chief mourner) — coi chừng đồng âm!",
+  "explanation_vi": "喪主 = もしゅ (người đưa tang trưởng) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5777,11 +5777,11 @@
    "潤す"
   ],
   "answer": 0,
-  "explanation_vi": "促す = うながす (to urge / to encourage) — coi chừng đồng âm!",
+  "explanation_vi": "促す = うながす (thúc giục/khuyến khích) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5799,11 +5799,11 @@
    "先端"
   ],
   "answer": 1,
-  "explanation_vi": "先遣 = せんけん (sending ahead) — coi chừng đồng âm!",
+  "explanation_vi": "先遣 = せんけん (gửi trước) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5821,11 +5821,11 @@
    "対訳"
   ],
   "answer": 2,
-  "explanation_vi": "対策 = たいさく (measure / step) — coi chừng đồng âm!",
+  "explanation_vi": "対策 = たいさく (đo/bước) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5843,11 +5843,11 @@
    "英訳"
   ],
   "answer": 0,
-  "explanation_vi": "対訳 = たいやく (original text with its translation printed side by side or on opposite page) — coi chừng đồng âm!",
+  "explanation_vi": "対訳 = たいやく (văn bản gốc với bản dịch được in cạnh nhau hoặc trên trang đối diện) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5865,11 +5865,11 @@
    "川柳"
   ],
   "answer": 3,
-  "explanation_vi": "川柳 = せんりゅう (senryū / comic haiku) — coi chừng đồng âm!",
+  "explanation_vi": "川柳 = せんりゅう (senryū / truyện tranh haiku) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5887,11 +5887,11 @@
    "態勢"
   ],
   "answer": 3,
-  "explanation_vi": "態勢 = たいせい (attitude / posture) — coi chừng đồng âm!",
+  "explanation_vi": "態勢 = たいせい (thái độ/tư thế) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5909,11 +5909,11 @@
    "窃盗"
   ],
   "answer": 3,
-  "explanation_vi": "窃盗 = せっとう (theft / stealing) — coi chừng đồng âm!",
+  "explanation_vi": "窃盗 = せっとう (trộm cắp/trộm cắp) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5931,11 +5931,11 @@
    "即ち"
   ],
   "answer": 3,
-  "explanation_vi": "即ち = すなわち (that is (to say) / namely) — coi chừng đồng âm!",
+  "explanation_vi": "即ち = すなわち (that is (để nói) / namely) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5953,11 +5953,11 @@
    "切り崩す"
   ],
   "answer": 3,
-  "explanation_vi": "切り崩す = きりくずす (to level (earth) / to cut through (a mountain)) — coi chừng đồng âm!",
+  "explanation_vi": "切り崩す = きりくずす (san bằng (đất) / xuyên qua (một ngọn núi)) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5975,11 +5975,11 @@
    "異口同音"
   ],
   "answer": 1,
-  "explanation_vi": "大義名分 = たいぎめいぶん (just cause / good reason) — coi chừng đồng âm!",
+  "explanation_vi": "大義名分 = たいぎめいぶん (chỉ vì/lý do chính đáng) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -5997,11 +5997,11 @@
    "喪"
   ],
   "answer": 0,
-  "explanation_vi": "霜 = しも (frost / white hair) — coi chừng đồng âm!",
+  "explanation_vi": "霜 = しも (sương giá/tóc trắng) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  },
@@ -6019,11 +6019,11 @@
    "繰り上げる"
   ],
   "answer": 0,
-  "explanation_vi": "打ち上げる = うちあげる (to launch / to shoot up) — coi chừng đồng âm!",
+  "explanation_vi": "打ち上げる = うちあげる (phóng/bắn lên) — coi chừng đồng âm!",
   "tags": [
    "hyoki",
    "bank:jmdict",
-   "gloss:en",
+   "gloss:vi",
    "diff:hard"
   ]
  }
