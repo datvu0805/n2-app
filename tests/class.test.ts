@@ -2,7 +2,7 @@
 import { it, expect } from "vitest";
 import type { Question } from "../lib/questions";
 import type { Lesson } from "../lib/curriculum";
-import { isUnlocked, extractWeakTags, pickHomework, gradeHomework } from "../lib/class";
+import { isUnlocked, extractWeakTags, pickHomework, gradeHomework, submitHomework } from "../lib/class";
 
 const lessons = [
   { id: "n1-l01", index: 1 },
@@ -43,6 +43,40 @@ it("pickHomework: đủ số lượng, đúng section", () => {
   expect(got).toHaveLength(4);
   expect(got.every((q) => q.section === "vocab")).toBe(true);
   expect(got.every((q) => q.answer !== undefined)).toBe(true);
+});
+
+it("extractWeakTags: tối đa 10 tag dù sai nhiều (12 tag khác nhau → cắt 10)", () => {
+  const many = [...Array(6)].flatMap((_, i) => [
+    { id: "w" + i + "a", tags: ["g:x" + i + "a", "bank:z"] },
+    { id: "w" + i + "b", tags: ["g:x" + i + "b"] },
+  ]) as Pick<Question, "id" | "tags">[];
+  const perQ = many.map(() => false);
+  const tags = extractWeakTags(many, perQ);
+  expect(tags.length).toBeLessThanOrEqual(10);
+  expect(tags.every((t) => !/^(bank|import|gloss):/.test(t))).toBe(true);
+});
+
+const doneSet = (ids: string[]) => new Set(ids);
+
+it("submitHomework: buổi không tồn tại → 404; buổi khóa → 403", () => {
+  const bank = mkBank();
+  expect(submitHomework(bank, lessons, doneSet([]), "nope", ["h0"], [0]).status).toBe(404);
+  expect(submitHomework(bank, lessons, doneSet([]), "n1-l03", ["h0"], [0]).status).toBe(403);
+  expect(submitHomework(bank, lessons, doneSet(["n1-l01", "n1-l02"]), "n1-l03", ["h0"], [0]).status).toBe(200);
+});
+
+it("submitHomework: toàn id lạ → 400, không mở khóa", () => {
+  const r = submitHomework(mkBank(), lessons, doneSet(["n1-l01"]), "n1-l02", ["bia1", "bia2"], [0, 0]);
+  expect(r.status).toBe(400);
+});
+
+it("submitHomework: id lạ xen giữa → perQuestion giữ đúng vị trí (null chỗ bỏ qua)", () => {
+  const bank = mkBank();
+  const r = submitHomework(bank, lessons, doneSet([]), "n1-l01", ["h0", "bia", "m0"], [0, 0, 1]);
+  expect(r.status).toBe(200);
+  if (r.status !== 200) throw new Error("unreachable");
+  expect(r.body.total).toBe(2);
+  expect(r.body.perQuestion).toEqual([true, null, false]);
 });
 
 it("gradeHomework: id lạ bị bỏ qua, đáp án vượt số choices tính sai, không throw", () => {

@@ -861,6 +861,8 @@ async function openLesson(id) {
 }
 // ---- Chat hỏi đáp AI trong buổi (khung #lesChat do openLesson để sẵn) ----
 let lesId = null;
+const escHtml = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const _openLesson = openLesson;
 openLesson = async function (id) {
   lesId = id;
@@ -885,7 +887,7 @@ async function sendChat() {
   const msg = inp.value.trim();
   if (!msg) return;
   inp.value = "";
-  box.insertAdjacentHTML("beforeend", `<p class="chat-u">🧑‍🎓 ${msg}</p>`);
+  box.insertAdjacentHTML("beforeend", `<p class="chat-u">🧑‍🎓 ${escHtml(msg)}</p>`);
   hint.textContent = "🤖 AI đang nghĩ…";
   try {
     const r = await fetch("/api/lesson/chat", { method: "POST",
@@ -894,7 +896,7 @@ async function sendChat() {
     const j = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(j.error_vi || "Lỗi, thử lại sau.");
     box.insertAdjacentHTML("beforeend",
-      `<p class="chat-a">🤖 ${j.text}<br><small>${j.fallback ? "⚠️ AI chưa sẵn sàng — câu trả lời dự phòng, đối chiếu bài giảng nhé." : "⚠️ AI giải thích (có thể sai, đối chiếu bài giảng nhé)."}</small></p>`);
+      `<p class="chat-a">🤖 ${escHtml(j.text)}<br><small>${j.fallback ? "⚠️ AI chưa sẵn sàng — câu trả lời dự phòng, đối chiếu bài giảng nhé." : "⚠️ AI giải thích (có thể sai, đối chiếu bài giảng nhé)."}</small></p>`);
     hint.textContent = "";
   } catch (e) { hint.textContent = e.message; }
   box.scrollTop = box.scrollHeight;
@@ -917,6 +919,10 @@ async function submitHomework(lessonId) {
       const exp = document.querySelector(`.hw-q[data-i="${i}"] .hw-exp`);
       if (!exp) return;
       exp.hidden = false;
+      if (j.perQuestion[i] === null || j.perQuestion[i] === undefined) {
+        exp.textContent = "⚠️ Câu này bị lỗi dữ liệu, đã bỏ qua khi chấm.";
+        return;
+      }
       const right = q.choices[j.answers[i]];
       exp.innerHTML = j.perQuestion[i] ? "✅ Đúng!" : `❌ Sai — đáp án: <b>${right}</b>. ${j.explanations[i] || ""}`;
     });

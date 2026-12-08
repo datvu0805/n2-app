@@ -51,13 +51,10 @@ export function extractWeakTags(
     if (perQuestion[i]) return;
     for (const t of q.tags || []) {
       if (NOISE_TAG.test(t)) continue;
-      if (!out.includes(t)) {
-        out.push(t);
-        if (out.length >= 10) return;
-      }
+      if (!out.includes(t)) out.push(t);
     }
   });
-  return out;
+  return out.slice(0, 10);
 }
 
 // Chọn bài tập: lọc đúng section + mondai N1, điều chỉnh tỉ lệ khó
@@ -78,7 +75,47 @@ export function pickHomework(
   return pickQuiz(pool, rule.section, rule.count, seenIds, 0.05, hard);
 }
 
-// Ngữ cảnh cho chat AI trong buổi: phạm vi bài giảng + điểm yếu + lịch sử.
+// Chấm bài tập về nhà (thuần, không DB): kiểm tra buổi tồn tại + mở khóa,
+// chấm theo đúng thứ tự câu client gửi (id lạ → null giữ chỗ, không lệch mảng),
+// toàn id lạ/rỗng → 400 (không mở khóa oan). Route chỉ việc upsert + trả lời.
+export function submitHomework(
+  bank: Pick<Question, "id" | "answer" | "choices" | "tags">[],
+  lessons: Pick<Lesson, "id" | "index">[],
+  doneIds: Set<string>,
+  lessonId: unknown,
+  questionIds: unknown,
+  answers: unknown,
+): { status: 200; body: { score: number; total: number; perQuestion: (boolean | null)[]; gradedIds: string[]; weak: string[] } }
+  | { status: 400 | 403 | 404; body: { error_vi: string } } {
+  const lesson = lessons.find((l) => l.id === lessonId);
+  if (!lesson) return { status: 404, body: { error_vi: "Không thấy buổi này." } };
+  if (!isUnlocked(doneIds, lessons, lesson.index)) {
+    return { status: 403, body: { error_vi: "Học xong buổi trước để mở buổi này." } };
+  }
+  if (!Array.isArray(questionIds) || !Array.isArray(answers)) {
+    return { status: 400, body: { error_vi: "Thiếu bài làm, thử nộp lại." } };
+  }
+  const byId = new Map(bank.map((q) => [q.id, q]));
+  const perQuestion: (boolean | null)[] = [];
+  const gradedIds: string[] = [];
+  const gradedQs: Pick<Question, "id" | "answer" | "choices" | "tags">[] = [];
+  const gradedOk: boolean[] = [];
+  (questionIds as unknown[]).forEach((rawId, i) => {
+    const q = byId.get(String(rawId));
+    if (!q) { perQuestion.push(null); return; } // id lạ/bịa → giữ chỗ, không lệch
+    const a = (answers as unknown[])[i];
+    const ok = Number.isInteger(a) && (a as number) >= 0 && (a as number) < q.choices.length && a === q.answer;
+    perQuestion.push(ok);
+    gradedIds.push(q.id);
+    gradedQs.push(q);
+    gradedOk.push(ok);
+  });
+  if (!gradedIds.length) {
+    return { status: 400, body: { error_vi: "Bài làm không khớp với buổi này, mở lại bài rồi nộp." } };
+  }
+  const weak = extractWeakTags(gradedQs, gradedOk);
+  return { status: 200, body: { score: gradedOk.filter(Boolean).length, total: gradedOk.length, perQuestion, gradedIds, weak } };
+}
 export function buildChatContext(
   lesson: Pick<Lesson, "id" | "title" | "section" | "lesson_vi">,
   weakTags: string[],
