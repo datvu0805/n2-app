@@ -61,6 +61,24 @@ services:
     command: tunnel --url http://n2-app:3000
     restart: unless-stopped
 
+  # Tunnel cho AI + giong doc (Render goi ve): URL doi moi lan khoi dong,
+  # xem URL hien tai bang: docker logs n2-tunnel-ollama / n2-tunnel-voicevox
+  tunnel-ollama:
+    image: cloudflare/cloudflared:latest
+    container_name: n2-tunnel-ollama
+    depends_on:
+      - ollama
+    command: tunnel --url http://ollama:11434
+    restart: unless-stopped
+
+  tunnel-voicevox:
+    image: cloudflare/cloudflared:latest
+    container_name: n2-tunnel-voicevox
+    depends_on:
+      - voicevox
+    command: tunnel --url http://voicevox:50021
+    restart: unless-stopped
+
 volumes:
   pgdata:
   ollama:
