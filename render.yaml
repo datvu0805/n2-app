@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: n2-app
+    runtime: node
+    branch: exam-room
+    buildCommand: npm install --no-audit --no-fund
+    startCommand: node --experimental-strip-types server.js
+    healthCheckPath: /health
+    plan: free
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_CODE
+        sync: false
